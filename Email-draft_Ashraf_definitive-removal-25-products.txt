@@ -1,67 +1,35 @@
 To: Ashraf
-Subject: AU products: proposal to remove 25 products for good (no image, no recipe, no source)
+Subject: AU: 25 products to retire (definitive)
 
 Hi Ashraf,
 
-We are closing the Waiting list of the AU recipes master. These 25 products are the ones that cannot be completed:
+Definitive removal proposed for these 25 products: they have no image, no image URL and no recipe (not in the Master or the SoT, not from Jarrod or any other source).
 
-- No image, and no reference image URL to create one from.
-- No recipe in the Master or in the Source of Truth (SoT), none from Jarrod and none from any other source.
-
-There is nothing to build them from, so I propose to remove them definitively. They will not stay as "not ready".
-
-Products to remove (SKU | title):
-
-Test and placeholder entries (4)
-- AAAAAA | AAAAAA (placeholder title)
-- AU-CUS1831 | LF-CUS1831 (custom-order code as title)
-- RT-01 | Roses test (test entry)
-- T1 | test product (test entry)
-
-Bouquets (4)
-- AU19-10 | Spring Tulips
-- AU215-72 | Raspberry Swirl Bouquet
-- AU81-04 | Mom’s Delight
-- AU81-12 | 75 Blooms of Fall
-
-Christmas (3)
-- AU211-60 | Extra Large Carnation Beauty
-- AU51-40 | Winter Rose Bouquet
-- AU51-43backup | Winter Joybackup (title ends in 'backup')
-
-Gift Basket (1)
-- AU75-97sp | Sweet Celebration Basket (same title already in the master with a recipe: GBAU75-97)
-
-Mother's Day (4)
-- AU1-30md | Mother's Day Tulip Surprise
-- AU27-11md | Colourful Sensation (same title already in the master with a recipe: AU224-50)
-- AU46-31md | Red Roses for Mom
-- AU53-60 | Best Mom Bouquet with Vase
-
-Promotional (1)
-- AU64-04 | Rose Special
-
-Roses (2)
-- AU100-34 | Roses and Pearls
-- AU12-11sp | Good Luck Rose Bouquet
-
-Sympathy (2)
-- AU100-78 | Rose Romanesque (same title already in the master with a recipe: LF100-78, AL100-78AURP, AU112-87)
-- AU101-47 | Red and white funeral wreath (same title already in the master with a recipe: AU101-57)
-
-Unpublished (1)
-- AU81-14 | Autumn Roses
-
-Valentine's Day (3)
-- AU52-71 | Roses and Chocolates
-- AU52-72 | Valentine's Roses in Red Vase (same title already in the master with a recipe: AU64-02)
-- AU52-72ab | Valentine's Roses in Red Vase (same title already in the master with a recipe: AU64-02)
-
-What I need from you:
-1. Reply "OK" to confirm the definitive removal of all 25, or
-2. List the SKUs you want to keep and send the recipe and a picture (or image URL) for each one.
-
-When you answer, I update the master accordingly.
+SKUs to retire:
+AAAAAA
+AU-CUS1831
+AU19-10
+AU215-72
+AU81-04
+AU81-12
+RT-01
+T1
+AU211-60
+AU51-40
+AU51-43backup
+AU75-97sp
+AU1-30md
+AU27-11md
+AU46-31md
+AU53-60
+AU64-04
+AU100-34
+AU12-11sp
+AU100-78
+AU101-47
+AU81-14
+AU52-71
+AU52-72
+AU52-72ab
 
 Thanks,
-[your name]
