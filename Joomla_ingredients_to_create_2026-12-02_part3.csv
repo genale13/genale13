@@ -1,0 +1,15 @@
+id,sku,unit,description,Name,Add-on,is-active,Price USD,Price AUD,Type
+,ING-001600,,Flower Box : Large,Flower Box : Large,0,1,0.0000,1.8000,HARDGOOD
+,ING-001700,,Fruit : Apple,Fruit : Apple,0,1,0.0000,0.8600,GOURMET
+,ING-001701,,Fruit : Banana,Fruit : Banana,0,1,0.0000,0.8300,GOURMET
+,ING-001702,,Fruit : Grape,Fruit : Grape,0,1,0.0000,0.6800,GOURMET
+,ING-001703,,Fruit : Kiwi,Fruit : Kiwi,0,1,0.0000,1.5100,GOURMET
+,ING-001704,,Fruit : Mango,Fruit : Mango,0,1,0.0000,1.3500,GOURMET
+,ING-001705,,Fruit : Orange,Fruit : Orange,0,1,0.0000,1.1000,GOURMET
+,ING-002010,,Gourmet - Lindt - Tiramisu - 123g,Gourmet - Lindt - Tiramisu - 123g,0,1,0.0000,3.5000,GOURMET
+,ING-002011,,Gourmet - Lindt - Salted Caramel - 123g,Gourmet - Lindt - Salted Caramel - 123g,0,1,0.0000,3.5000,GOURMET
+,ING-002012,,Gourmet - Lindt Bar - Salted Caramel - 100g,Gourmet - Lindt Bar - Salted Caramel - 100g,0,1,0.0000,2.2000,GOURMET
+,ING-002013,,Gourmet - Lindt Bar - Tiramisu - 100g,Gourmet - Lindt Bar - Tiramisu - 100g,0,1,0.0000,2.2000,GOURMET
+,ING-002015,,Gourmet - Lindt - Gold Box - 150g,Gourmet - Lindt - Gold Box - 150g,0,1,0.0000,4.5000,GOURMET
+,ING-004402,,Bridge Mix 40g,Bridge Mix 40g,0,1,0.0000,1.5000,GOURMET
+,ING-008000,,Vase Large : Clear,Vase Large : Clear,0,1,0.0000,1.5900,HARDGOOD

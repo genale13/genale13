@@ -1,0 +1,20 @@
+Hi Ashraf,
+
+The new Joomla file is attached: Joomla_AU-Recipes-Prices_v19.xlsx. It replaces v18. The QA file is QA_AU-Recipes-Prices_v19.xlsx.
+
+1. All codes in v19 are in your list au_7. v18 used 20 codes that au_7 does not have, so v18 would fail.
+2. Greeting Card now uses Card : Standard ING-000605. Square Box uses #13 ING-005002.
+3. au_7 has no code for fruit, Lindor or Bridge Mix 40g:
+   - Lindor and Bridge Mix use Sorini Chocolates ING-1354 or Large Box of Chocolates ING-1342 for now.
+   - 26 fruit products are set to N. Their fruit lines are out.
+4. START, T1E2S3T and XX-03 are set to N.
+5. 0 discontinued codes with a quantity. 0 duplicate add-ons. Prices are the same as v18.
+
+Please do these items:
+a. Create the 14 codes in Joomla_ingredients_to_create_2026-12-02_part3.csv (fruit, Lindor, Bridge Mix, Flower Box Large, Vase Large). Leave the id empty: let Joomla give a new id. Do not reuse an old id.
+b. Send the new ingredient list. We then put the real fruit, Lindor and Bridge Mix back.
+c. Bridge Mix cost: our list says A$1.50; your check says A$2.29. Which is correct?
+d. 70 products have a Petite price at or above Standard. Do we remove Petite on these now (Trello says keep until January)?
+
+Thanks,
+Ale
