@@ -1,0 +1,95 @@
+id,sku,unit,description,Name,Add-on,is-active,Price USD,Price AUD,Type,Used in master recipes
+,ING-001500,,Floral Foam : 1/12 Brick,Floral Foam : 1/12 Brick,0,1,0.0000,0.0600,HARDGOOD,Yes: Floral Foam 1/12 Brick
+,ING-001600,,Flower Box : Large,Flower Box : Large,0,1,0.0000,1.8000,HARDGOOD,Yes: Large Flower Box
+,ING-001700,,Fruit : Apple,Fruit : Apple,0,1,0.0000,0.8600,GOURMET,"Yes: Apple, Green Apple, Red Apple"
+,ING-001701,,Fruit : Banana,Fruit : Banana,0,1,0.0000,0.8300,GOURMET,Yes: Banana
+,ING-001702,,Fruit : Grape,Fruit : Grape,0,1,0.0000,0.6800,GOURMET,"Yes: Green Grape Bunch, Red Grape Bunch"
+,ING-001703,,Fruit : Kiwi,Fruit : Kiwi,0,1,0.0000,1.5100,GOURMET,Yes: Kiwi
+,ING-001704,,Fruit : Mango,Fruit : Mango,0,1,0.0000,1.3500,GOURMET,Yes: Mango
+,ING-001705,,Fruit : Orange,Fruit : Orange,0,1,0.0000,1.1000,GOURMET,Yes: Orange
+,ING-002010,,Gourmet - Lindt - Tiramisu - 123g,Gourmet - Lindt - Tiramisu - 123g,0,1,0.0000,3.5000,GOURMET,Yes: Lindor Bags 123g - Tiramisu
+,ING-002011,,Gourmet - Lindt - Salted Caramel - 123g,Gourmet - Lindt - Salted Caramel - 123g,0,1,0.0000,3.5000,GOURMET,Yes: Lindor Bags 123g - Milk Salted Caramel
+,ING-002012,,Gourmet - Lindt Bar - Salted Caramel - 100g,Gourmet - Lindt Bar - Salted Caramel - 100g,0,1,0.0000,2.2000,GOURMET,Yes: Lindor Tablets 100g - Milk Salted Caramel
+,ING-002013,,Gourmet - Lindt Bar - Tiramisu - 100g,Gourmet - Lindt Bar - Tiramisu - 100g,0,1,0.0000,2.2000,GOURMET,Yes: Lindor Tablets 100g - Tiramisu
+,ING-002015,,Gourmet - Lindt - Gold Box - 150g,Gourmet - Lindt - Gold Box - 150g,0,1,0.0000,4.5000,GOURMET,Yes: Lindor 150g Gift Box - Assorted
+,ING-004402,,Bridge Mix 40g,Bridge Mix 40g,0,1,0.0000,1.5000,GOURMET,Yes: Cavalier Bridge Mix 40g
+,ING-000200,,Aster : Assorted,Aster : Assorted,0,1,0.0000,0.7900,FLOWER/PLANT,No
+,ING-000203,,Aster : Red,Aster : Red,0,1,0.0000,0.7900,FLOWER/PLANT,No
+,ING-000205,,Aster : Yellow,Aster : Yellow,0,1,0.0000,0.7900,FLOWER/PLANT,No
+,ING-000602,,Card : Get Well,Card : Get Well,0,1,0.0000,0.0400,HARDGOOD,No
+,ING-000606,,Chrysanthemum : Button Orange,Chrysanthemum : Button Orange,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-000801,,Carnation - Spray : Blue,Carnation - Spray : Blue,0,1,0.0000,1.1200,FLOWER/PLANT,No
+,ING-000809,,Carnation - Spray : Green,Carnation - Spray : Green,0,1,0.0000,1.1200,FLOWER/PLANT,No
+,ING-000900,,Chrysanthemum - Button : Assorted,Chrysanthemum - Button : Assorted,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-000902,,Chrysanthemum - Button : Hot Pink,Chrysanthemum - Button : Hot Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001000,,Chrysanthemum - Disbud : Assorted,Chrysanthemum - Disbud : Assorted,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001001,,Chrysanthemum - Disbud : Blue,Chrysanthemum - Disbud : Blue,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001002,,Chrysanthemum - Disbud : Green,Chrysanthemum - Disbud : Green,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001003,,Chrysanthemum - Disbud : Hot Pink,Chrysanthemum - Disbud : Hot Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001004,,Chrysanthemum - Disbud : Orange,Chrysanthemum - Disbud : Orange,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001005,,Chrysanthemum - Disbud : Pink,Chrysanthemum - Disbud : Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001007,,Chrysanthemum - Disbud : Red,Chrysanthemum - Disbud : Red,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001100,,Chrysanthemum - PomPom : Assorted,Chrysanthemum - PomPom : Assorted,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001101,,Chrysanthemum - PomPom : Blue,Chrysanthemum - PomPom : Blue,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001102,,Chrysanthemum - PomPom : Green,Chrysanthemum - PomPom : Green,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001104,,Chrysanthemum - PomPom : Hot Pink,Chrysanthemum - PomPom : Hot Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001105,,Chrysanthemum - PomPom : Orange,Chrysanthemum - PomPom : Orange,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001106,,Chrysanthemum - PomPom : Pink,Chrysanthemum - PomPom : Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001107,,Chrysanthemum - PomPom : Purple,Chrysanthemum - PomPom : Purple,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001108,,Chrysanthemum - PomPom : Red,Chrysanthemum - PomPom : Red,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001109,,Chrysanthemum - PomPom : White,Chrysanthemum - PomPom : White,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001110,,Chrysanthemum - PomPom : Yellow,Chrysanthemum - PomPom : Yellow,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001200,,Chrysanthemum - Spray : Assorted,Chrysanthemum - Spray : Assorted,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001201,,Chrysanthemum - Spray : Blue,Chrysanthemum - Spray : Blue,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001203,,Chrysanthemum - Spray : Hot Pink,Chrysanthemum - Spray : Hot Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001205,,Chrysanthemum - Spray : Pink,Chrysanthemum - Spray : Pink,0,1,0.0000,1.3400,FLOWER/PLANT,No
+,ING-001300,,Delphinium : Assorted,Delphinium : Assorted,0,1,0.0000,1.9500,FLOWER/PLANT,No
+,ING-001302,,Delphinium : Pink,Delphinium : Pink,0,1,0.0000,1.9500,FLOWER/PLANT,No
+,ING-001403,,Designer Stem : Bunches Collection,Designer Stem : Bunches Collection,0,1,0.0000,1.0800,FLOWER/PLANT,No
+,ING-001501,,Floral Foam : Casket Spray,Floral Foam : Casket Spray,0,1,0.0000,2.3800,HARDGOOD,No
+,ING-001800,,Gerbera - Mini : Assorted,Gerbera - Mini : Assorted,0,1,0.0000,1.5800,FLOWER/PLANT,No
+,ING-001804,,Gerbera - Mini : Purple,Gerbera - Mini : Purple,0,1,0.0000,1.5800,FLOWER/PLANT,No
+,ING-001904,,Gerbera - Standard : Purple,Gerbera - Standard : Purple,0,1,0.0000,1.5800,FLOWER/PLANT,No
+,ING-002001,,Gourmet : Candy Fruit Slices - 70g,Gourmet : Candy Fruit Slices - 70g,0,1,0.0000,1.5000,GOURMET,No
+,ING-002002,,Gourmet : Chai Tea,Gourmet : Chai Tea,0,1,0.0000,1.5000,GOURMET,No
+,ING-002004,,Gourmet : Coffee Regular - 15g,Gourmet : Coffee Regular - 15g,0,1,0.0000,1.5000,GOURMET,No
+,ING-002006,,Gourmet : Double Mocha Hot Chocolate,Gourmet : Double Mocha Hot Chocolate,0,1,0.0000,1.5000,GOURMET,No
+,ING-002007,,Gourmet : Eccelenze Gellies - 80g,Gourmet : Eccelenze Gellies - 80g,0,1,0.0000,1.5000,GOURMET,No
+,ING-002008,,Gourmet : Fida Bonbons - 175g,Gourmet : Fida Bonbons - 175g,0,1,0.0000,1.5000,GOURMET,No
+,ING-002009,,Gourmet : Honey Mustard Pretzel,Gourmet : Honey Mustard Pretzel,0,1,0.0000,1.5000,GOURMET,No
+,ING-002018,,Gourmet : Mocha cocoa,Gourmet : Mocha cocoa,0,1,0.0000,1.5000,GOURMET,No
+,ING-002024,,Gourmet : Shortbread - Regular,Gourmet : Shortbread - Regular,0,1,0.0000,1.5000,GOURMET,No
+,ING-002026,,Gourmet : Sweet & Salty Pretzels,Gourmet : Sweet & Salty Pretzels,0,1,0.0000,1.5000,GOURMET,No
+,ING-002100,,Gift Basket : Extra Large,Gift Basket : Extra Large,0,1,0.0000,2.4100,HARDGOOD,No
+,ING-002101,,Gift Basket : Large,Gift Basket : Large,0,1,0.0000,2.1300,HARDGOOD,No
+,ING-002203,,Hypericum Berries : White,Hypericum Berries : White,0,1,0.0000,0.8000,FLOWER/PLANT,No
+,ING-002803,,Limonium : Red,Limonium : Red,0,1,0.0000,0.9100,FLOWER/PLANT,No
+,ING-003001,,Rose : Blue,Rose : Blue,0,1,0.0000,1.0300,FLOWER/PLANT,No
+,ING-003200,,Ribbon : Blue,Ribbon : Blue,0,1,0.0000,0.2000,HARDGOOD,No
+,ING-003203,,Ribbon : White,Ribbon : White,0,1,0.0000,0.2000,HARDGOOD,No
+,ING-003301,,Shredded Paper : Green,Shredded Paper : Green,0,1,0.0000,0.1500,HARDGOOD,No
+,ING-003302,,Shredded Paper : Red,Shredded Paper : Red,0,1,0.0000,0.1500,HARDGOOD,No
+,ING-003303,,Shredded Paper : White,Shredded Paper : White,0,1,0.0000,0.1500,HARDGOOD,No
+,ING-003500,,Solidago : Assorted,Solidago : Assorted,0,1,0.0000,1.1500,FLOWER/PLANT,No
+,ING-003501,,Solidago : Brown,Solidago : Brown,0,1,0.0000,1.1500,FLOWER/PLANT,No
+,ING-003503,,Solidago : Orange,Solidago : Orange,0,1,0.0000,1.1500,FLOWER/PLANT,No
+,ING-003507,,Solidago : White,Solidago : White,0,1,0.0000,1.1500,FLOWER/PLANT,No
+,ING-003600,,Statice : Assorted,Statice : Assorted,0,1,0.0000,1.2000,FLOWER/PLANT,No
+,ING-003601,,Statice : Blue,Statice : Blue,0,1,0.0000,1.2000,FLOWER/PLANT,No
+,ING-003602,,Statice : Orange,Statice : Orange,0,1,0.0000,1.2000,FLOWER/PLANT,No
+,ING-003605,,Statice : Red,Statice : Red,0,1,0.0000,1.2000,FLOWER/PLANT,No
+,ING-003607,,Statice : Yellow,Statice : Yellow,0,1,0.0000,1.2000,FLOWER/PLANT,No
+,ING-003800,,Tissue Paper : Green,Tissue Paper : Green,0,1,0.0000,0.0700,HARDGOOD,No
+,ING-003802,,Tissue Paper : Red,Tissue Paper : Red,0,1,0.0000,0.0700,HARDGOOD,No
+,ING-004001,,Rose - Spray : Blue,Rose - Spray : Blue,0,1,0.0000,1.2700,FLOWER/PLANT,No
+,ING-004007,,Rose - Spray : Purple,Rose - Spray : Purple,0,1,0.0000,1.2700,FLOWER/PLANT,No
+,ING-005003,,Square Box : #15 Extra Large,Square Box : #15 Extra Large,0,1,0.0000,3.9500,HARDGOOD,No
+,ING-006001,,Square Gift Box : Red & Gold,Square Gift Box : Red & Gold,0,1,0.0000,2.0000,HARDGOOD,No
+,ING-008000,,Vase Large : Clear,Vase Large : Clear,0,1,0.0000,1.5900,HARDGOOD,No
+,ING-008001,,Beer : IPA,Beer : IPA,0,1,0.0000,2.5000,GOURMET,No
+,ING-008002,,Beer : Lager,Beer : Lager,0,1,0.0000,2.5000,GOURMET,No
+,ING-100006,,Eucalyptus :,Eucalyptus :,0,1,0.0000,0.8600,FLOWER/PLANT,No
+,ING-100007,,Flower Bag :,Flower Bag :,0,1,0.0000,0.0500,HARDGOOD,No
+,ING-100008,,Flower Food :,Flower Food :,0,1,0.0000,0.0500,HARDGOOD,No
+,ING-100009,,Gum :,Gum :,0,1,0.0000,0.8500,FLOWER/PLANT,No
+,ING-100014,,Rubber Band :,Rubber Band :,0,1,0.0000,0.0100,HARDGOOD,No
