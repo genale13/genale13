@@ -1,0 +1,15 @@
+To: Ashraf
+Subject: AU Joomla file v17 (your "v13"): discontinued codes removed
+
+Hi Ashraf,
+
+The new Joomla file is Joomla_AU-Recipes-Prices_v17.xlsx (our number; in your thread it is the next file after v12).
+
+1. No recipe line in the file has a discontinued code with a quantity. I checked every product, not only the 313 of your list.
+2. Gourmet Items (ING-1180) is replaced by real items: Large Box of Chocolates, Sorini Chocolates and gourmet tea. The cost stays the same.
+3. Lindor and Bridge Mix have no code in the Joomla list. They use Large Box of Chocolates and Sorini Chocolates for now.
+4. Joomla has no active fruit code. The fruit products are set to Status N, with the fruit rows at 0. Please add the v6 fruit codes (ING-001700 to ING-001706). Then I send a file that sets them back to Y.
+5. The 55 new hampers and the new SKUs are not in the export. Please create them first.
+6. The file is built on the export of 26 Nov. Please send a new export if Joomla changed after that date.
+
+Thanks,
