@@ -1,0 +1,10 @@
+id,sku,unit,description,Name,Add-on,is-active,Price USD,Price AUD,Type,"Old code (in list au_4, gone in au_6)",Master name,Recipe lines
+,ING-000303,,"Balloon : ""It’s a Boy""","Balloon : ""It’s a Boy""",0,1,0.0000,1.0000,HARDGOOD,ING-1004,"Balloons ""Its a boy""",1
+,ING-000304,,"Balloon : ""It's a girl""","Balloon : ""It's a girl""",0,1,0.0000,1.0000,HARDGOOD,ING-1005,"Balloons ""Its a girl""",1
+,ING-000605,,Card : Standard,Card : Standard,1,1,0.0000,0.5000,HARDGOOD,ING-1007,Greeting Card,1022
+,,,Daisy poms white (no v6 code in the artifact),Daisy poms white (no v6 code in the artifact),0,1,0.0000,1.2900,FLOWER/PLANT,ING-1104,Daisy poms white,8
+,ING-001903,,Gerbera - Standard : Pink,Gerbera - Standard : Pink,0,1,0.0000,1.4500,FLOWER/PLANT,ING-1105,Gerbera Daisies Pink,135
+,ING-004000,,Rose - Spray : Assorted,Rose - Spray : Assorted,0,1,0.0000,1.2900,FLOWER/PLANT,ING-1200,roses spray assorted,52
+,,,Gourmet Coffee (artifact: no v6 code; Joomla has ING-002004 Gourmet : Coffee Regular - 15g),Gourmet Coffee (artifact: no v6 code; Joomla has ING-002004 Gourmet : Coffee Regular - 15g),0,1,0.0000,1.0000,GOURMET,ING-1203,Gourmet Coffee,115
+,,,Regular Red Wine (artifact: no v6 code),Regular Red Wine (artifact: no v6 code),1,1,0.0000,4.0000,GOURMET,ING-1205,Regular Red Wine,83
+,ING-005002,,Square Box : #13 Large,Square Box : #13 Large,1,1,0.0000,1.2800,HARDGOOD,ING-1500,Square Box #13 / Gift Basket Box - Large,64
