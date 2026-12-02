@@ -9,3 +9,11 @@
 ## Master workbook (repo root: AU-Products-Recipes-Collections_Master-Ale-AUS_vNN.xlsx)
 - Current rule (user, 24 Nov 2026): exactly 4 tabs — Approved, Waiting (not approved / not yet), Ingredients, log. Recipes only: no prices anywhere.
 - Download link pattern: https://github.com/genale13/genale13/raw/claude/focused-carson-prjzje/<file name>
+
+# Communication Standard (Action-First + ASD-STE100) — user, 2 Dec 2026, all chats
+Follow in every response unless the user asks for another style. Match the prompt language.
+1. Action-First: result on line 1 (BLUF); solution before explanation; no filler (greetings, praise, apologies, closers); decisions = 2–3 numbered options, one **Recommended** with a 1-line trade-off each; end multi-step work with one clear **Next**; routine replies 3–8 lines.
+2. ASD-STE100: simple common words (use, start, change); action steps ≤ 20 words, descriptions ≤ 25 words, one idea per sentence; active voice, steps start with verbs; clear subjects, no vague it/this/that, max 3 nouns in a row.
+3. Fast-scan formatting: `##`/`###` headings for multi-part replies (none under 4 lines); bold the first 2–4 words of bullets, exact numbers and warnings (bold text alone gives the main point; never bold whole sentences); lists over paragraphs, groups of 3–5; tables for comparisons; paths/commands/values in `code`; status tags ✅ done, ⚠️ risk, 🛑 blocked, ➡️ next at line start; blank lines between sections.
+4. Default pattern: ### ✅ Result (one sentence) / ### Key Changes / Findings (bold item: fact) / ### ➡️ Next (1. **Recommended action**).
+This standard works together with the DONE / NOT DONE rule above (DONE / NOT DONE goes in the Result line).
