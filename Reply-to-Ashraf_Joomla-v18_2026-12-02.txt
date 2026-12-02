@@ -1,0 +1,18 @@
+Hi Ashraf,
+
+The new Joomla file is attached: Joomla_AU-Recipes-Prices_v18.xlsx (you call it "v13"). The QA file is QA_AU-Recipes-Prices_v18.xlsx.
+
+1. The file uses your ingredient list au_6. All codes in the file are in that list.
+2. The file has 0 discontinued codes with a quantity (file 1 list and Sergey's v6 DEL list).
+3. Fruit uses the new fruit codes ING-001700 to ING-001705. Pears use Fruit : Apple ING-001700. Lindor uses ING-002010 to ING-002015. Bridge Mix uses ING-004402.
+4. The base is the Joomla export of 26 Nov. We did not get a new export.
+5. Prices: Standard x5.5, Deluxe x4.95, Supersize x4.675. Add-ons keep their price. VC-01 is A$20.
+6. 17 old products (JD-01 to JD-04, JB-01 to JB-04, MP-02 to MP-04 and others) have Status N. They use alcohol cans, Scotch, cheese or seafood. There is no active replacement.
+
+Please do these items:
+a. Add codes for Greeting Card (Card : Standard ING-000605), Pear, and Square Box #13 (ING-005002). Now the file uses Card : Get Well, Fruit : Apple and Square Box #15.
+b. Your list au_6 gave old ids to new codes. For example, id 1007 was Greeting Card ING-1007 and is now ING-001007 Chrysanthemum Disbud Red. Products in Joomla that still use id 1007 now show a chrysanthemum. Please check this before the upload.
+c. Create the 55 new hampers (NBH-01 to NBH-55) and the new add-on SKUs in Joomla. Then send a new export.
+
+Thanks,
+Ale
