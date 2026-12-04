@@ -1,0 +1,879 @@
+id,sku,unit,description,Name,Add-on,is-active,"Price USD","Price AUD",Type
+3,ING-3,,"Alstroemeria Purple","Alstroemeria Purple",0,1,0.0000,1.0000,FLOWER/PLANT
+5,ING-5,,"Alstroemeria Red","Alstroemeria Red",0,1,0.0000,1.0000,FLOWER/PLANT
+7,ING-7,,"Alstroemeria White","Alstroemeria White",0,1,0.0000,1.0000,FLOWER/PLANT
+9,ING-9,,"Alstroemeria Yellow","Alstroemeria Yellow",0,1,0.0000,1.0000,FLOWER/PLANT
+11,ING-11,,,"Asiatic Lily Orange",0,1,0.0000,1.5000,FLOWER/PLANT
+13,ING-13,,,"Asiatic Lily Pink",0,1,0.0000,1.5000,FLOWER/PLANT
+15,ING-15,,,"Asiatic Lily Red",0,1,0.0000,1.5000,FLOWER/PLANT
+17,ING-17,,,"Asiatic Lily White",0,1,0.0000,1.5000,FLOWER/PLANT
+19,ING-19,,,"Asiatic Lily Yellow",0,1,0.0000,1.5000,FLOWER/PLANT
+21,ING-21,,,Aspidistra,0,1,0.0000,0.9300,FLOWER/PLANT
+23,ING-23,,"Baby's Breath","Baby's Breath",0,1,0.0000,0.8600,FLOWER/PLANT
+25,ING-25,,,"Bear Grass",0,1,0.0000,0.0000,FLOWER/PLANT
+27,ING-27,,,"Birds of Paradise",0,1,0.0000,1.3000,FLOWER/PLANT
+29,ING-29,,,"Carnation Bi-color",0,1,0.0000,1.1100,FLOWER/PLANT
+31,ING-31,,"Carnation Orange","Carnation Orange",0,1,0.0000,1.1800,FLOWER/PLANT
+33,ING-33,,"Carnation Peach","Carnation Peach",0,1,0.0000,1.0400,FLOWER/PLANT
+35,ING-35,,"Carnation Pink","Carnation Pink",0,1,0.0000,1.1800,FLOWER/PLANT
+37,ING-37,,"Carnation Purple","Carnation Purple",0,1,0.0000,1.1800,FLOWER/PLANT
+39,ING-39,,"Carnation Red","Carnation Red",0,1,0.0000,1.1800,FLOWER/PLANT
+41,ING-41,,"Carnation White","Carnation White",0,1,0.0000,1.1800,FLOWER/PLANT
+43,ING-43,,"Carnation Yellow","Carnation Yellow",0,1,0.0000,1.1800,FLOWER/PLANT
+49,ING-49,,,"Roses Black Baccarat",0,1,0.0000,1.3000,FLOWER/PLANT
+53,ING-53,,"Roses Peach","Roses Peach",0,1,0.0000,1.0300,FLOWER/PLANT
+55,ING-55,,"Roses Pink","Roses Pink",0,1,0.0000,1.0300,FLOWER/PLANT
+57,ING-57,,"Roses White","Roses White",0,1,0.0000,1.0300,FLOWER/PLANT
+59,ING-59,,"Roses Yellow","Roses Yellow",0,1,0.0000,1.0300,FLOWER/PLANT
+61,ING-61,,,"Calla Lilies White",0,1,0.0000,1.4800,FLOWER/PLANT
+63,ING-63,,,"Calla Lilies Yellow",0,1,0.0000,1.4800,FLOWER/PLANT
+65,ING-65,,,"Calla Lilies Orange",0,1,0.0000,1.4800,FLOWER/PLANT
+67,ING-67,,,"Calla Lilies Pink",0,1,0.0000,1.4800,FLOWER/PLANT
+69,ING-69,,,"Calla Lilies Red",0,1,0.0000,1.4800,FLOWER/PLANT
+71,ING-71,,,"Calla Lilies Lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+73,ING-73,,,"Calla Lilies Dark Purple",0,1,0.0000,1.4800,FLOWER/PLANT
+75,ING-75,,,"Calla Lilies Green",0,1,0.0000,0.0000,FLOWER/PLANT
+77,ING-77,,,"Mini Calla Lilies White",0,1,0.0000,1.4800,FLOWER/PLANT
+79,ING-79,,,"Mini Calla Lilies Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+81,ING-81,,,"Mini Calla Lilies Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+83,ING-83,,,"Mini Calla Lilies Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+85,ING-85,,,"Mini Calla Lilies Red",0,1,0.0000,0.0000,FLOWER/PLANT
+87,ING-87,,,"Mini Calla Lilies Lavender",0,1,0.0000,1.4800,FLOWER/PLANT
+89,ING-89,,,"Mini Calla Lilies Dark Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+105,ING-105,,,"Carnations Hot Pink",0,1,0.0000,1.1800,FLOWER/PLANT
+107,ING-107,,"Carnations Cream","Carnations Cream",0,1,0.0000,1.0400,FLOWER/PLANT
+109,ING-109,,"Mini Carnations White","Mini Carnations White",0,1,0.0000,1.1200,FLOWER/PLANT
+111,ING-111,,"Mini Carnations Pink","Mini Carnations Pink",0,1,0.0000,1.1200,FLOWER/PLANT
+113,ING-113,,"Mini Carnations Purple","Mini Carnations Purple",0,1,0.0000,1.1200,FLOWER/PLANT
+115,ING-115,,"Mini Carnations Red","Mini Carnations Red",0,1,0.0000,1.1200,FLOWER/PLANT
+117,ING-117,,"Mini Carnation Yellow","Mini Carnation Yellow",0,1,0.0000,1.1200,FLOWER/PLANT
+119,ING-119,,"Mini Carnations Orange","Mini Carnations Orange",0,1,0.0000,1.1200,FLOWER/PLANT
+121,ING-121,,"Mini Carnations Cream","Mini Carnations Cream",0,1,0.0000,0.9400,FLOWER/PLANT
+123,ING-123,,"Gerbera Daisies Red","Gerbera Daisies Red",0,1,0.0000,1.5800,FLOWER/PLANT
+125,ING-125,,"Gerbera Daisies White","Gerbera Daisies White",0,1,0.0000,1.5800,FLOWER/PLANT
+127,ING-127,,"Gerbera Daisies Yellow","Gerbera Daisies Yellow",0,1,0.0000,1.5800,FLOWER/PLANT
+129,ING-129,,"Gerbera Daisies Light Pink","Gerbera Daisies Light Pink",0,1,0.0000,1.5500,FLOWER/PLANT
+131,ING-131,,"Gerbera Daisies Hot Pink","Gerbera Daisies Hot Pink",0,1,0.0000,1.5800,FLOWER/PLANT
+133,ING-133,,"Gerbera Daisies Orange","Gerbera Daisies Orange",0,1,0.0000,1.5800,FLOWER/PLANT
+135,ING-135,,,"Oriental Lilies White",0,1,0.0000,1.4800,FLOWER/PLANT
+137,ING-137,,,"Oriental Lilies Pink",0,1,0.0000,1.4800,FLOWER/PLANT
+151,ING-151,,"Roses Purple","Roses Purple",0,1,0.0000,1.0300,FLOWER/PLANT
+153,ING-153,,"Roses Cream","Roses Cream",0,1,0.0000,1.0300,FLOWER/PLANT
+155,ING-155,,"Roses Hot Pink","Roses Hot Pink",0,1,0.0000,1.0300,FLOWER/PLANT
+157,ING-157,,"Roses Spray Red","Roses Spray Red",0,1,0.0000,1.2700,FLOWER/PLANT
+177,ING-177,,"Roses Spray Yellow","Roses Spray Yellow",0,1,0.0000,1.2700,FLOWER/PLANT
+179,ING-179,,"Roses Spray Orange","Roses Spray Orange",0,1,0.0000,1.2700,FLOWER/PLANT
+181,ING-181,,"Roses Spray Pink","Roses Spray Pink",0,1,0.0000,1.2700,FLOWER/PLANT
+183,ING-183,,"Roses Spray Hot Pink","Roses Spray Hot Pink",0,1,0.0000,1.2700,FLOWER/PLANT
+185,ING-185,,"Roses Spray White","Roses Spray White",0,1,0.0000,1.2700,FLOWER/PLANT
+187,ING-187,,"Roses Spray Cream","Roses Spray Cream",0,1,0.0000,1.2700,FLOWER/PLANT
+189,ING-189,,,"Lisianthus Purple",0,1,0.0000,1.3000,FLOWER/PLANT
+191,ING-191,,,"Lisianthus Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+193,ING-193,,,"Lisianthus White",0,1,0.0000,0.0000,FLOWER/PLANT
+195,ING-195,,,"Hydrangea White",0,1,0.0000,1.3000,FLOWER/PLANT
+197,ING-197,,,"Hydrangea Blue",0,1,0.0000,1.3000,FLOWER/PLANT
+199,ING-199,,,"Hydrangea Green",0,1,0.0000,1.3000,FLOWER/PLANT
+201,ING-201,,"Hypericum Berries Red","Hypericum Berries Red",0,1,0.0000,0.8000,FLOWER/PLANT
+203,ING-203,,"Hypericum Berries Pink","Hypericum Berries Pink",0,1,0.0000,0.8000,FLOWER/PLANT
+205,ING-205,,"Hypericum Berries Green","Hypericum Berries Green",0,1,0.0000,0.8000,FLOWER/PLANT
+229,ING-229,,"Limonium Purple","Limonium Purple",0,1,0.0000,0.9100,FLOWER/PLANT
+231,ING-231,,"Limonium Pink","Limonium Pink",0,1,0.0000,0.9100,FLOWER/PLANT
+233,ING-233,,,"Snapdragons White",0,1,0.0000,1.9400,FLOWER/PLANT
+235,ING-235,,,"Snapdragons Yellow",0,1,0.0000,1.9400,FLOWER/PLANT
+237,ING-237,,,"Snapdragons Orange",0,1,0.0000,1.9400,FLOWER/PLANT
+239,ING-239,,,"Snapdragons Pink",0,1,0.0000,1.9400,FLOWER/PLANT
+241,ING-241,,"Ruscus Israeli","Ruscus Israeli",0,1,0.0000,0.7500,FLOWER/PLANT
+243,ING-243,,,"Ruscus Italian",0,1,0.0000,0.9300,FLOWER/PLANT
+245,ING-245,,,"Cymbidium Orchids White (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+247,ING-247,,,"Cymbidium Orchids Pink (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+249,ING-249,,,"Cymbidium Orchids Purple (small)",0,1,0.0000,2.0400,FLOWER/PLANT
+251,ING-251,,,"Cymbidium Orchids Green (small)",0,1,0.0000,2.0400,FLOWER/PLANT
+253,ING-253,,,"Cymbidium Orchids Yellow (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+255,ING-255,,,"Cymbidium Orchids White (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+257,ING-257,,,"Cymbidium Orchids Pink (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+259,ING-259,,,"Cymbidium Orchids Purple (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+261,ING-261,,,"Cymbidium Orchids Green (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+263,ING-263,,,"Cymbidium Orchids Yellow (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+265,ING-265,,,"Dendrobium Orchids White",0,1,0.0000,1.9700,FLOWER/PLANT
+267,ING-267,,,"Dendrobium Orchids Lavender",0,1,0.0000,1.9700,FLOWER/PLANT
+269,ING-269,,,"Tulips Yellow",0,1,0.0000,2.0700,FLOWER/PLANT
+271,ING-271,,,"Tulips Orange",0,1,0.0000,2.0700,FLOWER/PLANT
+273,ING-273,,,"Tulips Light Pink",0,1,0.0000,2.0700,FLOWER/PLANT
+275,ING-275,,,"Tulips Red",0,1,0.0000,2.0700,FLOWER/PLANT
+277,ING-277,,,"Tulips White",0,1,0.0000,2.0700,FLOWER/PLANT
+279,ING-279,,,"Chrysanthemum Daisies White",0,1,0.0000,1.2100,FLOWER/PLANT
+281,ING-281,,,"Chrysanthemum Daisies Purple",0,1,0.0000,1.2100,FLOWER/PLANT
+283,ING-283,,,"Chrysanthemum Daisies Lavender",0,1,0.0000,1.2100,FLOWER/PLANT
+285,ING-285,,,"Chrysanthemum Daisies Yellow",0,1,0.0000,1.2100,FLOWER/PLANT
+289,ING-289,,"Limonium White","Limonium White",0,1,0.0000,0.9100,FLOWER/PLANT
+291,ING-291,,,"Stock White",0,1,0.0000,1.9400,FLOWER/PLANT
+293,ING-293,,,"Stock Pink",0,1,0.0000,1.9400,FLOWER/PLANT
+295,ING-295,,"Statice White","Statice White",0,1,0.0000,1.2000,FLOWER/PLANT
+297,ING-297,,"Statice Pink","Statice Pink",0,1,0.0000,1.2000,FLOWER/PLANT
+299,ING-299,,,"Fuji Spider Mums White",0,1,0.0000,1.2000,FLOWER/PLANT
+301,ING-301,,,"Fuji Spider Mums Lavender",0,1,0.0000,1.2000,FLOWER/PLANT
+303,ING-000303,,"Balloon : ""It’s a Boy""","Balloon : ""It’s a Boy""",0,1,0.0000,1.0000,HARDGOOD
+304,ING-000304,,"Balloon : ""It's a girl""","Balloon : ""It's a girl""",0,1,0.0000,1.0000,HARDGOOD
+305,ING-305,,"Cushion Daisy Lavender","Cushion Daisy Lavender",0,1,0.0000,1.2900,FLOWER/PLANT
+307,ING-307,,"Cushion Daisy Yellow","Cushion Daisy Yellow",0,1,0.0000,1.2900,FLOWER/PLANT
+309,ING-309,,,Solidago,0,1,0.0000,1.3000,FLOWER/PLANT
+311,ING-311,,,Gladiolus,0,1,0.0000,0.0000,FLOWER/PLANT
+313,ING-313,,,Delphinium,0,1,0.0000,1.7000,FLOWER/PLANT
+315,ING-315,,"Statice Purple","Statice Purple",0,1,0.0000,1.2000,FLOWER/PLANT
+317,ING-317,,"Stock Purple","Stock Purple",0,1,0.0000,1.9400,FLOWER/PLANT
+321,ING-321,,,"Bells of Ireland",0,1,0.0000,1.3000,FLOWER/PLANT
+323,ING-323,,,Iris,0,1,0.0000,0.8500,FLOWER/PLANT
+325,ING-325,,,Leucadendron,0,1,0.0000,1.3000,FLOWER/PLANT
+327,ING-327,,"Viburnum Green Stem","Viburnum Green Stem",0,1,0.0000,0.8500,FLOWER/PLANT
+329,ING-329,,,"Lily Grass",0,1,0.0000,0.9300,FLOWER/PLANT
+341,ING-341,,,"Salal Lemon Leaf",0,1,0.0000,0.7500,FLOWER/PLANT
+343,ING-343,,,"Tiki Tree Fern",0,1,0.0000,0.0000,FLOWER/PLANT
+345,ING-345,,"Roses Red","Roses Red",0,1,0.0000,1.0300,FLOWER/PLANT
+347,ING-347,,,"Sunflowers Small",0,1,0.0000,1.5000,FLOWER/PLANT
+349,ING-349,,,"Sunflowers Medium",0,1,0.0000,1.7000,FLOWER/PLANT
+381,ING-381,,,"Dendrobium Orchids purple",0,1,0.0000,1.8400,FLOWER/PLANT
+383,ING-383,,,"Delphinium blue",0,1,0.0000,1.9500,FLOWER/PLANT
+385,ING-385,,"Limonium Yellow","Limonium Yellow",0,1,0.0000,0.9100,FLOWER/PLANT
+387,ING-387,,,"Satin wrapped stems",0,1,0.0000,0.0000,HARDGOOD
+391,ING-391,,,"Satin chocolate",1,1,0.0000,2.3200,GOURMET
+395,ING-395,,,"ribbon accent",1,1,0.0000,0.0000,HARDGOOD
+397,ING-397,,,"gold wire wrapped stem",0,1,0.0000,0.0000,HARDGOOD
+401,ING-401,,,"Satin Tulle Fabric",0,1,0.0000,0.0000,HARDGOOD
+405,ING-405,,,"Organza Tied Stems",0,1,0.0000,0.0000,HARDGOOD
+409,ING-409,,,"Tulle Fabric",0,1,0.0000,0.0000,HARDGOOD
+413,ING-413,,"Satin ribbon","Satin ribbon",0,1,0.0000,0.3000,HARDGOOD
+417,ING-417,,,"organza ribbon bow",1,1,0.0000,0.2300,HARDGOOD
+425,ING-425,,,"Organza Ribbon Handtied Stems",0,1,0.0000,0.0000,HARDGOOD
+427,ING-427,,"Roses Orange","Roses Orange",0,1,0.0000,1.0300,FLOWER/PLANT
+429,ING-429,,"Roses light pink","Roses light pink",0,1,0.0000,1.3000,FLOWER/PLANT
+433,ING-433,,"Chrysanthemum Button Green","Chrysanthemum Button Green",0,1,0.0000,1.3400,FLOWER/PLANT
+437,ING-437,,"Roses Lavender","Roses Lavender",0,1,0.0000,1.1100,FLOWER/PLANT
+445,ING-445,,"Carnations Light Pink","Carnations Light Pink",0,1,0.0000,1.0400,FLOWER/PLANT
+455,ING-455,,,"Freesia White",0,1,0.0000,1.3000,FLOWER/PLANT
+461,ING-461,,,"Chrysanthemum Cushion white",0,1,0.0000,1.2100,FLOWER/PLANT
+557,ING-557,,"Cushion Daisy White","Cushion Daisy White",0,1,0.0000,1.3900,FLOWER/PLANT
+575,ING-575,,,"Lycopodium Stem",0,1,0.0000,0.0000,FLOWER/PLANT
+577,ING-577,,,"Satin Ribbon Green",0,1,0.0000,0.0000,HARDGOOD
+583,ING-583,,,"Fuji Spider Mums Green",0,1,0.0000,1.2000,FLOWER/PLANT
+585,ING-585,,,"Fuji Spider Mums No Colour Shown",0,1,0.0000,1.2000,FLOWER/PLANT
+588,ING-588,,,"Tulips Purple",0,1,0.0000,2.0700,FLOWER/PLANT
+589,ING-589,,,"Agapanthus blue",0,1,0.0000,0.0000,FLOWER/PLANT
+591,ING-591,,,"Agapanthus white",0,1,0.0000,0.0000,FLOWER/PLANT
+593,ING-593,,,"acacia green",0,1,0.0000,0.0000,FLOWER/PLANT
+595,ING-595,,,"acacia purple",0,1,0.0000,0.0000,FLOWER/PLANT
+597,ING-597,,,"Allium white",0,1,0.0000,0.0000,FLOWER/PLANT
+599,ING-599,,,"Allium purple",0,1,0.0000,0.0000,FLOWER/PLANT
+601,ING-601,,,"Allium Lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+603,ING-603,,,"Amaryllis red",0,1,0.0000,0.0000,FLOWER/PLANT
+605,ING-000605,,"Card : Standard","Card : Standard",1,1,0.0000,0.5000,HARDGOOD
+607,ING-607,,,"Amaryllis white",0,1,0.0000,0.0000,FLOWER/PLANT
+609,ING-609,,,"Amaryllis pink",0,1,0.0000,0.0000,FLOWER/PLANT
+611,ING-611,,,"Anemone white",0,1,0.0000,0.0000,FLOWER/PLANT
+613,ING-613,,,"Anemone Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+615,ING-615,,,"Anemone Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+617,ING-617,,,"Anemone Red",0,1,0.0000,0.0000,FLOWER/PLANT
+619,ING-619,,,"Anemone Blue",0,1,0.0000,0.0000,FLOWER/PLANT
+621,ING-621,,,"Anthurium pink",0,1,0.0000,0.0000,FLOWER/PLANT
+623,ING-623,,,"Anthurium peach",0,1,0.0000,0.0000,FLOWER/PLANT
+625,ING-625,,,"Anthurium red",0,1,0.0000,0.0000,FLOWER/PLANT
+627,ING-627,,,"Anthurium green",0,1,0.0000,0.0000,FLOWER/PLANT
+629,ING-629,,,"Aranda/Aranthera Orchids red",0,1,0.0000,0.0000,FLOWER/PLANT
+631,ING-631,,,"Aranda/Aranthera Orchids Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+633,ING-633,,,"Aranda/Aranthera Orchids yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+635,ING-635,,,"Asclepia Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+637,ING-637,,,"Aster Purple",0,1,0.0000,0.7900,FLOWER/PLANT
+639,ING-639,,,"Aster pink",0,1,0.0000,0.7900,FLOWER/PLANT
+641,ING-641,,,"Aster white",0,1,0.0000,0.7900,FLOWER/PLANT
+643,ING-643,,,"Astilbe Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+645,ING-645,,,"Astilbe Red",0,1,0.0000,0.0000,FLOWER/PLANT
+647,ING-647,,,"Astilbe White",0,1,0.0000,0.0000,FLOWER/PLANT
+649,ING-649,,,"Banana Leaf Green",0,1,0.0000,0.0000,FLOWER/PLANT
+651,ING-651,,,"Billy Balls Silver",0,1,0.0000,0.0000,FLOWER/PLANT
+653,ING-653,,,"Bouvardia white",0,1,0.0000,0.0000,FLOWER/PLANT
+655,ING-655,,,"Bouvardia pink",0,1,0.0000,0.0000,FLOWER/PLANT
+657,ING-657,,,"Bouvardia light pink",0,1,0.0000,0.0000,FLOWER/PLANT
+659,ING-659,,,"Boxwood greenery",0,1,0.0000,0.0000,FLOWER/PLANT
+661,ING-661,,,"Bupleurum greenery",0,1,0.0000,0.9300,FLOWER/PLANT
+663,ING-663,,,"Campanulas pink",0,1,0.0000,1.4700,FLOWER/PLANT
+665,ING-665,,,"Campanulas purple",0,1,0.0000,1.4700,FLOWER/PLANT
+667,ING-667,,,"Cattleya Orchid white",0,1,0.0000,0.0000,FLOWER/PLANT
+669,ING-669,,,"Cattleya Orchid lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+671,ING-671,,,"Celosia purple",0,1,0.0000,0.0000,FLOWER/PLANT
+673,ING-673,,,"Celosia yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+675,ING-675,,,"Celosia orange",0,1,0.0000,0.0000,FLOWER/PLANT
+677,ING-677,,,"Cocculus greenery",0,1,0.0000,0.9300,FLOWER/PLANT
+679,ING-679,,,"Cornflower blue",0,1,0.0000,0.0000,FLOWER/PLANT
+681,ING-681,,,"Craspedia Billy Balls yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+683,ING-683,,,"Daffodils yellow",0,1,0.0000,1.3000,FLOWER/PLANT
+685,ING-685,,,"Daffodils yellow-white",0,1,0.0000,0.0000,FLOWER/PLANT
+687,ING-687,,,"Daffodils white",0,1,0.0000,0.0000,FLOWER/PLANT
+689,ING-689,,,"Daffodils mini yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+691,ING-691,,,"Dahlia white",0,1,0.0000,0.0000,FLOWER/PLANT
+693,ING-693,,,"Dahlia red",0,1,0.0000,0.0000,FLOWER/PLANT
+695,ING-695,,,"Dahlia yellow",0,1,0.0000,1.3000,FLOWER/PLANT
+697,ING-697,,,"Dahlia purple",0,1,0.0000,0.0000,FLOWER/PLANT
+699,ING-699,,,"Dahlia pink",0,1,0.0000,1.3000,FLOWER/PLANT
+701,ING-701,,,"Dahlia orange",0,1,0.0000,1.3000,FLOWER/PLANT
+703,ING-703,,,"Dianthus pink",0,1,0.0000,0.0000,FLOWER/PLANT
+705,ING-705,,,"Dianthus green",0,1,0.0000,1.0400,FLOWER/PLANT
+707,ING-707,,,"Dianthus white",0,1,0.0000,0.0000,FLOWER/PLANT
+709,ING-709,,,"Dianthus red",0,1,0.0000,0.0000,FLOWER/PLANT
+711,ING-711,,,"Dianthus pink & white",0,1,0.0000,0.0000,FLOWER/PLANT
+713,ING-713,,,"Dusty Miller frosted sage green",0,1,0.0000,0.0000,FLOWER/PLANT
+715,ING-715,,,"Football Mums white",0,1,0.0000,0.0000,FLOWER/PLANT
+717,ING-717,,,"Foxtail Fern green",0,1,0.0000,0.0000,FLOWER/PLANT
+721,ING-721,,,"Freesia orange",0,1,0.0000,0.0000,FLOWER/PLANT
+723,ING-723,,,"Freesia yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+725,ING-725,,,"Freesia pink",0,1,0.0000,0.0000,FLOWER/PLANT
+727,ING-727,,,"Gaillardia orange",0,1,0.0000,0.0000,FLOWER/PLANT
+729,ING-729,,,"Garden Rose yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+731,ING-731,,,"Garden Rose pink",0,1,0.0000,0.0000,FLOWER/PLANT
+733,ING-733,,,"Garden Rose red",0,1,0.0000,0.0000,FLOWER/PLANT
+735,ING-735,,,"Garden Rose white",0,1,0.0000,0.0000,FLOWER/PLANT
+737,ING-737,,,"Gardenia (no stem) white",0,1,0.0000,0.0000,FLOWER/PLANT
+739,ING-739,,,"Gardenia with stem smaller white",0,1,0.0000,0.0000,FLOWER/PLANT
+741,ING-741,,,"Ginger Flower pink",0,1,0.0000,0.0000,FLOWER/PLANT
+743,ING-743,,,"Gladiolus green",0,1,0.0000,1.3000,FLOWER/PLANT
+745,ING-745,,,"Gladiolus red",0,1,0.0000,1.3000,FLOWER/PLANT
+747,ING-747,,,"Gladiolus orange",0,1,0.0000,0.0000,FLOWER/PLANT
+749,ING-749,,,"Gladiolus hot pink",0,1,0.0000,0.0000,FLOWER/PLANT
+751,ING-751,,,"Gladiolus light pink",0,1,0.0000,0.0000,FLOWER/PLANT
+753,ING-753,,,"Gladiolus white",0,1,0.0000,1.3000,FLOWER/PLANT
+755,ING-755,,,"Godetias white",0,1,0.0000,0.0000,FLOWER/PLANT
+757,ING-757,,,"Godetias red",0,1,0.0000,0.0000,FLOWER/PLANT
+759,ING-759,,,"Godetias pink",0,1,0.0000,0.0000,FLOWER/PLANT
+761,ING-761,,,"Hyacinths white",0,1,0.0000,0.0000,FLOWER/PLANT
+763,ING-763,,,"Hyacinths yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+765,ING-765,,,"Hyacinths purple",0,1,0.0000,0.0000,FLOWER/PLANT
+767,ING-767,,,"Hyacinths pink",0,1,0.0000,0.0000,FLOWER/PLANT
+769,ING-769,,,"Kale purple",0,1,0.0000,0.0000,FLOWER/PLANT
+771,ING-771,,,"Kale green/white",0,1,0.0000,1.3000,FLOWER/PLANT
+773,ING-773,,,"Kangaroo Paw orange",0,1,0.0000,0.0000,FLOWER/PLANT
+775,ING-775,,,"Kangaroo Paw yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+779,ING-779,,,"Asiatic Lily peach",0,1,0.0000,1.6000,FLOWER/PLANT
+791,ING-791,,,"Larkspur white",0,1,0.0000,0.0000,FLOWER/PLANT
+793,ING-793,,,"Larkspur lavender",0,1,0.0000,1.3000,FLOWER/PLANT
+795,ING-795,,,"Larkspur dark pink",0,1,0.0000,0.0000,FLOWER/PLANT
+797,ING-797,,,"Larkspur light pink",0,1,0.0000,0.0000,FLOWER/PLANT
+799,ING-799,,,"Leucadendron JESTER green",0,1,0.0000,0.0000,FLOWER/PLANT
+801,ING-801,,,"Leucadendron JESTER red",0,1,0.0000,0.0000,FLOWER/PLANT
+803,ING-803,,,"Leucadendron SAFARI",0,1,0.0000,0.0000,FLOWER/PLANT
+805,ING-805,,,"Leucadendron SILVER TREE mint",0,1,0.0000,0.0000,FLOWER/PLANT
+807,ING-807,,,"Leucadendron SILVER TREE silver",0,1,0.0000,0.0000,FLOWER/PLANT
+809,ING-809,,,"Liatris purple",0,1,0.0000,0.0000,FLOWER/PLANT
+813,ING-813,,,"Lilac purple",0,1,0.0000,0.0000,FLOWER/PLANT
+815,ING-815,,,"Lilac white",0,1,0.0000,0.0000,FLOWER/PLANT
+823,ING-823,,,"Lisianthus yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+825,ING-825,,,"Matsumoto pink",0,1,0.0000,0.0000,FLOWER/PLANT
+827,ING-827,,,"Matsumoto white",0,1,0.0000,1.3000,FLOWER/PLANT
+829,ING-829,,,"Matsumoto purple",0,1,0.0000,0.0000,FLOWER/PLANT
+831,ING-831,,,"Matsumoto yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+833,ING-833,,,"Mokara Orchid orange",0,1,0.0000,0.0000,FLOWER/PLANT
+835,ING-835,,,"Mokara Orchid pink",0,1,0.0000,0.0000,FLOWER/PLANT
+837,ING-837,,,"Mokara Orchid yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+839,ING-839,,,"Mokara Orchid red",0,1,0.0000,0.0000,FLOWER/PLANT
+841,ING-841,,,"Myrtle long green",0,1,0.0000,0.9300,FLOWER/PLANT
+843,ING-843,,,"Oncidium Orchid yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+845,ING-845,,,"Peonies hot pink",0,1,0.0000,0.0000,FLOWER/PLANT
+847,ING-847,,,"Peonies white",0,1,0.0000,0.0000,FLOWER/PLANT
+849,ING-849,,,"Peonies red",0,1,0.0000,0.0000,FLOWER/PLANT
+851,ING-851,,,"Peonies pink",0,1,0.0000,0.0000,FLOWER/PLANT
+853,ING-853,,,"Pittosporum green",0,1,0.0000,0.0000,FLOWER/PLANT
+855,ING-855,,,"Pittosporum Variegated",0,1,0.0000,0.9300,FLOWER/PLANT
+857,ING-857,,,"Protea red",0,1,0.0000,1.3000,FLOWER/PLANT
+859,ING-859,,,"Protea yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+863,ING-863,,,"Protea KING white with pink",0,1,0.0000,0.0000,FLOWER/PLANT
+865,ING-865,,,"Protea green",0,1,0.0000,0.0000,FLOWER/PLANT
+867,ING-867,,,"Protea Pink Ice pink",0,1,0.0000,0.0000,FLOWER/PLANT
+869,ING-869,,,"Protea Pink Repens pink and yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+871,ING-871,,,"Protea pink with black tips",0,1,0.0000,0.0000,FLOWER/PLANT
+873,ING-873,,,"Queen Annes Lace white",0,1,0.0000,0.0000,FLOWER/PLANT
+875,ING-875,,,"Ranunculus yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+877,ING-877,,,"Ranunculus orange",0,1,0.0000,0.0000,FLOWER/PLANT
+879,ING-879,,,"Ranunculus burgundy",0,1,0.0000,0.0000,FLOWER/PLANT
+883,ING-883,,,"Ranunculus red",0,1,0.0000,0.0000,FLOWER/PLANT
+885,ING-885,,,"Rice Flower white",0,1,0.0000,0.0000,FLOWER/PLANT
+887,ING-887,,,"Scabiosa white",0,1,0.0000,0.0000,FLOWER/PLANT
+889,ING-889,,,"Scabiosa burgundy",0,1,0.0000,0.0000,FLOWER/PLANT
+891,ING-891,,,"Scabiosa black",0,1,0.0000,0.0000,FLOWER/PLANT
+893,ING-893,,,"Sedum Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+895,ING-895,,,"Stonecrop pink",0,1,0.0000,0.0000,FLOWER/PLANT
+897,ING-897,,,"Seeded Eucalyptus",0,1,0.0000,0.9300,FLOWER/PLANT
+899,ING-899,,,"Star of Bethlehem orange",0,1,0.0000,0.0000,FLOWER/PLANT
+901,ING-901,,,"Star of Bethlehem white",0,1,0.0000,0.0000,FLOWER/PLANT
+903,ING-903,,,"Steel Grass",0,1,0.0000,0.0000,FLOWER/PLANT
+905,ING-905,,,"Stephanotis white",0,1,0.0000,0.0000,FLOWER/PLANT
+907,ING-907,,,"Trachelium green",0,1,0.0000,0.0000,FLOWER/PLANT
+909,ING-909,,,"Trachelium purple",0,1,0.0000,0.0000,FLOWER/PLANT
+911,ING-911,,,"Trachelium white",0,1,0.0000,0.0000,FLOWER/PLANT
+913,ING-913,,,"Vanda Orchids purple/blue",0,1,0.0000,0.0000,FLOWER/PLANT
+915,ING-915,,,"Veronica purplish blue",0,1,0.0000,0.0000,FLOWER/PLANT
+917,ING-917,,,"Veronica pink",0,1,0.0000,0.0000,FLOWER/PLANT
+919,ING-919,,,"Veronica white",0,1,0.0000,0.0000,FLOWER/PLANT
+921,ING-921,,,"Viburnum white",0,1,0.0000,0.0000,FLOWER/PLANT
+923,ING-923,,,"Wax white",0,1,0.0000,1.3000,FLOWER/PLANT
+927,ING-927,,,"Wax light pink",0,1,0.0000,0.0000,FLOWER/PLANT
+929,ING-929,,,"Wax darkpink",0,1,0.0000,0.0000,FLOWER/PLANT
+931,ING-931,,,"Wax lavender",0,1,0.0000,1.3000,FLOWER/PLANT
+933,ING-933,,,"Roses bi-colour (Cream and Pink)",0,1,0.0000,1.3000,FLOWER/PLANT
+934,ING-934,,,"Roses bi-colour (Red Yellow)",0,1,0.0000,1.3000,FLOWER/PLANT
+935,ING-935,,,"Fuji Spider Mums Bronze",0,1,0.0000,1.2000,FLOWER/PLANT
+937,ING-937,,,"Freesia Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+938,ING-938,,,Pearls,0,1,0.0000,0.0000,FLOWER/PLANT
+939,ING-939,,"ribbon pink","ribbon pink",1,1,0.0000,0.2000,HARDGOOD
+940,ING-940,,,"hypericum Berries Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+941,ING-941,,"Chrysanthemum Button White","Chrysanthemum Button White",0,1,0.0000,1.3400,FLOWER/PLANT
+942,ING-942,,"Chrysanthemum button Pink","Chrysanthemum button Pink",0,1,0.0000,1.3400,FLOWER/PLANT
+943,ING-943,,,"Roses Spray Bi-Color (Pink and Orange)",0,1,0.0000,1.3900,FLOWER/PLANT
+945,ING-945,,"Chrysanthemum button Yellow","Chrysanthemum button Yellow",0,1,0.0000,1.3400,FLOWER/PLANT
+946,ING-946,,,"Tulips bi-color (Pink and white)",0,1,0.0000,2.0500,FLOWER/PLANT
+947,ING-947,,,"Roses Spray Bi-Color (Yellow and Orange)",0,1,0.0000,1.3900,FLOWER/PLANT
+948,ING-948,,,"Oriental Lilies Bi-color (Pink and White)",0,1,0.0000,0.0000,FLOWER/PLANT
+949,ING-949,,"Chrysanthemum Daisies Red","Chrysanthemum Daisies Red",0,1,0.0000,1.3900,FLOWER/PLANT
+953,ING-953,,,"Ranunculus White",0,1,0.0000,0.0000,FLOWER/PLANT
+954,ING-954,,,"Phalaenopsis Orchid White",0,1,0.0000,1.9700,FLOWER/PLANT
+955,ING-955,,,"areca palm leaf",0,1,0.0000,0.9300,FLOWER/PLANT
+956,ING-956,,,"ranunculus Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+957,ING-957,,,"Dianthus Hot pink",0,1,0.0000,0.0000,FLOWER/PLANT
+958,ING-958,,,"solidago Green",0,1,0.0000,1.1500,FLOWER/PLANT
+959,ING-959,,,"Garden Rose Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+960,ING-960,,"Roses Spray Peach","Roses Spray Peach",0,1,0.0000,1.2700,FLOWER/PLANT
+961,ING-961,,,"Lisianthus Lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+962,ING-962,,,"freesia Red",0,1,0.0000,0.0000,FLOWER/PLANT
+963,ING-963,,,"Stock Cream",0,1,0.0000,1.9400,FLOWER/PLANT
+964,ING-964,,,"roses Green",0,1,0.0000,1.3000,FLOWER/PLANT
+966,ING-966,,,"Amaranthus Hanging Green",0,1,0.0000,0.0000,FLOWER/PLANT
+968,ING-968,,,"Chrysanthemum Daisies Orange",0,1,0.0000,1.2100,FLOWER/PLANT
+969,ING-969,,,"Tulips bi-color (Yellow and Red)",0,1,0.0000,2.0700,FLOWER/PLANT
+970,ING-970,,"Roses Assorted","Roses Assorted",0,1,0.0000,1.0300,FLOWER/PLANT
+971,ING-971,,"Carnations Assorted","Carnations Assorted",0,1,0.0000,1.1800,FLOWER/PLANT
+972,ING-972,,"Mini Carnation Assorted","Mini Carnation Assorted",0,1,0.0000,1.1200,FLOWER/PLANT
+973,ING-973,,,"Cymbidium Orchids Lavender (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+974,ING-974,,,"Cymbidium Orchids Lavender (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+975,ING-975,,,"Cymbidium Orchids Orange (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+976,ING-976,,,"Cymbidium Orchids Orange (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+977,ING-977,,,"Cymbidium Orchids Burgundy (small)",0,1,0.0000,0.0000,FLOWER/PLANT
+978,ING-978,,,"Cymbidium Orchids Burgundy (large)",0,1,0.0000,0.0000,FLOWER/PLANT
+979,ING-979,,"Alstroemeria Pink","Alstroemeria Pink",0,1,0.0000,1.0000,FLOWER/PLANT
+987,ING-987,,,"Dendrobium Orchids Verigated White/lavender",0,1,0.0000,1.9700,FLOWER/PLANT
+988,ING-988,,,"eucalyptus baby blue",0,1,0.0000,0.9300,FLOWER/PLANT
+989,ING-989,,,"Truffles 200g",1,1,0.0000,2.5000,GOURMET
+990,ING-990,,"Glass Vase Clear","Glass Vase Clear",1,1,0.0000,1.2200,HARDGOOD
+991,ING-991,,,Sprengeri,0,1,0.0000,1.3000,FLOWER/PLANT
+992,ING-992,,"18"" wreath form","18"" wreath form",0,1,0.0000,9.8100,HARDGOOD
+993,ING-993,,,"Galax Leaves",0,1,0.0000,0.0000,FLOWER/PLANT
+995,ING-995,,"Chrysanthemum Spray purple","Chrysanthemum Spray purple",0,1,0.0000,1.3400,FLOWER/PLANT
+997,ING-997,,,Huckleberry,0,1,0.0000,0.9300,FLOWER/PLANT
+998,ING-998,,"Floral Foam","Floral Foam",0,1,0.0000,0.4500,HARDGOOD
+999,ING-999,,,"Bowl tape green (1 yard)",0,1,0.0000,0.1000,HARDGOOD
+1000,ING-1000,,,"Casket saddle double black",0,1,0.0000,2.3800,HARDGOOD
+1001,ING-1001,,,"Balloons ""I Love You""",0,1,0.0000,0.0000,HARDGOOD
+1002,ING-1002,,,"Balloons red",0,1,0.0000,0.0000,HARDGOOD
+1003,ING-1003,,,"Balloons blue",0,1,0.0000,0.0000,HARDGOOD
+1004,ING-1004,,"Balloons ""Its a boy""","Balloons ""Its a boy""",0,1,0.0000,1.0400,HARDGOOD
+1005,ING-1005,,"Balloons ""Its a girl""","Balloons ""Its a girl""",0,1,0.0000,0.9400,HARDGOOD
+1006,ING-1006,,,"Truffles 100g",1,1,0.0000,1.5000,GOURMET
+1007,ING-1007,,"Greeting Card","Greeting Card",1,1,0.0000,0.0400,HARDGOOD
+1008,ING-1008,,"$100 Gift Certificate","$100 Gift Certificate",0,1,0.0000,25.0000,HARDGOOD
+1009,ING-1009,,"$200 Gift Certificate","$200 Gift Certificate",0,1,0.0000,50.0000,HARDGOOD
+1010,ING-1010,,"$20 Gift Certificate","$20 Gift Certificate",0,1,0.0000,5.0000,HARDGOOD
+1011,ING-1011,,"Alstroemeria assorted","Alstroemeria assorted",0,1,0.0000,1.0000,FLOWER/PLANT
+1012,ING-1012,,"pink vase","pink vase",1,1,0.0000,0.9300,HARDGOOD
+1013,ING-1013,,"Daisy poms assorted","Daisy poms assorted",0,1,0.0000,1.3900,FLOWER/PLANT
+1014,ING-1014,,"Daisy poms lavender","Daisy poms lavender",0,1,0.0000,1.2900,FLOWER/PLANT
+1015,ING-1015,,"Daisy poms yellow","Daisy poms yellow",0,1,0.0000,1.3900,FLOWER/PLANT
+1016,ING-1016,,"Mini Carnations Hot Pink","Mini Carnations Hot Pink",0,1,0.0000,1.1200,FLOWER/PLANT
+1017,ING-1017,,,"Cedar boughs",0,1,0.0000,1.5000,FLOWER/PLANT
+1018,ING-1018,,,"Douglas fir",0,1,0.0000,1.2000,FLOWER/PLANT
+1019,ING-1019,,,"Holiday ribbon",0,1,0.0000,0.2500,HARDGOOD
+1020,ING-1020,,"Red Vase","Red Vase",1,1,0.0000,1.0500,HARDGOOD
+1021,ING-1021,,,"candy cane",0,1,0.0000,0.4000,GOURMET
+1022,ING-1022,,,Oregonia,0,1,0.0000,0.9300,FLOWER/PLANT
+1023,ING-1023,,"Casket saddle single green","Casket saddle single green",0,1,0.0000,2.3800,HARDGOOD
+1024,ING-1024,,"Chrysanthemum Spray yellow","Chrysanthemum Spray yellow",0,1,0.0000,1.3400,FLOWER/PLANT
+1025,ING-1025,,"Anniversary Designer stems","Anniversary Designer stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1026,ING-1026,,"Birthday Designer Stems","Birthday Designer Stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1027,ING-1027,,"Sympathy Designer stems","Sympathy Designer stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1028,ING-1028,,"Designer Collection stems","Designer Collection stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1029,ING-1029,,"XMas Designer stems","XMas Designer stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1030,ING-1030,,,"Chrysanthemum button bronze",0,1,0.0000,1.2100,FLOWER/PLANT
+1031,ING-1031,,"Alstroemeria orange","Alstroemeria orange",0,1,0.0000,1.0000,FLOWER/PLANT
+1032,ING-1032,,"Gerbera Daisies Bi-colour","Gerbera Daisies Bi-colour",0,1,0.0000,1.5500,FLOWER/PLANT
+1033,ING-1033,,Eryngium,Eryngium,0,1,0.0000,0.8600,FLOWER/PLANT
+1034,ING-1034,,"Chrysanthemum spray red","Chrysanthemum spray red",0,1,0.0000,1.3400,FLOWER/PLANT
+1035,ING-1035,,,"Mylar Balloon",1,1,0.0000,0.0000,HARDGOOD
+1036,ING-1036,,"Mini Gerbera yellow","Mini Gerbera yellow",0,1,0.0000,1.5800,FLOWER/PLANT
+1037,ING-1037,,"Chrysanthemum spray green","Chrysanthemum spray green",0,1,0.0000,1.3400,FLOWER/PLANT
+1038,ING-1038,,,"Spiral Eucalyptus",0,1,0.0000,0.9300,FLOWER/PLANT
+1039,ING-1039,,"Chrysanthemum Spray White","Chrysanthemum Spray White",0,1,0.0000,1.3400,FLOWER/PLANT
+1040,ING-1040,,"Teddy Bear","Teddy Bear",1,1,0.0000,2.1100,HARDGOOD
+1041,ING-1041,,"Birthday Balloon","Birthday Balloon",1,1,0.0000,0.9800,HARDGOOD
+1042,ING-1042,,,"Ming Fern",0,1,0.0000,0.9300,FLOWER/PLANT
+1043,ING-1043,,,"Ivy variegated",0,1,0.0000,0.9300,FLOWER/PLANT
+1044,ING-1044,,,18,0,1,0.0000,1.0000,FLOWER/PLANT
+1045,ING-1045,,,"Rhamnus green",0,1,0.0000,0.0000,FLOWER/PLANT
+1046,ING-1046,,,"aralia leaves",0,1,0.0000,0.0000,FLOWER/PLANT
+1047,ING-1047,,,"pitta negra",0,1,0.0000,1.3000,FLOWER/PLANT
+1048,ING-1048,,,"Stargazer Lily",0,1,0.0000,1.0000,FLOWER/PLANT
+1049,ING-1049,,,"Gladiolus yellow",0,1,0.0000,1.3000,FLOWER/PLANT
+1050,ING-1050,,"Roses bi-colour (Orange)","Roses bi-colour (Orange)",0,1,0.0000,1.3000,FLOWER/PLANT
+1051,ING-1051,,"Mini Gerbera Orange","Mini Gerbera Orange",0,1,0.0000,1.5800,FLOWER/PLANT
+1052,ING-1052,,,"Oriental Lily assorted",0,1,0.0000,0.0000,FLOWER/PLANT
+1053,ING-1053,,"red candle","red candle",1,1,0.0000,1.2800,HARDGOOD
+1054,ING-1054,,"pine cone","pine cone",0,1,0.0000,0.2500,HARDGOOD
+1055,ING-1055,,"Roses Coral","Roses Coral",0,1,0.0000,1.1100,FLOWER/PLANT
+1056,ING-1056,,"Gerbera Daisies assorted","Gerbera Daisies assorted",0,1,0.0000,1.5800,FLOWER/PLANT
+1057,ING-1057,,,"Balloons Congratulations",0,1,0.0000,0.0000,HARDGOOD
+1058,ING-1058,,,"Balloon (solid colour)",0,1,0.0000,0.0000,HARDGOOD
+1059,ING-1059,,,"Sword Fern",0,1,0.0000,0.9300,FLOWER/PLANT
+1060,ING-1060,,,"Ivy Green",0,1,0.0000,0.0000,FLOWER/PLANT
+1061,ING-1061,,"Carnation Lavender","Carnation Lavender",0,1,0.0000,1.0400,FLOWER/PLANT
+1062,ING-1062,,"Carnation Fuscia","Carnation Fuscia",0,1,0.0000,1.0400,FLOWER/PLANT
+1063,ING-1063,,"Chrysanthemum Spray Lavender","Chrysanthemum Spray Lavender",0,1,0.0000,1.3900,FLOWER/PLANT
+1064,ING-1064,,"30"" Cross","30"" Cross",0,1,0.0000,12.8000,HARDGOOD
+1065,ING-1065,,,"Chrysanthemum Daisies Pink",0,1,0.0000,1.2100,FLOWER/PLANT
+1066,ING-1066,,"Hand blown vase","Hand blown vase",1,1,0.0000,1.1000,HARDGOOD
+1067,ING-1067,,,"Chocolatier Gift Box 80g",1,1,0.0000,1.8500,GOURMET
+1068,ING-1068,,,"Heart Chocolates",1,1,0.0000,2.3200,GOURMET
+1069,ING-1069,,,"sympathy urn",0,1,0.0000,1.0000,HARDGOOD
+1070,ING-1070,,,"Leptospermum white",0,1,0.0000,0.0000,FLOWER/PLANT
+1071,ING-1071,,,"Stock Lavender",0,1,0.0000,1.9400,FLOWER/PLANT
+1072,ING-1072,,,Gypsophila,0,1,0.0000,1.3300,FLOWER/PLANT
+1073,ING-1073,,,"Lily LA Hybrid pink",0,1,0.0000,1.6000,FLOWER/PLANT
+1074,ING-1074,,,"Gladiolus Pink",0,1,0.0000,1.3000,FLOWER/PLANT
+1075,ING-1075,,,"Larkspur Pink",0,1,0.0000,1.3000,FLOWER/PLANT
+1076,ING-1076,,,"Larkspur Purple",0,1,0.0000,1.3000,FLOWER/PLANT
+1077,ING-1077,,,"Parvifolia Eucalyptus",0,1,0.0000,0.9300,FLOWER/PLANT
+1078,ING-1078,,,Ornithogalum,0,1,0.0000,0.0000,FLOWER/PLANT
+1079,ING-1079,,,"white pine",0,1,0.0000,0.3000,FLOWER/PLANT
+1080,ING-1080,,"Christmas bow","Christmas bow",1,1,0.0000,0.2500,HARDGOOD
+1081,ING-1081,,,"Solidago yellow",0,1,0.0000,1.1500,FLOWER/PLANT
+1082,ING-1082,,,"Hydrangea Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+1083,ING-1083,,"Mini Gerbera Peach","Mini Gerbera Peach",0,1,0.0000,1.5500,FLOWER/PLANT
+1084,ING-1084,,"Carnation Green","Carnation Green",0,1,0.0000,1.1800,FLOWER/PLANT
+1085,ING-1085,,"15"" wreath form","15"" wreath form",0,1,0.0000,4.6500,HARDGOOD
+1086,ING-1086,,,"Emerald Palm",0,1,0.0000,1.3000,FLOWER/PLANT
+1087,ING-1087,,"Mini Gerbera Hot Pink","Mini Gerbera Hot Pink",0,1,0.0000,1.5800,FLOWER/PLANT
+1088,ING-1088,,"Balloons ""Get Well""","Balloons ""Get Well""",0,1,0.0000,0.8200,HARDGOOD
+1089,ING-1089,,,"Happy Face Balloon",1,1,0.0000,0.0000,HARDGOOD
+1090,ING-1090,,"Chrysanthemum button red","Chrysanthemum button red",0,1,0.0000,1.3400,FLOWER/PLANT
+1091,ING-1091,,,"Chrysanthemum cushion bronze",0,1,0.0000,1.2100,FLOWER/PLANT
+1092,ING-1092,,,"Chrysanthemum cushion yellow",0,1,0.0000,1.2100,FLOWER/PLANT
+1093,ING-1093,,,"Chrysanthemum cushion burgundy",0,1,0.0000,1.2100,FLOWER/PLANT
+1094,ING-1094,,,"Copper Beech brown",0,1,0.0000,0.0000,FLOWER/PLANT
+1095,ING-1095,,,"Phlox Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+1096,ING-1096,,,"Holly variegated",0,1,0.0000,0.9300,FLOWER/PLANT
+1097,ING-1097,,,"noble fir",0,1,0.0000,1.5000,FLOWER/PLANT
+1098,ING-1098,,"20"" Cross","20"" Cross",0,1,0.0000,12.8000,HARDGOOD
+1099,ING-1099,,,"Dianthus burgundy",0,1,0.0000,0.9400,FLOWER/PLANT
+1100,ING-1100,,,Plumosus,0,1,0.0000,1.3000,FLOWER/PLANT
+1101,ING-1101,,,"Asiatic Lily assorted",0,1,0.0000,1.6000,FLOWER/PLANT
+1102,ING-1102,,,"Snapdragons Lavender",0,1,0.0000,1.9400,FLOWER/PLANT
+1103,ING-1103,,,"Oriental Lilies Orange",0,1,0.0000,1.4800,FLOWER/PLANT
+1104,ING-1104,,"Daisy poms white","Daisy poms white",0,1,0.0000,1.3900,FLOWER/PLANT
+1105,ING-1105,,"Gerbera Daisies Pink","Gerbera Daisies Pink",0,1,0.0000,1.5800,FLOWER/PLANT
+1106,ING-1106,,"Chrysanthemum button lavender","Chrysanthemum button lavender",0,1,0.0000,1.3900,FLOWER/PLANT
+1107,ING-1107,,,"Snapdragons Purple",0,1,0.0000,1.9400,FLOWER/PLANT
+1108,ING-1108,,,"Hydrangea Pink",0,1,0.0000,1.3000,FLOWER/PLANT
+1109,ING-1109,,,"Hydrangea Lavender",0,1,0.0000,1.3000,FLOWER/PLANT
+1110,ING-1110,,,"Gladiolus Lavender",0,1,0.0000,1.3000,FLOWER/PLANT
+1111,ING-1111,,,"Stargazer Lily white",0,1,0.0000,1.0000,FLOWER/PLANT
+1112,ING-1112,,"Daisy poms purple","Daisy poms purple",0,1,0.0000,1.3900,FLOWER/PLANT
+1113,ING-1113,,"Chrysanthemum spray orange","Chrysanthemum spray orange",0,1,0.0000,1.3400,FLOWER/PLANT
+1114,ING-1114,,,"Tulips Pink",0,1,0.0000,2.0700,FLOWER/PLANT
+1115,ING-1115,,"Alstroemeria Lavender","Alstroemeria Lavender",0,1,0.0000,1.0000,FLOWER/PLANT
+1116,ING-1116,,,"Freesia Lavender",0,1,0.0000,1.3000,FLOWER/PLANT
+1117,ING-1117,,"Limonium Lavender","Limonium Lavender",0,1,0.0000,1.1700,FLOWER/PLANT
+1118,ING-1118,,,"Cosmos Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+1119,ING-1119,,,"Cymbidium Orchids brown",0,1,0.0000,2.0400,FLOWER/PLANT
+1120,ING-1120,,,"Magnolia Leaves",0,1,0.0000,0.0000,FLOWER/PLANT
+1121,ING-1121,,,"Chocolatier Gift Box 140g",1,1,0.0000,4.0000,GOURMET
+1122,ING-1122,,,"Snapdragons Assorted",0,1,0.0000,1.9400,FLOWER/PLANT
+1123,ING-1123,,,"Balloons white",0,1,0.0000,0.0000,HARDGOOD
+1124,ING-1124,,"Large Teddy Bear","Large Teddy Bear",1,1,0.0000,6.9700,HARDGOOD
+1125,ING-1125,,,"Blooming Plant",0,1,0.0000,2.3700,FLOWER/PLANT
+1126,ING-1126,,,"Green Plant",0,1,0.0000,2.3700,FLOWER/PLANT
+1127,ING-1127,,,"Kalanchoe Plant",0,1,0.0000,2.3700,FLOWER/PLANT
+1128,ING-1128,,,"Daisy poms green",0,1,0.0000,1.2100,FLOWER/PLANT
+1129,ING-1129,,,"4 Poinsettia",0,1,0.0000,2.3700,FLOWER/PLANT
+1130,ING-1130,,,"6"" Poinsettia",0,1,0.0000,2.3700,FLOWER/PLANT
+1131,ING-1131,,,"white candle",0,1,0.0000,1.0000,HARDGOOD
+1132,ING-1132,,,"Roses single colour",0,1,0.0000,1.3000,FLOWER/PLANT
+1133,ING-1133,,,"Green tropical plant",0,1,0.0000,1.3000,FLOWER/PLANT
+1134,ING-1134,,,"Oriental Lilies Yellow",0,1,0.0000,1.4800,FLOWER/PLANT
+1135,ING-1135,,"Carnation Hot Pink","Carnation Hot Pink",0,1,0.0000,0.9400,FLOWER/PLANT
+1136,ING-1136,,,"White blooming plant",0,1,0.0000,2.3700,FLOWER/PLANT
+1137,ING-1137,,"Premium Red Wine","Premium Red Wine",1,1,0.0000,6.9500,GOURMET
+1138,ING-1138,,"Premium White Wine","Premium White Wine",1,1,0.0000,6.9500,GOURMET
+1139,ING-1139,,,"Chrysanthemum Daisies Burgundy",0,1,0.0000,1.2100,FLOWER/PLANT
+1140,ING-1140,,,"dendrobium orchids",0,1,0.0000,1.9700,FLOWER/PLANT
+1141,ING-1141,,,"Chrysanthemum cushion lavender",0,1,0.0000,1.2100,FLOWER/PLANT
+1142,ING-1142,,,solidaster,0,1,0.0000,0.0000,FLOWER/PLANT
+1143,ING-1143,,,"ti leaves variegated",0,1,0.0000,0.0000,FLOWER/PLANT
+1144,ING-1144,,,"Delphinium purple",0,1,0.0000,1.9500,FLOWER/PLANT
+1145,ING-1145,,,"Wax Pink",0,1,0.0000,1.3000,FLOWER/PLANT
+1146,ING-1146,,,"Orchids assorted",0,1,0.0000,2.5000,FLOWER/PLANT
+1147,ING-1147,,"Mini Gerbera Pink","Mini Gerbera Pink",0,1,0.0000,1.5800,FLOWER/PLANT
+1148,ING-1148,,,"Chrysanthemum Daisies Blue",0,1,0.0000,1.2100,FLOWER/PLANT
+1149,ING-1149,,"Gerbera Daisies Peach","Gerbera Daisies Peach",0,1,0.0000,1.5500,FLOWER/PLANT
+1150,ING-1150,,"Mini Gerbera Red","Mini Gerbera Red",0,1,0.0000,1.5800,FLOWER/PLANT
+1151,ING-1151,,,"ti leaves red",0,1,0.0000,0.0000,FLOWER/PLANT
+1152,ING-1152,,,"tiger lilies assorted",0,1,0.0000,1.4800,FLOWER/PLANT
+1153,ING-1153,,"Chrysanthemum button purple","Chrysanthemum button purple",0,1,0.0000,1.3400,FLOWER/PLANT
+1154,ING-1154,,,"Aster Hot Pink",0,1,0.0000,1.3000,FLOWER/PLANT
+1155,ING-1155,,,"Lisianthus Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1156,ING-1156,,"Statice Lavender","Statice Lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+1157,ING-1157,,,"Stargazer Lily pink",0,1,0.0000,1.0000,FLOWER/PLANT
+1158,ING-1158,,"Stargazer Lily Yellow","Stargazer Lily Yellow",0,1,0.0000,1.0000,FLOWER/PLANT
+1159,ING-1159,,"Valentine Designer stems","Valentine Designer stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1160,ING-1160,,,Euonymus,0,1,0.0000,0.0000,FLOWER/PLANT
+1161,ING-1161,,"Alstroemeria Pink/White","Alstroemeria Pink/White",0,1,0.0000,0.9800,FLOWER/PLANT
+1178,ING-1178,,,"Tulips Assorted",0,1,0.0000,2.0700,FLOWER/PLANT
+1179,ING-1179,,,Banksia,0,1,0.0000,1.3000,FLOWER/PLANT
+1180,ING-1180,,"Gourmet Items","Gourmet Items",0,1,0.0000,2.3200,GOURMET
+1181,ING-1181,,Beer,Beer,1,1,0.0000,2.5000,GOURMET
+1182,ING-1182,,,Cheese,0,1,0.0000,3.0000,GOURMET
+1183,ING-1183,,,"Small Teddy Bear",1,1,0.0000,2.0000,HARDGOOD
+1184,ING-1184,,,"Assorted Inventory Flowers",0,1,0.0000,1.0800,FLOWER/PLANT
+1185,ING-1185,,,Basket,1,1,0.0000,1.5000,FLOWER/PLANT
+1186,ING-1186,,,"Iris Blue",0,1,0.0000,0.7400,FLOWER/PLANT
+1187,ING-1187,,"Plastic Design Bowl","Plastic Design Bowl",1,1,0.0000,1.0000,HARDGOOD
+1188,ING-1188,,,"Red Ribbon",1,1,0.0000,0.2000,HARDGOOD
+1189,ING-1189,,"Red Bow","Red Bow",1,1,0.0000,0.1700,HARDGOOD
+1190,ING-1190,,,"Classic Potted Orchid 14""",0,1,0.0000,0.0000,FLOWER/PLANT
+1191,ING-1191,,,"Shredded Paper",0,1,0.0000,0.1500,HARDGOOD
+1192,ING-1192,,Cellophane,Cellophane,0,1,0.0000,0.0700,HARDGOOD
+1193,ING-1193,,"Carnations Blue","Carnations Blue",0,1,0.0000,1.1800,FLOWER/PLANT
+1194,ING-1194,,,"18"" Open Heart Oasis",0,1,0.0000,5.3200,HARDGOOD
+1195,ING-1195,,,"Fresh Fruits",0,1,0.0000,1.0000,GOURMET
+1196,ING-1196,,,"can Jack Daniels/Cola pre-mix",1,1,0.0000,3.0000,GOURMET
+1197,ING-1197,,,"can Jim Beam/Cola pre-mix",1,1,0.0000,3.0000,GOURMET
+1198,ING-1198,,"Sparkling white wine","Sparkling white wine",1,1,0.0000,4.9500,GOURMET
+1199,ING-1199,,,"bottle McAllister Scotch",0,1,0.0000,15.0000,GOURMET
+1200,ING-1200,,"roses spray assorted","roses spray assorted",0,1,0.0000,1.2700,FLOWER/PLANT
+1202,ING-1202,,"gourmet tea","gourmet tea",0,1,0.0000,1.5000,GOURMET
+1203,ING-1203,,,"Gourmet Coffee",0,1,0.0000,1.9200,GOURMET
+1204,ING-1204,,"Regular White Wine","Regular White Wine",1,1,0.0000,4.9500,GOURMET
+1205,ING-1205,,"Regular Red Wine","Regular Red Wine",1,1,0.0000,4.9500,GOURMET
+1206,ING-1206,,,"LINDT RED",0,1,0.0000,3.2400,GOURMET
+1207,ING-1207,,,"LINDT GOLD",0,1,0.0000,3.2400,GOURMET
+1208,ING-1208,,,"LINDT EXCELLANCE BAR",0,1,0.0000,2.1600,GOURMET
+1209,ING-1209,,,"LINDT BAR 100g",0,1,0.0000,3.5300,GOURMET
+1210,ING-1210,,,"Can of Seafood",0,1,0.0000,2.5000,GOURMET
+1211,ING-1211,,,Pineapple,0,1,0.0000,3.4800,GOURMET
+1212,ING-1212,,"Mason Jar","Mason Jar",1,1,0.0000,0.5100,HARDGOOD
+1213,ING-1213,,,"Twillings Tea",0,1,0.0000,1.2000,GOURMET
+1214,ING-1214,,,"Highland Select Tea",0,1,0.0000,1.5000,GOURMET
+1215,ING-1215,,"Bloomex Flower Box","Bloomex Flower Box",1,1,0.0000,1.3800,HARDGOOD
+1216,ING-1216,,"Wolf Blass Red","Wolf Blass Red",1,1,0.0000,6.9500,GOURMET
+1217,ING-1217,,"Wolf Blass White","Wolf Blass White",1,1,0.0000,6.9500,GOURMET
+1218,ING-1218,,"VDAY Card","VDAY Card",1,1,0.0000,0.0400,HARDGOOD
+1219,ING-1219,,"Christmas Card","Christmas Card",1,1,0.0000,0.0400,HARDGOOD
+1220,ING-1220,,,"California Rail Fruit Candies",0,1,0.0000,2.2900,GOURMET
+1221,ING-1221,,,"Almond Roca",0,1,0.0000,2.3200,GOURMET
+1222,ING-1222,,,"Sorrento Hot Cocoa Mix",0,1,0.0000,2.2000,GOURMET
+1223,ING-1223,,,"Chocolate Wafers",0,1,0.0000,2.3200,GOURMET
+1224,ING-1224,,,"Nuts - Almonds",0,1,0.0000,2.3200,GOURMET
+1225,ING-1225,,,"Petite de Fruits Candy",0,1,0.0000,2.3200,GOURMET
+1226,ING-1226,,,"Cream Puffs",0,1,0.0000,2.3200,GOURMET
+1227,ING-1227,,,"Chocolate Crackle Cookies",0,1,0.0000,2.3200,GOURMET
+1228,ING-1228,,,"Peppermint Chocolate Cream Filled Rolled Wafers",0,1,0.0000,2.3200,GOURMET
+1229,ING-1229,,,"Chocolate Milano Biscotti",0,1,0.0000,2.3200,GOURMET
+1230,ING-1230,,,coculos,0,1,0.0000,1.3600,FLOWER/PLANT
+1231,ING-1231,,,cordeline,0,1,0.0000,1.3600,FLOWER/PLANT
+1232,ING-1232,,,"disbuds yellow",0,1,0.0000,1.3400,FLOWER/PLANT
+1233,ING-1233,,,"matsumoto red",0,1,0.0000,1.3600,FLOWER/PLANT
+1235,ING-1235,,,Palma,0,1,0.0000,1.3000,FLOWER/PLANT
+1236,ING-1236,,,"Brown Craft Paper Wrap",0,1,0.0000,0.0900,HARDGOOD
+1237,ING-1237,,"raffia string","raffia string",1,1,0.0000,0.0400,HARDGOOD
+1238,ING-1238,,,"Purple Disbuds",0,1,0.0000,1.3400,FLOWER/PLANT
+1240,ING-1240,,,"solidago pink",0,1,0.0000,1.1500,FLOWER/PLANT
+1241,ING-1241,,,"dianthus purple",0,1,0.0000,0.0000,FLOWER/PLANT
+1242,ING-1242,,,"solidago hot pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1243,ING-1243,,,"solidago purple",0,1,0.0000,1.1500,FLOWER/PLANT
+1244,ING-1244,,,"solidago blue",0,1,0.0000,0.0000,FLOWER/PLANT
+1245,ING-1245,,,"solidago red",0,1,0.0000,1.1500,FLOWER/PLANT
+1246,ING-1246,,,"centrepiece tray",0,1,0.0000,1.0100,FLOWER/PLANT
+1249,ING-1249,,,"Flower Box - Red",1,1,0.0000,0.0000,HARDGOOD
+1250,ING-1250,,,"Flower Box - White",1,1,0.0000,0.0000,HARDGOOD
+1251,ING-1251,,"Gift Basket Box - Small","Gift Basket Box - Small",1,1,0.0000,1.6500,HARDGOOD
+1252,ING-1252,,"Gift Basket Box - Medium","Gift Basket Box - Medium",1,1,0.0000,2.2200,HARDGOOD
+1253,ING-1253,,"Gift Basket Box - Large","Gift Basket Box - Large",1,1,0.0000,1.0000,HARDGOOD
+1327,ING-1327,,"Moet & Chandon Champagne","Moet & Chandon Champagne",1,1,0.0000,68.9500,GOURMET
+1328,ING-1328,,,"OASIS FLORACAGE Grande Holder",0,1,0.0000,1.0000,HARDGOOD
+1329,ING-1329,,"Native Flowers Designer Stem","Native Flowers Designer Stem",0,1,0.0000,1.1000,FLOWER/PLANT
+1330,ING-1330,,"Chrysanthemums Daisies Pink-Mauve","Chrysanthemums Daisies Pink-Mauve",0,1,0.0000,1.3900,FLOWER/PLANT
+1331,ING-1331,,,"Mini Balloons I LOVE YOU",1,1,0.0000,0.0000,HARDGOOD
+1332,ING-1332,,,"Balloons it's a boy",1,1,0.0000,1.0400,HARDGOOD
+1333,ING-1333,,,"Balloons it's a girl",1,1,0.0000,0.9400,HARDGOOD
+1334,ING-1334,,,"Truffles 100gr",1,1,0.0000,1.2500,GOURMET
+1335,ING-1335,,,"Balloon Mylar",1,1,0.0000,0.0000,HARDGOOD
+1336,ING-1336,,"Wreath Form Large","Wreath Form Large",1,1,0.0000,9.8100,HARDGOOD
+1337,ING-1337,,,"Cross Form",1,1,0.0000,12.8000,HARDGOOD
+1338,ING-1338,,,"Premium Chocolates",1,1,0.0000,2.0000,GOURMET
+1339,ING-1339,,"Wreath Form Small","Wreath Form Small",1,1,0.0000,4.6500,HARDGOOD
+1340,ING-1340,,,Balloons,1,1,0.0000,0.0000,HARDGOOD
+1341,ING-1341,,,"Balloon Happy Face",1,1,0.0000,0.0000,HARDGOOD
+1342,ING-1342,,,"Large Box of Chocolates",1,1,0.0000,4.0000,GOURMET
+1343,ING-1343,,,Seafood,0,1,0.0000,2.5000,GOURMET
+1344,ING-1344,,,"Beer (Tall-Boy 473 ml)",0,1,0.0000,2.0000,GOURMET
+1345,ING-1345,,"Red Wine","Red Wine",1,1,0.0000,4.9500,GOURMET
+1346,ING-1346,,"White Wine","White Wine",1,1,0.0000,4.9500,GOURMET
+1347,ING-1347,,,"Sparkling wine",1,1,0.0000,4.9500,GOURMET
+1348,ING-1348,,,"Christmas Tree Mini",0,1,0.0000,0.0000,FLOWER/PLANT
+1349,ING-1349,,,"Plastic Designer White Small Urn",1,1,0.0000,0.8100,HARDGOOD
+1350,ING-1350,,Tea,Tea,0,1,0.0000,0.8400,GOURMET
+1351,ING-1351,,Coffee,Coffee,0,1,0.0000,1.1300,GOURMET
+1352,ING-1352,,,"Small Chocolates",1,1,0.0000,5.7500,GOURMET
+1353,ING-1353,,"Blue vase","Blue vase",1,1,0.0000,1.0500,HARDGOOD
+1354,ING-1354,,,"Sorini Chocolates",1,1,0.0000,1.2500,GOURMET
+1355,ING-1355,,,"Chocolate Cake",0,1,0.0000,0.0000,GOURMET
+1356,ING-1356,,,"Fudge Cake",0,1,0.0000,0.0000,GOURMET
+1357,ING-1357,,,"Coffee Cake",0,1,0.0000,0.0000,GOURMET
+1358,ING-1358,,,"Hydrangea Assorted",0,1,0.0000,1.3000,FLOWER/PLANT
+1359,ING-1359,,,"Kalanchoe white",0,1,0.0000,0.0000,FLOWER/PLANT
+1360,ING-1360,,,"Kalanchoe Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1361,ING-1361,,,"Lindt Red - 3 Piece Pack",0,1,0.0000,3.2400,GOURMET
+1362,ING-1362,,,"Lindt Gold - 2 Piece Pack",0,1,0.0000,2.1600,GOURMET
+1363,ING-1363,,,"Lindt Excellence Small Bar",0,1,0.0000,2.1600,GOURMET
+1364,ING-1364,,,"Lindt large bar (100 gr)",0,1,0.0000,3.5300,GOURMET
+1365,ING-1365,,,"Red Plastic Christmas Pot",0,1,0.0000,0.8600,HARDGOOD
+1366,ING-1366,,,"Smoked Almonds",0,1,0.0000,0.0000,GOURMET
+1367,ING-1367,,,"Plastic Designer White Large Urn",1,1,0.0000,1.2500,HARDGOOD
+1368,ING-1368,,,"Mothers Day Designer Stems",0,1,0.0000,1.0800,FLOWER/PLANT
+1370,ING-1370,,,"Purple Vase",1,1,0.0000,0.9300,HARDGOOD
+1371,ING-1371,,,"Premium Stems - Inventory",0,1,0.0000,0.8500,FLOWER/PLANT
+1372,ING-1372,,"Lindt Assorted","Lindt Assorted",0,1,0.0000,0.7000,GOURMET
+1373,ING-1373,,,Popcorn,0,1,0.0000,0.0000,GOURMET
+1374,ING-1374,,,"Gourmet CHOCOLATE Items",0,1,0.0000,2.0000,GOURMET
+1375,ING-1375,,,"Valentines theme Stems",0,1,0.0000,1.4900,FLOWER/PLANT
+1376,ING-1376,,,"Delphinium White",0,1,0.0000,1.9500,FLOWER/PLANT
+1377,ING-1377,,"$10 Gift Certificate","$10 Gift Certificate",1,1,0.0000,2.5000,HARDGOOD
+1378,ING-1378,,,"Sourdough Nuggets",0,1,0.0000,0.0000,GOURMET
+1379,ING-1379,,,"Focaccia Crackers",0,1,0.0000,0.0000,GOURMET
+1380,ING-1380,,,"Sweet Butter Cookies",0,1,0.0000,0.0000,GOURMET
+1381,ING-1381,,,"Peppermint Popcorn Crunch",0,1,0.0000,0.0000,GOURMET
+1382,ING-1382,,,"Almond Roca Butter Crunch Candy",0,1,0.0000,0.0000,GOURMET
+1383,ING-1383,,,"Bellagio Hot Cocoa",0,1,0.0000,0.0000,GOURMET
+1384,ING-1384,,,"Chocolate Truffle Cookies",0,1,0.0000,2.3200,GOURMET
+1385,ING-1385,,,"Los Olivos Wine & Cheese Biscuits",0,1,0.0000,0.0000,GOURMET
+1386,ING-1386,,,"Three Pepper Water Crackers",0,1,0.0000,0.0000,GOURMET
+1387,ING-1387,,,"Mini Balloon Mylar",1,1,0.0000,0.0000,HARDGOOD
+1388,ING-1388,,,"Mini Christmas Tree",0,1,0.0000,0.0000,FLOWER/PLANT
+1389,ING-1389,,,"Mixed Autumn Daises",0,1,0.0000,0.9400,FLOWER/PLANT
+1390,ING-1390,,,"Baci chocolates",1,1,0.0000,0.0000,GOURMET
+1391,ING-1391,,,"California Delicious chocolate chip cookies",1,1,0.0000,0.0000,GOURMET
+1392,ING-1392,,,"Caramelized Belgian biscotti",1,1,0.0000,0.0000,GOURMET
+1393,ING-1393,,,"Chambery chocolate crackle cookies",1,1,0.0000,0.0000,GOURMET
+1394,ING-1394,,,"Chocolate Classique truffles",1,1,0.0000,0.0000,GOURMET
+1395,ING-1395,,,"Dolcetto chocolate rolled wafers",1,1,0.0000,0.0000,GOURMET
+1396,ING-1396,,,"Ernest Hemingway highland select tea",1,1,0.0000,0.0000,GOURMET
+1397,ING-1397,,,"Prime Dolce truffle cookies",1,1,0.0000,0.0000,GOURMET
+1398,ING-1398,,,"Terzetto Bakery chocolate caramel cookies",0,1,0.0000,0.0000,GOURMET
+1399,ING-1399,,"Water crackers","Water crackers",0,1,0.0000,2.0000,GOURMET
+1400,ING-1400,,,"Wolfgang Puck European style coffee",0,1,0.0000,0.0000,GOURMET
+1401,ING-1401,,,"Red Rose Petals (1 rose)",1,1,0.0000,1.2000,FLOWER/PLANT
+1402,ING-1402,,,"Sorini Maxi Chocolate Pralines",1,1,0.0000,0.0000,GOURMET
+1403,ING-1403,,,"Mini Balloon",1,1,0.0000,0.0000,HARDGOOD
+1404,ING-1404,,,"Gold/Black Gift Box",1,1,0.0000,2.0000,HARDGOOD
+1405,ING-1405,,,"Kettle Fresh Chocolate Fudge",1,1,0.0000,0.0000,GOURMET
+1406,ING-1406,,,"Chocolate Salted Caramel Cookies",0,1,0.0000,0.0000,GOURMET
+1407,ING-1407,,,"Three Pepper Blend Water Crackers",0,1,0.0000,2.3200,GOURMET
+1408,ING-1408,,,"Cafe Latte Barista Blend",0,1,0.0000,0.0000,GOURMET
+1409,ING-1409,,,"Mild Quebec Cheddar Cheese",0,1,0.0000,0.0000,GOURMET
+1410,ING-1410,,,"OKA Cheese",0,1,0.0000,0.0000,GOURMET
+1411,ING-1411,,,"Balderson Royal Canadian Cheddar Cheese",0,1,0.0000,0.0000,GOURMET
+1412,ING-1412,,,"Hot Chocolate",0,1,0.0000,0.0000,GOURMET
+1413,ING-1413,,,"Vanilla Classic Caramels",0,1,0.0000,0.0000,GOURMET
+1414,ING-1414,,"Christmas Greens","Christmas Greens",0,1,0.0000,1.1500,FLOWER/PLANT
+1415,ING-1415,,,"Chocolate Dipped Truffle Cookie",0,1,0.0000,0.0000,GOURMET
+1416,ING-1416,,,"Chambery Chocolate/Raspberry Truffles",0,1,0.0000,0.0000,GOURMET
+1417,ING-1417,,,"Butter Toffee Pretzels",0,1,0.0000,0.0000,GOURMET
+1418,ING-1418,,,"Salt Water Taffy",0,1,0.0000,0.0000,GOURMET
+1419,ING-1419,,,"Brown Shredded Paper",1,1,0.0000,0.1500,HARDGOOD
+1420,ING-1420,,,"Castello Brie Cheese (120g)",1,1,0.0000,0.0000,GOURMET
+1421,ING-1421,,,"Cello Sleeve",1,1,0.0000,0.1000,HARDGOOD
+1422,ING-1422,,,"Small ribbon",1,1,0.0000,0.0500,HARDGOOD
+1423,ING-1423,,,"Planters Shelled Peanuts 200 gr",0,1,0.0000,0.0000,GOURMET
+1424,ING-1424,,,"Meat Sticks - Pepperettes",0,1,0.0000,0.0000,GOURMET
+1425,ING-1425,,,"Craft Beer 473 ml",0,1,0.0000,0.0000,GOURMET
+1426,ING-1426,,,"Assorted Mini Calla Lilies",0,1,0.0000,1.4800,FLOWER/PLANT
+1427,ING-1427,,,"Rafia Ribbon",1,1,0.0000,0.0000,HARDGOOD
+1428,ING-1428,,,"Burgandy Disbuds",0,1,0.0000,1.4900,FLOWER/PLANT
+1429,ING-1429,,,"Brown Disbuds",0,1,0.0000,1.4900,FLOWER/PLANT
+1430,ING-1430,,,"EDWARD JONES COFFEE MUG",1,1,0.0000,0.0000,HARDGOOD
+1431,ING-1431,,,"Sorrento Lemon Cookies",0,1,0.0000,0.0000,GOURMET
+1432,ING-1432,,,"Chocolate Crunch Cookie",0,1,0.0000,0.0000,GOURMET
+1433,ING-1433,,,"California Mixed Fruit Candies",0,1,0.0000,2.3200,GOURMET
+1434,ING-1434,,,"Chocolate Chip Cookies",0,1,0.0000,0.0000,GOURMET
+1435,ING-1435,,,"Peppermint Chocolate Wafers",0,1,0.0000,0.0000,GOURMET
+1436,ING-1436,,,"EDWARD JONES MASON JAR",1,1,0.0000,0.0000,HARDGOOD
+1437,ING-1437,,"Chrysanthemum spray bronze","Chrysanthemum spray bronze",0,1,0.0000,1.3900,FLOWER/PLANT
+1438,ING-1438,,,"Custom Edward Jones Mug - Things Engraved",1,1,0.0000,0.0000,HARDGOOD
+1439,ING-1439,,,"Chocolate Brownie Chips",0,1,0.0000,0.0000,GOURMET
+1440,ING-1440,,,"Silver Teddy Bear Keychain",1,1,0.0000,0.0000,HARDGOOD
+1441,ING-1441,,,"Chocolate Brownie Crisps",0,1,0.0000,0.0000,GOURMET
+1442,ING-1442,,,"Custom Bell Card",1,1,0.0000,0.0000,HARDGOOD
+1443,ING-1443,,,"Blue Ribbon/Bow",1,1,0.0000,0.0000,HARDGOOD
+1444,ING-1444,,,"MADE Assorted Chocolates",1,1,0.0000,0.0000,GOURMET
+1445,ING-1445,,,"RWB Glass Ornament",1,1,0.0000,0.0000,HARDGOOD
+1446,ING-1446,,,"Angelinas Sweet Buttery Cookies",0,1,0.0000,0.0000,GOURMET
+1447,ING-1447,,,"Sorrento Hot Chocolate",0,1,0.0000,0.0000,GOURMET
+1448,ING-1448,,,"DHL Custom Card",0,1,0.0000,0.0000,HARDGOOD
+1449,ING-1449,,,"DHL Yellow Ribbon",0,1,0.0000,0.0000,HARDGOOD
+1450,ING-1450,,,"Primo Dolce Truffle Cookies",0,1,0.0000,0.0000,GOURMET
+1451,ING-1451,,,"Custom Post Card - Martin-Brower",1,1,0.0000,0.0000,HARDGOOD
+1452,ING-1452,,,"Fontazzi Pretzels",0,1,0.0000,2.5700,GOURMET
+1454,ING-1454,,,"Custom Mug - Thing Engraved - ENG",1,1,0.0000,0.0000,HARDGOOD
+1455,ING-1455,,,"Custom Wine Glasses - Things Engraved",1,1,0.0000,0.0000,HARDGOOD
+1456,ING-1456,,,"Biscoff European Cookies",0,1,0.0000,0.0000,GOURMET
+1457,ING-1457,,,"Chocolate Cream Puffs",0,1,0.0000,0.0000,GOURMET
+1458,ING-1458,,,"Sorini Hazelnut (small)",0,1,0.0000,0.0000,GOURMET
+1459,ING-1459,,,"Sockeye Salmon",0,1,0.0000,0.0000,GOURMET
+1460,ING-1460,,,"Wild Select Tuna",1,1,0.0000,0.0000,GOURMET
+1461,ING-1461,,,"MoldMaster Custom Card (all wearing masks)",1,1,0.0000,0.2000,HARDGOOD
+1462,ING-1462,,,"Red & White Christmas Pre-Mades",0,1,0.0000,0.0000,FLOWER/PLANT
+1463,ING-1463,,,"Red Fiji",0,1,0.0000,0.0000,FLOWER/PLANT
+1464,ING-1464,,,"Custom Mug - Thing Engraved - FR",1,1,0.0000,0.0000,HARDGOOD
+1465,ING-1465,,,"Custom Pen - Things Enraved",1,1,0.0000,0.0000,HARDGOOD
+1466,ING-1466,,,"Stemless Wine Glass - Things Engraved",1,1,0.0000,0.0000,HARDGOOD
+1467,ING-1467,,,"VDAY Designer Stems",0,1,0.0000,1.4900,FLOWER/PLANT
+1468,ING-1468,,,"ROUNDED PILSNER GLASS 16OZ - TE",1,1,0.0000,0.0000,HARDGOOD
+1469,ING-1469,,,"Pussy Willow (Salix)",0,1,0.0000,0.0000,HARDGOOD
+1470,ING-1470,,"Mini Gerbera - Pink","Mini Gerbera - Pink",0,1,0.0000,1.4500,FLOWER/PLANT
+1471,ING-1471,,"Mini Gerbera - White","Mini Gerbera - White",0,1,0.0000,1.5800,FLOWER/PLANT
+1473,ING-1473,,,"Chocolate Wafer Bites",0,1,0.0000,0.0000,GOURMET
+1474,ING-1474,,,"Spray Form",1,1,0.0000,2.6300,HARDGOOD
+1475,ING-1475,,,"Balloons pink",1,1,0.0000,0.0000,HARDGOOD
+1476,ING-1476,,,"Balloons I LOVE YOU",1,1,0.0000,0.0000,HARDGOOD
+1477,ING-1477,,,"Balloon Get Well",1,1,0.0000,0.0000,HARDGOOD
+1478,ING-1478,,"Heart Form","Heart Form",1,1,0.0000,5.3200,GOURMET
+1479,ING-1479,,,"Panettone Cake Yellow",0,1,0.0000,0.0000,GOURMET
+1480,ING-1480,,,"Panettone Cake Red",0,1,0.0000,0.0000,GOURMET
+1481,ING-1481,,,"Red Glitter Basket (Small)",0,1,0.0000,0.0000,HARDGOOD
+1482,ING-1482,,,"Large Green Bowl #72",1,1,0.0000,0.6500,HARDGOOD
+1483,ING-1483,,,"Small Green Bowl #73",1,1,0.0000,0.3900,HARDGOOD
+1484,ING-1484,,,"Cherry Cordial 175 gr",1,1,0.0000,0.0000,GOURMET
+1485,ING-1485,,,"Medium Teddy Bear",1,1,0.0000,0.0000,HARDGOOD
+1486,ING-1486,,,"Gold Leaf Champagne Flute Set (2)",1,1,0.0000,0.0000,HARDGOOD
+1487,ING-1487,,,"Krakus Gingerbread Apple Cookies",0,1,0.0000,0.0000,GOURMET
+1488,ING-1488,,,"Cherrington Water Crackers",0,1,0.0000,0.0000,GOURMET
+1489,ING-1489,,,"Feletti Deliziose Gelatine Candies",0,1,0.0000,0.0000,GOURMET
+1490,ING-1490,,,"Happy Swing Wafer Rolls",0,1,0.0000,0.0000,GOURMET
+1491,ING-1491,,,"S&F Cream Crackers",0,1,0.0000,0.0000,GOURMET
+1492,ING-1492,,,"Highland Specialty Shortbread Cookies",0,1,0.0000,2.1700,GOURMET
+1493,ING-1493,,"Bouquet Foam 1/16","Bouquet Foam 1/17",1,1,0.0000,0.0600,HARDGOOD
+1494,ING-1494,,"# 9 Small Square Bloomex Box","# 9 Small Square Bloomex Box",0,1,0.0000,1.1200,HARDGOOD
+1495,ING-1495,,,"4"" Plastic Planter Pot",0,1,0.0000,0.0000,HARDGOOD
+1496,ING-1496,,"Small Basket","Small Basket",1,1,0.0000,1.4300,HARDGOOD
+1497,ING-1497,,"Medium Basket","Medium Basket",1,1,0.0000,1.8200,HARDGOOD
+1498,ING-1498,,"Square Box #9","Square Box #9",1,1,0.0000,1.1200,HARDGOOD
+1499,ING-1499,,"Square Box #11","Square Box #11",1,1,0.0000,1.1200,HARDGOOD
+1500,ING-1500,,"Square Box #13","Square Box #13",1,1,0.0000,2.7600,HARDGOOD
+1501,ING-1501,,,"Mini Mylar Balloon on Stick - Birthday",1,1,0.0000,0.0000,HARDGOOD
+1502,ING-1502,,,"MAW Chocolate Bar",1,1,0.0000,0.0000,GOURMET
+1504,ING-1504,,"Tissue Paper","Tissue Paper",0,1,0.0000,0.0700,HARDGOOD
+1505,ING-1505,,,"Red Flower Box",1,1,0.0000,1.2500,HARDGOOD
+1506,ING-1506,,"Birthday Card","Birthday Card",1,1,0.0000,0.0400,HARDGOOD
+1507,ING-1507,,"Sympathy Card","Sympathy Card",1,1,0.0000,0.0400,HARDGOOD
+1508,ING-1508,,,"Milk Chocolate Seashells",1,1,0.0000,1.2500,GOURMET
+1509,ING-1509,,,"Leather Leaf",0,1,0.0000,0.6000,FLOWER/PLANT
+1510,ING-1510,,,"Love & Laughter",0,1,0.0000,0.0000,FLOWER/PLANT
+1511,ING-1511,,,"Anniversary Designer stem",0,1,0.0000,0.0000,FLOWER/PLANT
+1512,ING-1512,,,"Small Chocolate",0,1,0.0000,0.0000,FLOWER/PLANT
+1513,ING-1513,,,"Birthday Designer Stem",0,1,0.0000,0.0000,FLOWER/PLANT
+1514,ING-1514,,,"Carnations Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1515,ING-1515,,,"Designer Collection stem",0,1,0.0000,1.0800,FLOWER/PLANT
+1516,ING-1516,,,"Carnations Purple",0,1,0.0000,0.0000,FLOWER/PLANT
+1517,ING-1517,,,"Rose Lavender",0,1,0.0000,0.0000,FLOWER/PLANT
+1518,ING-1518,,"Leather Fern","Leather Fern",0,1,0.0000,0.6000,FLOWER/PLANT
+1519,ING-1519,,,"Rose Spray White",0,1,0.0000,0.0000,FLOWER/PLANT
+1520,ING-1520,,,"Rose White",0,1,0.0000,0.0000,FLOWER/PLANT
+1521,ING-1521,,,"Sympathy Designer stem",0,1,0.0000,0.0000,FLOWER/PLANT
+1522,ING-1522,,"Chrysanthemum Daisy White","Chrysanthemum Daisy White",0,1,0.0000,1.3900,FLOWER/PLANT
+1523,ING-1523,,,"Rose Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1524,ING-1524,,"Chrysanthemum Daisy Lavender","Chrysanthemum Daisy Lavender",0,1,0.0000,1.3900,FLOWER/PLANT
+1525,ING-1525,,,"Rose Assorted",0,1,0.0000,0.0000,FLOWER/PLANT
+1526,ING-1526,,,"Rose Spray Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1527,ING-1527,,,"Rose Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+1528,ING-1528,,,"Carnations Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1529,ING-1529,,"Chrysanthemum Daisy Purple","Chrysanthemum Daisy Purple",0,1,0.0000,1.3900,FLOWER/PLANT
+1530,ING-1530,,"Chrysanthemum Daisy Yellow","Chrysanthemum Daisy Yellow",0,1,0.0000,1.3900,FLOWER/PLANT
+1531,ING-1531,,,"Carnations Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+1532,ING-1532,,"Balloon - I Love You","Balloon - I Love You",0,1,0.0000,0.8200,HARDGOOD
+1533,ING-1533,,,"Rose spray assorted",0,1,0.0000,1.2700,FLOWER/PLANT
+1534,ING-1534,,"Chrysanthemum Daisy Pink","Chrysanthemum Daisy Pink",0,1,0.0000,1.3900,FLOWER/PLANT
+1535,ING-1535,,,"Rose Spray Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1536,ING-1536,,,"Gerbera Daisy Pink",0,1,0.0000,1.5800,FLOWER/PLANT
+1537,ING-1537,,,"Gerbera Daisy Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1538,ING-1538,,,"Gerbera Daisy Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1539,ING-1539,,,"Gerbera Daisy Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+1540,ING-1540,,,"Gourmet Item",0,1,0.0000,0.0000,FLOWER/PLANT
+1541,ING-1541,,,"Rose Spray Cream",0,1,0.0000,0.0000,FLOWER/PLANT
+1542,ING-1542,,"1/16 Bouquet Foam","1/16 Bouquet Foam",0,1,0.0000,0.0000,HARDGOOD
+1543,ING-1543,,,"Rose Peach",0,1,0.0000,0.0000,FLOWER/PLANT
+1544,ING-1544,,,"Gerbera Daisy assorted",0,1,0.0000,0.0000,FLOWER/PLANT
+1545,ING-1545,,,"Rose Hot Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1546,ING-1546,,"Fresh Fruit","Fresh Fruit",0,1,0.0000,2.0000,GOURMET
+1547,ING-1547,,,"Rose Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1548,ING-1548,,,"Rose Spray Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+1549,ING-1549,,,"x Tissue Paper",0,1,0.0000,0.0000,FLOWER/PLANT
+1550,ING-1550,,,"Gerbera Daisy Hot Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1551,ING-1551,,,"Gerbera Daisy Light Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1552,ING-1552,,,"Gerbera Daisy White",0,1,0.0000,0.0000,FLOWER/PLANT
+1553,ING-1553,,,"Rose Purple",0,1,0.0000,1.0300,FLOWER/PLANT
+1554,ING-1554,,,"Rose Spray Peach",0,1,0.0000,0.0000,FLOWER/PLANT
+1555,ING-1555,,,"Rose Coral",0,1,0.0000,0.0000,FLOWER/PLANT
+1556,ING-1556,,,"Carnations Green",0,1,0.0000,0.0000,FLOWER/PLANT
+1557,ING-1557,,,"Rose Spray Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1558,ING-1558,,,"Bloomex Box",0,1,0.0000,1.3800,FLOWER/PLANT
+1559,ING-1559,,,"Bouquet Foam",0,1,0.0000,0.0000,FLOWER/PLANT
+1560,ING-1560,,,"Square Box",0,1,0.0000,2.0000,FLOWER/PLANT
+1561,ING-1561,,,"1/16 Flower Foam",0,1,0.0000,0.0000,FLOWER/PLANT
+1562,ING-1562,,,"1/16 Floral Foam",0,1,0.0000,0.0000,FLOWER/PLANT
+1563,ING-1563,,,"Medium Box",0,1,0.0000,1.5900,FLOWER/PLANT
+1564,ING-1564,,,Ruscus,0,1,0.0000,0.0000,FLOWER/PLANT
+1565,ING-1565,,,"Babies Breath",0,1,0.0000,0.0000,FLOWER/PLANT
+1566,ING-1566,,,"Rose Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1567,ING-1567,,,"Gerbera Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1568,ING-1568,,,"Chrysanthemum White",0,1,0.0000,0.0000,FLOWER/PLANT
+1569,ING-1569,,,"Chrysanthemum Pink",0,1,0.0000,0.0000,FLOWER/PLANT
+1570,ING-1570,,,"Chrysanthemum Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1571,ING-1571,,,"Chrysanthemum Yellow",0,1,0.0000,0.0000,FLOWER/PLANT
+1572,ING-1572,,,"Gerbera Assorted",0,1,0.0000,0.0000,FLOWER/PLANT
+1573,ING-1573,,,"Alstromeria Orange",0,1,0.0000,0.0000,FLOWER/PLANT
+1574,ING-1574,,,"Alstromeria Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1575,ING-1575,,,"Large Chocolates",0,1,0.0000,0.0000,FLOWER/PLANT
+1576,ING-1576,,,"Mother's Day Card",0,1,0.0000,0.0400,FLOWER/PLANT
+1577,ING-1577,,,"Clear Vase",0,1,0.0000,1.1000,FLOWER/PLANT
+1578,ING-1578,,,"Gerbera White",0,1,0.0000,0.0000,FLOWER/PLANT
+1579,ING-1579,,,"Gerbera Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1580,ING-1580,,,"Carnation Spray Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1581,ING-1581,,,Pinecone,0,1,0.0000,0.0000,FLOWER/PLANT
+1582,ING-1582,,,"Carnation Spray White",0,1,0.0000,0.0000,FLOWER/PLANT
+1583,ING-1583,,,"Hypericum Red",0,1,0.0000,0.0000,FLOWER/PLANT
+1584,ING-1584,,,"Sorini Chocolates Small",0,1,0.0000,1.2500,FLOWER/PLANT
+1585,ING-1585,,,"Sorini Chocolates Large",0,1,0.0000,2.3200,FLOWER/PLANT
+1586,ING-1586,,,"Large Box",0,1,0.0000,3.9500,FLOWER/PLANT
+1587,ING-1587,,,"Casket Saddle",0,1,0.0000,1.3000,FLOWER/PLANT
+1588,ING-1588,,,"Foam Heart",0,1,0.0000,9.8500,FLOWER/PLANT
+1589,ING-1589,,"Daisy poms white (no v6 code in the artifact)","Daisy poms white (no v6 code in the artifact)",0,1,0.0000,1.2900,FLOWER/PLANT
+1590,ING-1590,,"Gourmet Coffee (artifact: no v6 code; Joomla has ING-002004 Gourmet : Coffee Regular - 15g)","Gourmet Coffee (artifact: no v6 code; Joomla has I",0,1,0.0000,1.0000,GOURMET
+1591,ING-1591,,"Regular Red Wine (artifact: no v6 code)","Regular Red Wine (artifact: no v6 code)",1,1,0.0000,4.0000,GOURMET
+1600,ING-001600,,"Flower Box : Large","Flower Box : Large",0,1,0.0000,1.8000,HARDGOOD
+1700,ING-001700,,"Fruit : Apple","Fruit : Apple",0,1,0.0000,0.8600,GOURMET
+1701,ING-001701,,"Fruit : Banana","Fruit : Banana",0,1,0.0000,0.8300,GOURMET
+1702,ING-001702,,"Fruit : Grape","Fruit : Grape",0,1,0.0000,0.6800,GOURMET
+1703,ING-001703,,"Fruit : Kiwi","Fruit : Kiwi",0,1,0.0000,1.5100,GOURMET
+1704,ING-001704,,"Fruit : Mango","Fruit : Mango",0,1,0.0000,1.3500,GOURMET
+1705,ING-001705,,"Fruit : Orange","Fruit : Orange",0,1,0.0000,1.1000,GOURMET
+1903,ING-001903,,"Gerbera - Standard : Pink","Gerbera - Standard : Pink",0,1,0.0000,1.4500,FLOWER/PLANT
+2010,ING-002010,,"Gourmet - Lindt - Tiramisu - 123g","Gourmet - Lindt - Tiramisu - 123g",0,1,0.0000,3.5000,GOURMET
+2011,ING-002011,,"Gourmet - Lindt - Salted Caramel - 123g","Gourmet - Lindt - Salted Caramel - 123g",0,1,0.0000,3.5000,GOURMET
+2012,ING-002012,,"Gourmet - Lindt Bar - Salted Caramel - 100g","Gourmet - Lindt Bar - Salted Caramel - 100g",0,1,0.0000,2.2000,GOURMET
+2013,ING-002013,,"Gourmet - Lindt Bar - Tiramisu - 100g","Gourmet - Lindt Bar - Tiramisu - 100g",0,1,0.0000,2.2000,GOURMET
+2015,ING-002015,,"Gourmet - Lindt - Gold Box - 150g","Gourmet - Lindt - Gold Box - 150g",0,1,0.0000,4.5000,GOURMET
+4000,ING-004000,,"Rose - Spray : Assorted","Rose - Spray : Assorted",0,1,0.0000,1.2900,FLOWER/PLANT
+4402,ING-004402,,"Bridge Mix 40g","Bridge Mix 40g",0,1,0.0000,1.5000,GOURMET
+5002,ING-005002,,"Square Box : #13 Large","Square Box : #13 Large",1,1,0.0000,1.2800,HARDGOOD
+8000,ING-008000,,"Vase Large : Clear","Vase Large : Clear",0,1,0.0000,1.5900,HARDGOOD

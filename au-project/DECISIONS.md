@@ -1,0 +1,27 @@
+# Decision log: AU recipes & Joomla
+
+Newest first. "T" = the project owner. Decisions before 2 Dec 2026: see `HANDOVER_AU-Recipes-Joomla_2026-12-02.md` (repo root).
+
+| Date | Decision | Source | Applied in |
+|---|---|---|---|
+| 4 Dec | Make this a project in the repo (pipeline, docs, rules). The repo stays public. | T, chat | `au-project/` |
+| 3 Dec | **Flower box by stems:** 15 or more stems, greenery included, take the Large Flower Box; fewer take the Small Flower Box. 79 recipe sizes changed. | Ashraf's question, Andrew's answer "yes" (1 Dec) | Master v54, Joomla v25 |
+| 3 Dec | **80g chocolates** (Chocolatier Gift Box 80g, A$6.20) → Lindt 123g bag (Salted Caramel, A$3.50). 4 products, all N. | T's "Chocolate Items" email; Andrew 3 Dec | Master v54, Joomla v25 |
+| 3 Dec | **150g chocolates** → Pink Lindt 150g box (A$4.50). No master recipe uses 150g chocolates, so nothing changed. | Same | — |
+| 3 Dec | **Truffles** → Lindt 123g bag (Pink 150g box in larger items). The master has no truffles: Bridge Mix replaced them on 13 Nov (Ashraf). **Open:** keep the Bridge Mix or change to Lindt. | Same | Open |
+| 3 Dec | Combos get the same swaps and stay live. | "Chocolate Items" | Master v54 |
+| 3 Dec | Recipes from pictures are approved when they have no discontinued code, use the price rule, and match the picture within 2 stems. | Ashraf, "Your open items… 3 December" | Rule |
+| 3 Dec | 16 Roses Everywhere lavender products → N. 13 other-flower products → N until re-shot (12 identified). | Ashraf, end-of-day email | Joomla v24/v25, `inputs/keep-n.csv` |
+| 3 Dec | **Status from the images list:** in the list → Y; Retired → N; not in the list → unchanged (242 live, decision open). | T; Claude's default for the "not in list" part | Joomla v24 |
+| 3 Dec | **Recipes = master in every size.** Old Joomla Petite recipes that the master does not have are set to 0 (108 sizes). | T (AU72-80sp: "the ingredients are different") | Joomla v22 |
+| 3 Dec | **Price is straight ×5.5** (size factors, round up, ladder). Removed the "Petite = Standard − 5" step that gave SC-01P a negative price. | T | Joomla v22 |
+| 3 Dec | Costs from Andrew: Viburnum A$0.26, Chocolatier 80g A$6.20, pine cone A$0.35, Small Teddy Bear A$2.11. | Andrew (warehouse and chocolates emails) | Artifact V9.5–V9.7, Joomla v23/v25 |
+| 3 Dec | 5 codes used in recipes had no artifact row: added with the Joomla list price as a temporary cost. | T: every ingredient has a cost | Artifact V9.6 |
+| 2 Dec | Zero-price ingredients get a calculated temporary cost (same item under another key, else the type average). 10 rows added. | T | Artifact V9.4 |
+| 2 Dec | Every cost included: a box for all flower recipes, a basket for all baskets. | T | Master v52, Joomla v20 |
+| 2 Dec | Bridge Mix cost stays A$1.50: NetSuite v5 Final + Pricing is the source of truth. | T | Artifact V9.4 |
+| 2 Dec | Petite: keep it, on every store. | T | — |
+| 2 Dec | Add-ons keep their current price (rule A1). | T | Joomla v15 and later |
+| 2 Dec | Joomla ingredient codes recreated with new ids (au_8). Ingredient prices = artifact costs (au_9 to au_11). | Joomla upload | — |
+| 2 Dec | 2 renames (AU100-119 "Heavenly White Roses", AU65-30 "30 Assorted Carnations"). 12 products whose picture shows another flower → N. | T, Ashraf | Master v53, Joomla v21 |
+| 2 Dec | Lavender and mauve titles → "Purple". Fuchsia Bouquet → Pink Bouquet. | T's v21 email | Master v47 |
