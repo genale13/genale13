@@ -1,6 +1,6 @@
 # Mobile legibility check
 
-**Result:** All ads pass in all sizes (1:1, 4:5, 9:16). All text is 10 px or larger on a 360 px phone. All contrast is 4.5:1 or higher. In 9:16, all text is inside Meta's safe zone.
+**Result:** All ads pass in all sizes (1:1, 4:5, 9:16), including carousels C1 and C3. All text is 10 px or larger on a 360 px phone. All contrast is 4.5:1 or higher. In 9:16, all text is inside Meta's safe zone.
 
 ## Test method
 - **Phone size:** 360 px wide, the smallest common phone. The 1080 px ad shows at 1/3 size. On a 390 px iPhone, text is 8% larger.
@@ -74,3 +74,39 @@
 | 2A | 9:16 | 5 / 5 | 10.0 px | 6.1 : 1 | 0 |
 | 3A | 4:5 | 6 / 6 | 10.0 px | 7.0 : 1 | 0 |
 | 3A | 9:16 | 4 / 4 | 10.0 px | 5.4 : 1 | 0 |
+
+## Carousel C3 (why gift hampers, 4 cards)
+C3 uses text above the minimum: labels 32 px, body 36 px, headline 54 px. Layout issues (overlaps or text closer than 48 px to an edge): 0.
+
+| Card | Text items that pass | Smallest text on phone | Lowest contrast |
+|---|---|---|---|
+| C3 card 1 | 5 / 5 | 10.7 px | 7.0 : 1 |
+| C3 card 2 | 5 / 5 | 10.7 px | 6.8 : 1 |
+| C3 card 3 | 6 / 6 | 10.7 px | 7.0 : 1 |
+| C3 card 4 | 7 / 7 | 10.0 px | 6.8 : 1 |
+
+| Card | Text | Type | Ad px | Phone px | Contrast |
+|---|---|---|---|---|---|
+| C3 card 1 | For business owners | label | 32 | 10.7 | 10.4 : 1 |
+| C3 card 1 | 3 reasons | headline | 54 | 18.0 | 7.0 : 1 |
+| C3 card 1 | to gift | headline | 54 | 18.0 | 10.1 : 1 |
+| C3 card 1 | Christmas hampers | headline | 54 | 18.0 | 9.8 : 1 |
+| C3 card 1 | For your team, your clients and yo | body | 36 | 12.0 | 9.5 : 1 |
+| C3 card 2 | 01 | label | 32 | 10.7 | 7.2 : 1 |
+| C3 card 2 | Your team | label | 32 | 10.7 | 10.4 : 1 |
+| C3 card 2 | Your team | headline | 54 | 18.0 | 10.1 : 1 |
+| C3 card 2 | feels valued | headline | 54 | 18.0 | 6.8 : 1 |
+| C3 card 2 | A thank-you that builds loyalty an | body | 36 | 12.0 | 9.5 : 1 |
+| C3 card 3 | 02 | label | 32 | 10.7 | 7.2 : 1 |
+| C3 card 3 | Your clients | label | 32 | 10.7 | 10.4 : 1 |
+| C3 card 3 | Clients | headline | 54 | 18.0 | 10.1 : 1 |
+| C3 card 3 | remember | headline | 54 | 18.0 | 7.0 : 1 |
+| C3 card 3 | who thanked them | headline | 54 | 18.0 | 9.8 : 1 |
+| C3 card 3 | Stay top of mind for the year ahea | body | 36 | 12.0 | 9.5 : 1 |
+| C3 card 4 | 03 | label | 32 | 10.7 | 7.2 : 1 |
+| C3 card 4 | Your time | label | 32 | 10.7 | 10.4 : 1 |
+| C3 card 4 | Every gift. | headline | 54 | 18.0 | 10.1 : 1 |
+| C3 card 4 | One order. | headline | 54 | 18.0 | 6.8 : 1 |
+| C3 card 4 | Get a quote | button | 30 | 10.0 | 6.9 : 1 |
+| C3 card 4 | No minimum order | body | 36 | 12.0 | 9.5 : 1 |
+| C3 card 4 | 1 to 500+ gifts | body | 36 | 12.0 | 9.5 : 1 |

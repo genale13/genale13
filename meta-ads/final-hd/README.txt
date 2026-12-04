@@ -10,6 +10,8 @@ Bloomex_Meta_Ads_Overview_1x1.jpg, ..._4x5-9x16.jpg   All ads on 2 sheets.
 Which file for which placement
 _1x1    Ad set A (square only): Facebook Feed, Instagram Feed, Instagram Explore.
         Carousel C1 is 1x1 only. Upload card 1, card 2 and card 3 in this order.
+        Carousel C3 (why gift hampers) is 1x1 only. Upload card 1, 2, 3 and 4 in this order.
+        Both carousels can run in ad set A and ad set B.
 _4x5    Ad set B: Facebook and Instagram Feeds.
 _9x16   Ad set B: Stories and Reels. Meta covers the top 270 px and the bottom 672 px,
         so these files have no text there. Meta shows its own "Get quote" button at the bottom.
