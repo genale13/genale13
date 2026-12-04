@@ -1,6 +1,6 @@
 # Mobile legibility check
 
-**Result:** All 6 ads pass. All text is 10 px or larger on a 360 px phone. All contrast is 4.5:1 or higher.
+**Result:** All ads pass in all sizes (1:1, 4:5, 9:16). All text is 10 px or larger on a 360 px phone. All contrast is 4.5:1 or higher. In 9:16, all text is inside Meta's safe zone.
 
 ## Test method
 - **Phone size:** 360 px wide, the smallest common phone. The 1080 px ad shows at 1/3 size. On a 390 px iPhone, text is 8% larger.
@@ -62,3 +62,15 @@
 | C1 card 3 | Get a quote | button | 30 | 10.0 | 9.7 : 1 |
 | C1 card 3 | When you order gifts for your team | body | 34 | 11.3 | 8.0 : 1 |
 | C1 card 3 | *On qualifying corporate orders. T | legal | 30 | 10.0 | 8.4 : 1 |
+
+## 4:5 and 9:16 versions
+9:16 rule: no text or logo in the top 270 px, the bottom 672 px or the outer 65 px at each side (Meta Stories and Reels).
+
+| Ad | Size | Text items that pass | Smallest text on phone | Lowest contrast | Outside the margins / safe zone |
+|---|---|---|---|---|---|
+| 1B | 4:5 | 5 / 5 | 10.0 px | 5.1 : 1 | 0 |
+| 1B | 9:16 | 4 / 4 | 11.3 px | 5.3 : 1 | 0 |
+| 2A | 4:5 | 6 / 6 | 10.0 px | 6.1 : 1 | 0 |
+| 2A | 9:16 | 5 / 5 | 10.0 px | 6.1 : 1 | 0 |
+| 3A | 4:5 | 6 / 6 | 10.0 px | 7.0 : 1 | 0 |
+| 3A | 9:16 | 4 / 4 | 10.0 px | 5.4 : 1 | 0 |
