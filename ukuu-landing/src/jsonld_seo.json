@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.coaching-ukuu.com/#organizacion",
+      "name": "UKUU Coaching",
+      "url": "https://www.coaching-ukuu.com/",
+      "email": "ukuu.coaching@gmail.com",
+      "image": "https://static.wixstatic.com/media/57848e_e704312b9278452986528d9863529e97~mv2.jpeg/v1/fill/w_640,h_800,q_82,enc_auto/57848e_e704312b9278452986528d9863529e97~mv2.jpeg",
+      "description": "Coaching profesional online en español para profesionales con experiencia que quieren decidir y liderar su siguiente etapa.",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "España"
+        },
+        {
+          "@type": "Country",
+          "name": "México"
+        },
+        {
+          "@type": "Country",
+          "name": "Chile"
+        },
+        {
+          "@type": "Country",
+          "name": "Colombia"
+        },
+        {
+          "@type": "Country",
+          "name": "Estados Unidos"
+        }
+      ],
+      "availableLanguage": "es",
+      "founder": {
+        "@id": "https://www.coaching-ukuu.com/#beatriz-teran"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.coaching-ukuu.com/#beatriz-teran",
+      "name": "Beatriz Terán",
+      "jobTitle": "Coach profesional",
+      "description": "Ingeniera de formación y coach formada en Coaching Hall, un programa acreditado por la International Coaching Federation (ICF). Más de 14 años acompañando procesos de desarrollo.",
+      "worksFor": {
+        "@id": "https://www.coaching-ukuu.com/#organizacion"
+      },
+      "knowsLanguage": "es",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Coaching Hall",
+        "description": "Programa de formación de coaches acreditado por la International Coaching Federation (ICF)."
+      },
+      "knowsAbout": [
+        "Coaching profesional",
+        "Reorientación profesional",
+        "Transición de carrera",
+        "Liderazgo personal"
+      ],
+      "image": "https://static.wixstatic.com/media/57848e_e704312b9278452986528d9863529e97~mv2.jpeg/v1/fill/w_640,h_800,q_82,enc_auto/57848e_e704312b9278452986528d9863529e97~mv2.jpeg"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.coaching-ukuu.com/coaching-profesional-online#alinea-pro",
+      "name": "ALINEA PRO®",
+      "serviceType": "Coaching profesional online",
+      "description": "Proceso individual de coaching en 5 etapas (reconocer, reconectar, decidir, planear y avanzar) para recuperar la confianza, decidir la siguiente etapa profesional y avanzar con un plan escrito.",
+      "provider": {
+        "@id": "https://www.coaching-ukuu.com/#organizacion"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://www.coaching-ukuu.com/coaching-profesional-online",
+        "availableLanguage": "es"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.coaching-ukuu.com/#website",
+      "url": "https://www.coaching-ukuu.com/",
+      "name": "UKUU Coaching",
+      "inLanguage": "es"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.coaching-ukuu.com/coaching-profesional-online#webpage",
+      "url": "https://www.coaching-ukuu.com/coaching-profesional-online",
+      "name": "Coaching profesional online y reorientación profesional | UKUU",
+      "description": "Coaching profesional online y reorientación en español: recupera la confianza y decide tu siguiente etapa con un plan. Sesión diagnóstica gratuita de 30 min.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://www.coaching-ukuu.com/#website"
+      },
+      "about": {
+        "@id": "https://www.coaching-ukuu.com/coaching-profesional-online#alinea-pro"
+      }
+    }
+  ]
+}
