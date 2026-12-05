@@ -1,0 +1,16 @@
+<!-- @dsCard group="Marca" height=304 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>IconChip</title></head>
+<body>
+<div id="root"></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  function row(cls, items) { return h('div', { className: cls, style: { gap: 16 } }, items); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    row('u-row', [h(U.IconChip, { key: 1, icon: 'compass', size: 'sm' }), h(U.IconChip, { key: 2, icon: 'clock' }), h(U.IconChip, { key: 3, icon: 'path', size: 'lg' }), h(U.IconChip, { key: 4, icon: 'cal-spark', size: 'lg', tone: 'solar' })]),
+    row('u-row u-jade', [h(U.IconChip, { key: 1, icon: 'meet', size: 'lg' }), h(U.IconChip, { key: 2, icon: 'shield', size: 'lg' }), h(U.IconChip, { key: 3, icon: 'cal-spark', size: 'lg', tone: 'solar' })]),
+    row('u-row u-night', [h(U.IconChip, { key: 1, icon: 'award', tone: 'night' }), h(U.IconChip, { key: 2, icon: 'globe', tone: 'night' }), h(U.IconChip, { key: 3, icon: 'sunrise', tone: 'solar' })])));
+</script>
+</body>
+</html>

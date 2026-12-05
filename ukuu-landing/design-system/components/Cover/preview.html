@@ -22,14 +22,18 @@
   .arcs { fill: none; stroke: var(--white); stroke-opacity: .45; stroke-width: 8; }
   .cv-words { position: absolute; left: 40px; bottom: 36px; max-width: 420px; }
   .cv-name { margin: 0; font-size: 88px; line-height: .92; font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
-  .cv-tag { margin: 14px 0 0 3px; font-family: var(--font-body); font-size: 14px; line-height: 20px; color: var(--ink-soft); }
+  .cv-tag { margin: 14px 0 0 3px; font: 600 16px/22px var(--font-body); color: var(--ink-soft); text-wrap: balance; }
+  .cv-strip { position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--grad-brand); }
+  .cv-petrol { position: absolute; left: 834px; top: 186px; line-height: 0; }
 </style>
 </head>
 <body>
 <div class="cover">
+  <div class="cv-strip" aria-hidden="true"></div>
   <div class="art" aria-hidden="true">
     <svg viewBox="0 0 480 288" width="480" height="288">
       <!--
+        v6 brand strip (grad-brand) on top · petrol «Positivo» logo on the ukuu-jade block (brand book version 5), bottom left, clear of the arcs.
         v5 (70/20/10) white page · jade-night slab (dark) · halo-teal square · ukuu-jade block bled off the right, with white sendero arcs · the sun (grad-solar) as the only warm accent.
         sun   static gold halo; after startSun() adds .sun-live (2 s after load) one soft ray ring grows and fades every 7 s, clipped to the night slab.
         scales corners radius-lg (18); arc radii 54 / 90 / 126; trail stroke 14
@@ -57,12 +61,14 @@
     <h1 class="cv-name" id="cv-logo">UKUU Coaching</h1>
     <p class="cv-tag">Coaching profesional online, con calma y con método.</p>
   </div>
+  <div class="cv-petrol" id="cv-petrol" aria-hidden="true"></div>
 </div>
 <script>
   /* Official logo on white (Logo component). Without the bundle, the name stays as text. */
   if (window.UKUU && window.UKUU.Logo && window.React && window.ReactDOM) {
     var el = document.getElementById('cv-logo'); el.style.lineHeight = '0';
     ReactDOM.createRoot(el).render(React.createElement(window.UKUU.Logo, { width: 280 }));
+    ReactDOM.createRoot(document.getElementById('cv-petrol')).render(React.createElement(window.UKUU.Logo, { variant: 'petrol', width: 110, alt: '' }));
   }
 </script>
 </body>

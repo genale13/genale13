@@ -8,7 +8,8 @@ Uso:  python3 src/build.py [carpeta_de_salida]   (por defecto: la carpeta que co
 - pages/seo.html y pages/ads.html: esqueleto de cada página.
 - faq.py: preguntas frecuentes (se usan en el HTML y en los datos estructurados).
 - assets/: sprite SVG, favicon e imagen final en base64, logotipo oficial a color
-  (logo-color.webp) y fotos comprimidas (photos/*.webp). Todo va dentro del HTML.
+  (logo-color.webp), logotipo «Positivo» petróleo (logo-petrol.webp, para fondo
+  turquesa) y fotos comprimidas (photos/*.webp). Todo va dentro del HTML.
 
 Sintaxis: {{> parcial}} incluye un parcial; {{VARIABLE}} inserta una variable.
 """
@@ -24,7 +25,7 @@ sys.path.insert(0, str(SRC))
 import faq  # noqa: E402
 
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else SRC.parent
-VERSION = "v5"
+VERSION = "v6"
 WIX_ID = "57848e_e704312b9278452986528d9863529e97~mv2.jpeg"
 WIX = "https://static.wixstatic.com/media/" + WIX_ID
 
@@ -37,6 +38,14 @@ def datauri(rel):
     """Archivo binario (webp, png) como data URI, para que cada página sea autónoma."""
     mime = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg"}[pathlib.Path(rel).suffix]
     return "data:%s;base64,%s" % (mime, base64.b64encode((SRC / rel).read_bytes()).decode("ascii"))
+
+
+def sprite():
+    svg = read("assets/sprite.svg").strip()
+    logo = ('<symbol id="ukuu-logo-petrol" viewBox="0 0 296 137">'
+            '<image width="296" height="137" href="%s"/></symbol>' % datauri("assets/logo-petrol.webp"))
+    head, tail = svg.rsplit("</svg>", 1)
+    return head + logo + "</svg>" + tail
 
 
 def load_partials():
@@ -95,7 +104,9 @@ def build(page, ctx_extra):
         "IMG_SESSION": datauri("assets/photos/session.webp"),
         "IMG_COMPASS": datauri("assets/photos/compass.webp"),
         "IMG_DESK": datauri("assets/photos/desk.webp"),
-        "SPRITE": read("assets/sprite.svg").strip(),
+        # Sprite de iconos + logotipo oficial «Positivo» (petróleo, para fondo turquesa #3FB296).
+        # Se guarda una sola vez como <symbol> y se usa 3 veces con <use>: sello, banda y pie.
+        "SPRITE": sprite(),
         # Fotos de Beatriz servidas por Wix (retrato 4:5 y recorte de cara 1:1).
         "IMG_P480": WIX + "/v1/fill/w_480,h_600,q_82,enc_auto/" + WIX_ID,
         "IMG_P640": WIX + "/v1/fill/w_640,h_800,q_82,enc_auto/" + WIX_ID,

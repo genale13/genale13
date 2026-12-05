@@ -1,11 +1,20 @@
 import type * as React from 'react';
 
-/** Official «Color principal» logo (brand book). Use only on white or light backgrounds. Default width 148 px; never below 82 px. */
-export interface LogoProps { width?: number; src?: string; alt?: string; className?: string }
+/** Official logo (brand book). `variant="color"` (default): «Color principal», only on white or light. `variant="petrol"`: «Positivo» petrol, only on ukuu-jade.
+ *  `boxed`: the petrol logo inside a ukuu-jade box, to sign dark surfaces. Default width 148 px (112 px boxed); never below 82 px. */
+export interface LogoProps { variant?: 'color' | 'petrol'; boxed?: boolean; width?: number; src?: string; alt?: string; className?: string }
 export declare function Logo(props: LogoProps): React.ReactElement;
 
 /** Adds `sun-live` to <html> 2 s after the load event (default) so every sun starts its soft radiation. No effect with reduced motion. Runs once automatically. */
 export declare function startSun(delayMs?: number): void;
+
+/** «Radiación UKUU» (v6): two rings and a glow from the press point on any button (click, tap, Enter or Space), and a pulsing aura after 650 ms of mouse hover.
+ *  Colour follows the surface behind. `data-ray` adds an element; `data-no-ray` removes one. Runs once automatically; no effect with reduced motion. */
+export declare function bindRadiation(): void;
+
+/** Natural reveal (v6), opt-in by class: `.rv` blocks rise and appear; `.rv-kids` children enter one by one. Adds `.js-anim` to <html> and watches blocks rendered later.
+ *  Everything shows after 3 s if the view is not painted. Runs once automatically; no effect with reduced motion. */
+export declare function revealOnScroll(root?: HTMLElement): void;
 
 export type IconName = 'icf' | 'meet' | 'calendly' | 'shield' | 'cal-spark' | 'compass' | 'clock' | 'path' | 'award' | 'globe' | 'bolt' | 'puzzle' | 'crossroads' | 'hourglass' | 'sunrise' | 'blueprint' | 'workbook' | 'pen' | 'diamond' | 'plan' | 'sprout' | 'exec' | 'linkedin' | 'instagram' | 'whatsapp';
 export type ResultIconName = 'rays' | 'needle' | 'arrow-up' | 'spark' | 'rings';
@@ -13,6 +22,11 @@ export type ResultIconName = 'rays' | 'needle' | 'arrow-up' | 'spark' | 'rings';
 /** Dual-tone line icon. Structure follows CSS `color`; the focal point is ukuu-sun or ukuu-gold. */
 export interface IconProps { name: IconName; size?: number; title?: string; className?: string }
 export declare function Icon(props: IconProps): React.ReactElement | null;
+
+/** Solid turquoise icon box (v6) with an ink icon. sm 44 px (icon 24), md 52 px (icon 28), lg 64 px (icon 34).
+ *  `tone`: jade (default), solar (sun gradient, soft ring after 2 s) or night (on jade-night). Inside `.u-jade` it turns white with a petrol icon. Decorative unless `title` is set. */
+export interface IconChipProps { icon: IconName; size?: 'sm' | 'md' | 'lg'; tone?: 'jade' | 'solar' | 'night'; title?: string; className?: string }
+export declare function IconChip(props: IconChipProps): React.ReactElement | null;
 
 /** Rotating ALINEA PRO® seal. */
 export interface AlineaSealProps { night?: boolean; size?: number; text?: string; className?: string }
@@ -30,11 +44,11 @@ export declare function Button(props: ButtonProps): React.ReactElement;
 export interface QuickChipProps extends React.ButtonHTMLAttributes<HTMLButtonElement> { icon?: IconName; prefilled?: boolean; children?: React.ReactNode }
 export declare function QuickChip(props: QuickChipProps): React.ReactElement;
 
-/** Mono eyebrow capsule with a pulsing sun dot. */
+/** Turquoise eyebrow capsule (label style: 800, caps, 13 px, ink on ukuu-jade) with a pulsing dot. */
 export interface PillProps { live?: boolean; children?: React.ReactNode; className?: string }
 export declare function Pill(props: PillProps): React.ReactElement;
 
-/** Gold mono label. `night` for jade-night surfaces. */
+/** Gold label (800, caps, 13 px). `night` for jade-night surfaces. */
 export interface TagProps { night?: boolean; children?: React.ReactNode; className?: string }
 export declare function Tag(props: TagProps): React.ReactElement;
 
@@ -79,8 +93,8 @@ export declare function FaqItem(props: FaqItemProps): React.ReactElement;
 export interface InsightBridgeProps { ctaLabel?: string; href?: string; children?: React.ReactNode; className?: string }
 export declare function InsightBridge(props: InsightBridgeProps): React.ReactElement;
 
-/** Final dark call-to-action band with a solar glow. */
-export interface CtaBandProps { title: React.ReactNode; text?: React.ReactNode; ctaLabel?: string; href?: string; guarantees?: string[]; className?: string }
+/** Final dark call-to-action band with a solar glow, signed with the boxed petrol logo (`logo={false}` removes it). */
+export interface CtaBandProps { logo?: boolean; title: React.ReactNode; text?: React.ReactNode; ctaLabel?: string; href?: string; guarantees?: string[]; className?: string }
 export declare function CtaBand(props: CtaBandProps): React.ReactElement;
 
-declare global { interface Window { UKUU: { Icon: typeof Icon; AlineaSeal: typeof AlineaSeal; Ticker: typeof Ticker; Button: typeof Button; QuickChip: typeof QuickChip; Pill: typeof Pill; Tag: typeof Tag; TrustPill: typeof TrustPill; Guarantees: typeof Guarantees; Fact: typeof Fact; FormProgress: typeof FormProgress; Field: typeof Field; SelectorOption: typeof SelectorOption; ResultCard: typeof ResultCard; ProcessPath: typeof ProcessPath; FaqItem: typeof FaqItem; InsightBridge: typeof InsightBridge; CtaBand: typeof CtaBand; iconNames: IconName[] } } }
+declare global { interface Window { UKUU: { Icon: typeof Icon; IconChip: typeof IconChip; AlineaSeal: typeof AlineaSeal; Ticker: typeof Ticker; Button: typeof Button; QuickChip: typeof QuickChip; Pill: typeof Pill; Tag: typeof Tag; TrustPill: typeof TrustPill; Guarantees: typeof Guarantees; Fact: typeof Fact; FormProgress: typeof FormProgress; Field: typeof Field; SelectorOption: typeof SelectorOption; ResultCard: typeof ResultCard; ProcessPath: typeof ProcessPath; FaqItem: typeof FaqItem; InsightBridge: typeof InsightBridge; CtaBand: typeof CtaBand; Logo: typeof Logo; startSun: typeof startSun; bindRadiation: typeof bindRadiation; revealOnScroll: typeof revealOnScroll; iconNames: IconName[] } } }

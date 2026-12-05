@@ -643,13 +643,143 @@
   });
   d.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = String(new Date().getFullYear()); });
 
-  /* ---------- 12. Aparición suave, conteo sereno de cifras y carrusel ---------- */
+  /* ---------- 12. Aparición natural, conteo sereno de cifras y carrusel ----------
+     .rv sube y aparece; si hay varios .rv hermanos, cada uno espera 110 ms más.
+     .rv-kids: sus hijos entran uno a uno (--i). Las fotos (.photo) y la banda final
+     se asientan (escala 1,08 → 1) cuando llegan a la vista. */
   if (!reduceMotion && hasIO) {
     root.classList.add("js-anim");
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
     }, { threshold: .12, rootMargin: "0px 0px -32px 0px" });
-    d.querySelectorAll(".rv").forEach(function (el, i) { el.style.animationDelay = (i % 3) * 70 + "ms"; io.observe(el); });
+    d.querySelectorAll(".rv").forEach(function (el) {
+      var sibs = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (c) { return c.classList.contains("rv"); }) : [el];
+      el.style.setProperty("--rv-d", Math.min(sibs.indexOf(el), 3) * 110 + "ms");
+      io.observe(el);
+    });
+    d.querySelectorAll(".rv-kids").forEach(function (list) {
+      Array.prototype.forEach.call(list.children, function (c, i) { c.style.setProperty("--i", String(Math.min(i, 8))); });
+      io.observe(list);
+    });
+    d.querySelectorAll(".photo, .band").forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- 13. «Radiación UKUU»: la luz del sol del logotipo ----------
+     Pulsar: al hacer clic, tocar o pulsar Intro/Espacio en un botón, salen dos anillos y
+     un brillo desde el punto de contacto (0,8 s). Mantener: si el cursor (ratón) se queda
+     0,65 s sobre un botón, un aura late a su alrededor hasta que sale. El color depende de
+     la superficie que hay detrás. Capa fija propia: ningún contenedor la recorta y nunca
+     recibe clics. Nada de esto existe con «reducir movimiento». */
+  if (!reduceMotion && d.body) {
+    var PRESS = ".btn, button, summary, .others__link, .bookcard__wa, .textlink, .top__nav a";
+    var DWELL = ".btn, .quiz__opt, .stage-btn, .mirror__tab, .others__link, summary";
+    var TONES = { light: ["63, 178, 150", "244, 182, 25"], jade: ["255, 255, 255", "244, 182, 25"], night: ["244, 182, 25", "63, 178, 150"] };
+    var rayLayer = null;
+    var layer = function () {
+      if (!rayLayer || !rayLayer.isConnected) {
+        rayLayer = d.createElement("div");
+        rayLayer.className = "ukuu-rays";
+        rayLayer.setAttribute("aria-hidden", "true");
+        d.body.appendChild(rayLayer);
+      }
+      return rayLayer;
+    };
+    /* Superficie: el primer fondo opaco por encima del botón (no el del propio botón). */
+    var tone = function (el) {
+      for (var n = el.parentElement; n && n !== d.documentElement; n = n.parentElement) {
+        var m = /rgba?\(([^)]+)\)/.exec(getComputedStyle(n).backgroundColor || "");
+        if (!m) continue;
+        var c = m[1].split(",").map(parseFloat);
+        if (c.length > 3 && c[3] < .5) continue;
+        if ((.2126 * c[0] + .7152 * c[1] + .0722 * c[2]) / 255 < .3) return TONES.night;
+        return (c[1] > c[0] + 40 && c[1] >= c[2]) ? TONES.jade : TONES.light;
+      }
+      return TONES.light;
+    };
+    var burst = function (el, x, y) {
+      var r = el.getBoundingClientRect();
+      if (x == null) { x = r.left + r.width / 2; y = r.top + r.height / 2; }
+      var s = Math.round(Math.max(140, Math.min(360, Math.max(r.width, r.height) * 1.6)));
+      var t = tone(el), ray = d.createElement("span");
+      ray.className = "ukuu-ray";
+      ray.style.cssText = "--s:" + s + "px;--r1:" + t[0] + ";--r2:" + t[1] + ";transform:translate(" + Math.round(x) + "px," + Math.round(y) + "px)";
+      ray.innerHTML = "<i></i><i></i><i></i>";
+      layer().appendChild(ray);
+      setTimeout(function () { ray.remove(); }, 1150);
+    };
+    var inUkuu = function (el) { return !!(el && el.closest(".ukuu") && !el.disabled); };
+    d.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0 || e.isPrimary === false || !e.target.closest) return;
+      var el = e.target.closest(PRESS);
+      if (inUkuu(el)) burst(el, e.clientX, e.clientY);
+    }, { passive: true });
+    d.addEventListener("keydown", function (e) {
+      if (e.repeat || !(e.key === "Enter" || e.key === " ") || !e.target.closest) return;
+      var el = e.target.closest(PRESS);
+      if (!inUkuu(el) || el !== e.target || (e.key === " " && el.tagName === "A")) return;
+      burst(el);
+    });
+
+    var cur = null, aura = null, dwellT = 0, raf = 0;
+    var place = function () {
+      raf = 0;
+      if (!cur || !aura) return;
+      var r = cur.getBoundingClientRect();
+      aura.style.transform = "translate(" + r.left + "px," + r.top + "px)";
+      aura.style.width = r.width + "px";
+      aura.style.height = r.height + "px";
+    };
+    var follow = function () { if (aura && !raf) raf = requestAnimationFrame(place); };
+    var startAura = function (el) {
+      var t = tone(el);
+      aura = d.createElement("span");
+      aura.className = "ukuu-aura";
+      aura.style.setProperty("--r1", t[0]);
+      aura.style.setProperty("--r2", t[1]);
+      aura.style.borderRadius = getComputedStyle(el).borderRadius;
+      aura.innerHTML = "<i></i><i></i>";
+      layer().appendChild(aura);
+      place();
+      var a = aura;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { a.classList.add("is-on"); }); });
+      window.addEventListener("scroll", follow, { passive: true, capture: true });
+      window.addEventListener("resize", follow, { passive: true });
+    };
+    var stopAura = function () {
+      clearTimeout(dwellT); dwellT = 0;
+      if (aura) {
+        var a = aura;
+        a.classList.remove("is-on");
+        setTimeout(function () { a.remove(); }, 520);
+        aura = null;
+      }
+      window.removeEventListener("scroll", follow, { capture: true });
+      window.removeEventListener("resize", follow);
+      cur = null;
+    };
+    var arm = function (el) {
+      cur = el;
+      dwellT = setTimeout(function () { dwellT = 0; if (cur === el && el.isConnected) startAura(el); }, 650);
+    };
+    d.addEventListener("pointerover", function (e) {
+      if (e.pointerType !== "mouse" || !e.target.closest) return;
+      var el = e.target.closest(DWELL);
+      if (el === cur) return;
+      stopAura();
+      if (inUkuu(el)) arm(el);
+    }, { passive: true });
+    d.addEventListener("pointerout", function (e) {
+      if (!cur || (e.relatedTarget && cur.contains(e.relatedTarget))) return;
+      stopAura();
+    }, { passive: true });
+    /* Tras un clic el botón puede cambiar de sitio o desaparecer (pasos del autodiagnóstico):
+       el aura se apaga y vuelve a contar 0,65 s si el cursor sigue sobre el mismo botón. */
+    d.addEventListener("click", function () {
+      if (!cur) return;
+      var el = cur;
+      stopAura();
+      setTimeout(function () { if (!cur && el.isConnected && el.matches(":hover")) arm(el); }, 0);
+    }, true);
   }
   /* Sol con radiación suave: empieza 2 s después de la carga completa, para no
      competir con la primera vista. Sin efecto con «reducir movimiento». */

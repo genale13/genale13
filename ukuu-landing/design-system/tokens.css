@@ -1,10 +1,10 @@
 /* UKUU Coaching — generated from tokens.json */
 :root, [data-theme="light"] {
-  --ukuu-jade: #3fb296; /* Verde Turquesa Corporativo (RGB 63 178 150 · CMYK 71 0 49 0). Sendero del logo, trazos, íconos sobre oscuro, botón WhatsApp, degradados. Como texto solo sobre jade-night (5.21). Nunca texto sobre white o ukuu-cream (2.62 / 2.43). Desde v5 también relleno de la sección de reserva (.u-jade) con texto ink (5.48). */
+  --ukuu-jade: #3fb296; /* Verde Turquesa Corporativo (RGB 63 178 150 · CMYK 71 0 49 0). Sendero del logo, trazos, íconos sobre oscuro, botón WhatsApp, degradados. Como texto solo sobre jade-night (5.21). Nunca texto sobre white o ukuu-cream (2.62 / 2.43). Desde v5 también relleno de la sección de reserva (.u-jade) con texto ink (5.48). v6: más turquesa. Cajas de ícono sólidas con ícono ink, signo de FAQ, número de etapa, opción activa del selector, viñetas ✓ y pie de página. */
   --ukuu-sun: #ea7926; /* Naranja Solar (RGB 234 121 38 · CMYK 2 63 91 0). Extremo intenso del degradé del sol, logo en negativo, inicio de grad-solar y halos del sol. Como texto solo sobre jade-night (4.71). Ya no es color de foco: sobre claro da 2.89:1 en white, bajo 3:1 (ver README, Foco). */
   --ukuu-gold: #f4b619; /* Amarillo Dorado (RGB 244 182 25 · CMYK 3 32 92 0). Extremo luminoso del degradé, texto y etiquetas de acento sobre jade-night (7.50) y jade-night-2 (6.29), cierre de grad-solar. Nunca texto sobre claro: usa gold-deep. */
   --ukuu-cream: #fbf6ec; /* UKUU Crema (RGB 251 246 236 · CMYK 1 3 8 0). Reserva cálida y texto sobre jade-night (.ticker). Desde v5 no es fondo de página: el fondo es white. */
-  --brand-petrol: #1a5262; /* Azul Petróleo: logo monocromo positivo sobre ukuu-jade, eslóganes y destacados de papelería. Texto sobre white: 8.65 AAA. Sobre halo-teal: 7.93. */
+  --brand-petrol: #1a5262; /* Azul Petróleo: logo monocromo positivo sobre ukuu-jade, eslóganes y destacados de papelería. Texto sobre white: 8.65 AAA. Sobre halo-teal: 7.93. v6: logotipo «Positivo» petróleo (manual, versión 5) sobre ukuu-jade: sello, pie y banda (<Logo variant="petrol">). */
   --halo-teal: #edf7f6; /* Halo Sendero: resplandor suave alrededor del sendero en el logo. Desde v5 también superficie de sección (.u-teal) y de tarjetas claras, con borde line-jade. Texto encima: ink (13.14), brand-petrol (7.93), ink-soft (5.83), jade-deep (5.82), gold-deep (5.09). */
   --halo-sun: #fef7e8; /* Halo Solar: anillo luminoso exterior de la esfera solar en el logo. */
   --ink: #1f2d28; /* Texto principal sobre white (14.34), ukuu-cream (13.31), cream-50 y cream-100. Texto obligatorio sobre grad-solar, ukuu-gold (7.89), ukuu-jade (5.48) y ukuu-sun (4.96). */
@@ -42,8 +42,10 @@
   --option-pad-y: 18px; /* Padding vertical de .selector__option. */
   --option-pad-x: 24px; /* Padding horizontal de .selector__option. */
   --touch-target: 44px; /* Tamaño mínimo táctil (.nav-toggle 44×44). */
-  --icon-box: 2.85rem; /* Caja de ícono de .card (.card__icon-box). */
-  --icon-box-sm: 2.65rem; /* Columna de ícono de .selector__option. */
+  --icon-box: 3.25rem; /* Caja de ícono de 52px (.card__icon-box, .fact__icon y .ico-chip). Ícono de 28px. Desde v6 la caja es ukuu-jade sólida con ícono ink en superficies claras. */
+  --icon-box-sm: 2.75rem; /* Caja de ícono pequeña de 44px: columna de ícono de .selector__option. Ícono de 24px. */
+  --icon-box-lg: 4rem; /* Caja de ícono grande de 64px: pasos «Cómo empezar» (.ico-chip--lg) y nodos destacados. Ícono de 34px. */
+  --icon-min: 24px; /* Tamaño mínimo de un ícono suelto desde v6 (antes 18–20px). Ícono dentro de botón: 22px. */
   --avatar: 52px; /* Avatar de Beatriz en la tarjeta Sendero (52×52). */
   --progress-height: 3px; /* Altura de la barra de lectura .progress. */
   --bar-height: 6px; /* Altura de .quiz__progress y .form-progress. */
@@ -52,6 +54,7 @@
   --radius-md: 14px; /* .card__icon-box. En este sistema también cajas de ícono, campos y chips. */
   --radius-pill: 999px; /* Botones, .pill, .tag, .trust-logo-pill y barras de progreso. */
   --grad-solar: linear-gradient(135deg, #EA7926, #F4B619); /* Degradé Solar oficial (Manual, pág. 5): logo y .btn--primary. Texto encima: ink. */
+  --grad-brand: linear-gradient(90deg, #3FB296 0%, #3FB296 58%, #F4B619 82%, #EA7926 100%); /* Franja de marca: el sendero turquesa que termina en el sol. 4px arriba de la cabecera, 3px arriba de la barra fija móvil y borde superior de la tarjeta de reserva (.u-brand-strip). */
   --grad-progress: linear-gradient(90deg, #3FB296, #F4B619, #EA7926); /* Del sendero al sol, horizontal: .progress, .card__mark, .quiz__progress, .fact__meter. */
   --grad-path: linear-gradient(180deg, #3FB296, #F4B619 78%, #EA7926); /* Línea vertical de las 5 etapas (.path::before). */
   --grad-form: linear-gradient(90deg, #2C6A56, #F4B619, #EA7926); /* Relleno de .form-progress__fill. */
@@ -70,8 +73,9 @@
   --z-header-micro: 65; /* Microtexto flotante .header-cta__micro. */
   --z-progress: 70; /* Barra de lectura .progress. */
   --z-skip-link: 100; /* .skip-link:focus. */
+  --z-rays: 2147483000; /* Capa fija de la «Radiación UKUU» (.ukuu-rays): siempre encima y sin recibir clics (pointer-events: none). */
   --bp-375: 375px; /* ≤375: gutter-375. */
-  --bp-420: 420px; /* ≤420: .ticker a 0.7rem; píldoras de confianza a ancho completo. */
+  --bp-420: 420px; /* ≤420: píldoras de confianza a ancho completo. Desde v6 el .ticker no baja de 15px. */
   --bp-440: 440px; /* ≤440: gutter-440, cifras más pequeñas, sin tooltip del CTA de cabecera. */
   --bp-520: 520px; /* ≥520: chips rápidos y píldoras de confianza en 2×2. */
   --bp-760: 760px; /* ≤760: aurora a 24rem y blur 50px. */
@@ -81,38 +85,44 @@
   --bp-1220: 1220px; /* ≤1220: se oculta .header-trust en SEO. */
   --font-display: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
   --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  --text-h1: 800 3.9rem/1.04 var(--font-display); /* Titular de portada. clamp(2.3rem, 1.35rem + 3.6vw, 3.9rem): 36.8–62.4px. */
-  --text-h2: 700 2.6rem/1.12 var(--font-display); /* Títulos de sección. clamp(1.75rem, 1.3rem + 1.7vw, 2.6rem). Máximo 66ch en cabeceras; 22ch en .cta-band. */
-  --text-h3: 700 1.2rem/1.3 var(--font-display); /* Tarjetas y etapas. .lead-box__title 1.45rem; .practice__title clamp(1.45rem, 1.2rem + 1vw, 1.95rem). */
+  --text-h1: 800 4.2rem/1.02 var(--font-display); /* Titular de portada. clamp(2.35rem, 1.25rem + 4vw, 4.2rem): 37.6–67.2px. */
+  --text-h2: 700 2.9rem/1.08 var(--font-display); /* Títulos de sección. clamp(1.85rem, 1.25rem + 2.1vw, 2.9rem). Máximo 66ch en cabeceras; 22ch en .cta-band. */
+  --text-h3: 700 1.5rem/1.25 var(--font-display); /* Tarjetas, etapas y pasos. clamp(1.25rem, 1.15rem + .45vw, 1.5rem): 20–24px. */
+  --text-h4: 700 1.125rem/1.3 var(--font-display); /* Subtítulos dentro de tarjetas, pasos y paneles (18px). */
   --text-fact-num: 800 2.6rem/1 var(--font-display); /* Cifras .fact__num. clamp(1.9rem, 1.4rem + 1.5vw, 2.6rem); 1.45–1.8rem en ≤440px. tabular-nums y relleno grad-num. */
-  --text-lead: 400 1.1875rem/1.65 var(--font-body); /* Entradillas. Máximo 58ch en portada, 60ch en #situaciones. */
-  --text-base: 400 1.0625rem/1.65 var(--font-body); /* Texto de lectura. Máximo 68ch en .prose. */
-  --text-small: 400 0.9375rem/1.65 var(--font-body); /* Navegación, microcopy, respuestas compactas, pie. Peso 400 o 600; interlineado 1.45–1.65. */
-  --text-xsmall: 400 0.8125rem/1.5 var(--font-body); /* Pistas de campo (.field__hint) y notas auxiliares. */
-  --text-pill: 600 0.75rem/1.2 var(--font-mono); /* .pill y .ticker, en mayúsculas. Tracking 0.04–0.08em. */
-  --text-tag: 600 0.72rem/1.2 var(--font-mono); /* .tag, .card__label, códigos de etapa (02/05), .agenda__time y el sello. */
+  --text-lead: 500 1.25rem/1.6 var(--font-body); /* Entradillas. clamp(1.125rem, 1.06rem + .3vw, 1.25rem): 18–20px. Máximo 52–60ch. */
+  --text-base: 500 1.0625rem/1.65 var(--font-body); /* Texto de lectura (17px). Máximo 68ch. */
+  --text-small: 500 1rem/1.55 var(--font-body); /* Listas, tarjetas, opciones, descripciones y navegación (16px). */
+  --text-meta: 500 0.9375rem/1.5 var(--font-body); /* Notas, fuentes, garantías, pistas de campo (.field__hint) y errores (15px). Tamaño mínimo de texto en minúsculas. Reemplaza a xsmall (13px) de v5. */
+  --text-label: 800 0.8125rem/1.3 var(--font-body); /* Etiquetas en mayúsculas (text-transform: uppercase): .pill, .tag, .ticker, .selector__label, .card__step-num, .path__node, títulos de .path__body y .alinea-seal. Sobre claro: jade-deep, gold-deep o ink; sobre jade-night: ukuu-gold. */
 }
 .h1 {
   font-family: var(--font-display);
-  font-size: 3.9rem;
-  line-height: 1.04;
+  font-size: 4.2rem;
+  line-height: 1.02;
   font-weight: 800;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.032em;
 }
 .h2 {
   font-family: var(--font-display);
-  font-size: 2.6rem;
-  line-height: 1.12;
+  font-size: 2.9rem;
+  line-height: 1.08;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.024em;
 }
 .h3 {
   font-family: var(--font-display);
-  font-size: 1.2rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.012em;
+}
+.h4 {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
   line-height: 1.3;
   font-weight: 700;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
 }
 .fact-num {
   font-family: var(--font-display);
@@ -123,43 +133,36 @@
 }
 .lead {
   font-family: var(--font-body);
-  font-size: 1.1875rem;
-  line-height: 1.65;
-  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-weight: 500;
   letter-spacing: 0;
 }
 .base {
   font-family: var(--font-body);
   font-size: 1.0625rem;
   line-height: 1.65;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: 0;
 }
 .small {
   font-family: var(--font-body);
-  font-size: 0.9375rem;
-  line-height: 1.65;
-  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.55;
+  font-weight: 500;
   letter-spacing: 0;
 }
-.xsmall {
+.meta {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.label {
   font-family: var(--font-body);
   font-size: 0.8125rem;
-  line-height: 1.5;
-  font-weight: 400;
-  letter-spacing: 0;
-}
-.pill {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  line-height: 1.2;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-.tag {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  line-height: 1.2;
-  font-weight: 600;
+  line-height: 1.3;
+  font-weight: 800;
   letter-spacing: 0.08em;
 }
