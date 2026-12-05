@@ -1,0 +1,14 @@
+<!-- @dsCard group="Contenido" height=312 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>FaqItem</title></head>
+<body>
+<div class="u-pad"><div id="root" class="faq" style="max-width:640px"></div></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.FaqItem, { question: '¿Qué pasa en la sesión diagnóstica? ¿Tiene costo?', open: true }, 'Es una sesión individual de 30 minutos por Google Meet, gratuita y sin compromiso. Revisamos tu momento profesional, lo que quieres cambiar y si ALINEA PRO® encaja contigo. Si no es el proceso adecuado para ti, te lo diré.'),
+    h(U.FaqItem, { question: '¿Tengo que dejar mi trabajo para empezar el proceso?' }, 'No. Puedes hacer el proceso mientras sigues en tu trabajo actual. El objetivo es que decidas con criterio y a tu ritmo, sin prisas.')));
+</script>
+</body>
+</html>

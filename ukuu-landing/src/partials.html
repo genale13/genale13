@@ -175,7 +175,7 @@
 
 <!-- @partial mirror -->
     <!-- ¿Te reconoces? Vista previa al pasar el cursor; tocar fija el punto de partida para la reserva -->
-    <section class="section section--sand" id="situaciones" aria-labelledby="situaciones-title">
+    <section class="section section--teal" id="situaciones" aria-labelledby="situaciones-title">
       <div class="wrap">
         <div class="section__head rv">
           <p class="eyebrow">¿Te reconoces?</p>
@@ -394,7 +394,8 @@
 <!-- @partial coach -->
     <!-- Quién te acompaña -->
     <section class="section section--white" id="beatriz" aria-labelledby="beatriz-title">
-      <div class="wrap coach">
+      <div class="wrap coach{{COACH_MOD}}">
+{{COACH_PHOTO}}
         <div class="coach__main rv">
           <p class="eyebrow">Quién te acompaña</p>
           <h2 id="beatriz-title">Ingeniera de formación, coach por vocación</h2>
@@ -422,9 +423,12 @@
     </section>
 <!-- @end -->
 
+<!-- @partial coach_photo -->
+        <figure class="coach__photo rv"><img src="{{IMG_P640}}" srcset="{{IMG_P480}} 480w, {{IMG_P640}} 640w, {{IMG_P960}} 960w" sizes="(min-width: 900px) 400px, 320px" alt="Beatriz Terán, coach profesional de UKUU Coaching" width="640" height="800" loading="lazy" decoding="async" data-fallback></figure>
+<!-- @end -->
 <!-- @partial invest -->
     <!-- Inversión: reglas visibles; entregables y comparativa en plegables -->
-    <section class="section section--sand" id="inversion" aria-labelledby="inversion-title">
+    <section class="section section--teal" id="inversion" aria-labelledby="inversion-title">
       <div class="wrap">
         <div class="section__head section__head--split rv">
           <p class="eyebrow">Inversión</p>
@@ -436,37 +440,40 @@
           <li class="rule"><p class="rule__n"><span>02</span><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg></p><h3>Diagnóstico honesto</h3><p>En la sesión gratuita vemos si <span translate="no">ALINEA&nbsp;PRO®</span> te sirve. Si no es para ti, te lo digo.</p></li>
           <li class="rule"><p class="rule__n"><span>03</span><svg class="ico" aria-hidden="true"><use href="#i-sunrise"/></svg></p><h3>Sin presión</h3><p>Si encaja, te explico el formato y el valor exacto. Decides con calma, sin cierres agresivos.</p></li>
         </ul>
-        <div class="stack rv">
-          <details class="more" id="entregables" data-ukuu-toggle="assets_open">
-            <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-workbook"/></svg></span><span class="more__t">Los 4 documentos que construyes y te quedas<small>Diagnóstico, capital transferible, matriz de escenarios y plan de acción</small></span></summary>
-            <div class="more__body">
-              <ul class="assets">
-                <li class="asset"><span class="asset__n">01</span><strong>Diagnóstico de encaje</strong><p>Qué funciona, qué choca y qué te frena. Separa puesto, empresa y sector para no cambiar lo que no hace falta.</p></li>
-                <li class="asset"><span class="asset__n">02</span><strong>Capital transferible</strong><p>Tus fortalezas, logros y valores, listos para defender un nuevo rol sin rebajar tu experiencia.</p></li>
-                <li class="asset"><span class="asset__n">03</span><strong>Matriz de escenarios</strong><p>Tus opciones reales comparadas por impacto, ingresos, energía y riesgo. Te sirve para futuras decisiones.</p></li>
-                <li class="asset"><span class="asset__n">04</span><strong>Plan de acción medible</strong><p>Objetivos, pasos, fechas e indicadores que caben en tu agenda mientras conservas tu trabajo.</p></li>
-              </ul>
-            </div>
-          </details>
-          <details class="more" id="comparativa" data-ukuu-toggle="compare_open">
-            <summary><span class="ico-chip ico-chip--sun ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-crossroads"/></svg></span><span class="more__t">Comparativa: a solas, por impulso o con método<small>Qué cambia en diagnóstico, trayectoria, entregables y riesgo</small></span></summary>
-            <div class="more__body">
-              <div class="valtable-wrap">
-                <table class="valtable">
-                  <caption class="sr-only">Qué cambia frente a resolverlo a solas o cambiar por impulso</caption>
-                  <thead>
-                    <tr><th scope="col">Aspecto</th><th scope="col">Pensarlo a solas</th><th scope="col">Cambiar por cansancio</th><th scope="col">Proceso 1:1 <span translate="no">ALINEA&nbsp;PRO®</span></th></tr>
-                  </thead>
-                  <tbody>
-                    <tr><th scope="row">Diagnóstico</th><td data-col="Pensarlo a solas">Das vueltas a las mismas ideas, con tus puntos ciegos.</td><td data-col="Cambiar por cansancio">Sales del malestar sin saber si era el cargo, la empresa o el sector.</td><td data-col="ALINEA PRO®">Separas qué conservar, qué ajustar y qué cambiar.</td></tr>
-                    <tr><th scope="row">Tu trayectoria</th><td data-col="Pensarlo a solas">Dudas de tu valor por falta de perspectiva externa.</td><td data-col="Cambiar por cansancio">Riesgo de rebajar tu experiencia o empezar de cero.</td><td data-col="ALINEA PRO®">Conviertes logros y fortalezas en capital transferible.</td></tr>
-                    <tr><th scope="row">Entregables</th><td data-col="Pensarlo a solas">Notas sueltas que ceden ante la rutina.</td><td data-col="Cambiar por cansancio">Un CV nuevo, sin rumbo claro.</td><td data-col="ALINEA PRO®">Cuaderno, mapa de valores y plan escrito con fechas.</td></tr>
-                    <tr><th scope="row">Alcance y riesgo</th><td data-col="Pensarlo a solas">Se alarga meses o años.</td><td data-col="Cambiar por cansancio">Alto riesgo de repetir el bloqueo en 6&nbsp;meses.</td><td data-col="ALINEA PRO®">Inicio y fin definidos, compatible con tu trabajo.</td></tr>
-                  </tbody>
-                </table>
+        <div class="stack-media rv">
+          <div class="stack">
+            <details class="more" id="entregables" data-ukuu-toggle="assets_open">
+              <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-workbook"/></svg></span><span class="more__t">Los 4 documentos que construyes y te quedas<small>Diagnóstico, capital transferible, matriz de escenarios y plan de acción</small></span></summary>
+              <div class="more__body">
+                <ul class="assets">
+                  <li class="asset"><span class="asset__n">01</span><strong>Diagnóstico de encaje</strong><p>Qué funciona, qué choca y qué te frena. Separa puesto, empresa y sector para no cambiar lo que no hace falta.</p></li>
+                  <li class="asset"><span class="asset__n">02</span><strong>Capital transferible</strong><p>Tus fortalezas, logros y valores, listos para defender un nuevo rol sin rebajar tu experiencia.</p></li>
+                  <li class="asset"><span class="asset__n">03</span><strong>Matriz de escenarios</strong><p>Tus opciones reales comparadas por impacto, ingresos, energía y riesgo. Te sirve para futuras decisiones.</p></li>
+                  <li class="asset"><span class="asset__n">04</span><strong>Plan de acción medible</strong><p>Objetivos, pasos, fechas e indicadores que caben en tu agenda mientras conservas tu trabajo.</p></li>
+                </ul>
               </div>
-            </div>
-          </details>
+            </details>
+            <details class="more" id="comparativa" data-ukuu-toggle="compare_open">
+              <summary><span class="ico-chip ico-chip--sun ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-crossroads"/></svg></span><span class="more__t">Comparativa: a solas, por impulso o con método<small>Qué cambia en diagnóstico, trayectoria, entregables y riesgo</small></span></summary>
+              <div class="more__body">
+                <div class="valtable-wrap">
+                  <table class="valtable">
+                    <caption class="sr-only">Qué cambia frente a resolverlo a solas o cambiar por impulso</caption>
+                    <thead>
+                      <tr><th scope="col">Aspecto</th><th scope="col">Pensarlo a solas</th><th scope="col">Cambiar por cansancio</th><th scope="col">Proceso 1:1 <span translate="no">ALINEA&nbsp;PRO®</span></th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><th scope="row">Diagnóstico</th><td data-col="Pensarlo a solas">Das vueltas a las mismas ideas, con tus puntos ciegos.</td><td data-col="Cambiar por cansancio">Sales del malestar sin saber si era el cargo, la empresa o el sector.</td><td data-col="ALINEA PRO®">Separas qué conservar, qué ajustar y qué cambiar.</td></tr>
+                      <tr><th scope="row">Tu trayectoria</th><td data-col="Pensarlo a solas">Dudas de tu valor por falta de perspectiva externa.</td><td data-col="Cambiar por cansancio">Riesgo de rebajar tu experiencia o empezar de cero.</td><td data-col="ALINEA PRO®">Conviertes logros y fortalezas en capital transferible.</td></tr>
+                      <tr><th scope="row">Entregables</th><td data-col="Pensarlo a solas">Notas sueltas que ceden ante la rutina.</td><td data-col="Cambiar por cansancio">Un CV nuevo, sin rumbo claro.</td><td data-col="ALINEA PRO®">Cuaderno, mapa de valores y plan escrito con fechas.</td></tr>
+                      <tr><th scope="row">Alcance y riesgo</th><td data-col="Pensarlo a solas">Se alarga meses o años.</td><td data-col="Cambiar por cansancio">Alto riesgo de repetir el bloqueo en 6&nbsp;meses.</td><td data-col="ALINEA PRO®">Inicio y fin definidos, compatible con tu trabajo.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </details>
+          </div>
+          <figure class="photo photo--desk stack-media__photo"><img src="{{IMG_DESK}}" alt="Cuaderno abierto con un bolígrafo, un portátil y una taza sobre una mesa de madera" width="600" height="400" loading="lazy" decoding="async"></figure>
         </div>
         <div class="section__cta rv" data-hide-sticky>
           <a class="btn btn--primary btn--shine" href="{{AGENDA}}" target="_top">Agenda tu sesión gratuita de 30&nbsp;min <span aria-hidden="true">→</span></a>
@@ -477,7 +484,7 @@
 <!-- @end -->
 
 <!-- @partial steps -->
-          <ol class="steps{{STEPS_MOD}}" aria-label="Cómo reservar">
+          <ol class="steps" aria-label="Cómo reservar">
             <li><span class="ico-chip"><svg class="ico" aria-hidden="true"><use href="#i-calendly"/></svg></span><div><strong>Abre la agenda</strong><span>Un clic y ves los horarios libres.</span></div></li>
             <li><span class="ico-chip ico-chip--sun"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></span><div><strong>Elige día y hora</strong><span>El calendario usa tu zona horaria.</span></div></li>
             <li><span class="ico-chip ico-chip--gold"><svg class="ico" aria-hidden="true"><use href="#i-meet"/></svg></span><div><strong>Conéctate por Google Meet</strong><span>Recibes el enlace en el email de confirmación.</span></div></li>

@@ -29,7 +29,7 @@
 
   <header class="top">
     <div class="wrap top__inner">
-      <a class="top__home" href="https://www.coaching-ukuu.com/" target="_top" aria-label="UKUU Coaching · Inicio"><img class="top__logo" src="{{LOGO}}" alt="UKUU Coaching" width="320" height="151" fetchpriority="high" decoding="async"></a>
+      <a class="top__home top__brand" href="https://www.coaching-ukuu.com/" target="_top" aria-label="UKUU Coaching · Inicio"><img class="top__logo" src="{{LOGO}}" alt="UKUU Coaching" width="296" height="137" fetchpriority="high" decoding="async"></a>
       <nav class="top__nav" id="seo-nav" aria-label="Secciones">
         <a href="#beneficios">Beneficios</a>
         <a href="#metodo">Método</a>
@@ -85,12 +85,13 @@
 {{> invest}}
 
     <!-- Reserva -->
-    <section class="section section--sun" id="reserva" aria-labelledby="reserva-title">
+    <section class="section section--jade" id="reserva" aria-labelledby="reserva-title">
       <div class="wrap booking-grid">
         <div class="booking-grid__intro rv">
           <p class="eyebrow">Primer paso</p>
           <h2 id="reserva-title">Reserva tu sesión diagnóstica gratuita</h2>
           <p class="section__intro">En 30&nbsp;minutos revisamos tu momento, lo que quieres cambiar y si <span translate="no">ALINEA&nbsp;PRO®</span> encaja contigo.</p>
+          <figure class="photo photo--wide"><img src="{{IMG_SESSION}}" alt="Sesión online: portátil con una videollamada y un cuaderno abierto con un bolígrafo" width="800" height="604" loading="lazy" decoding="async"></figure>
 {{> steps}}
 {{> session_more}}
         </div>
@@ -175,23 +176,28 @@
     </section>
 
     <!-- Preguntas frecuentes: las principales a la vista, el resto plegado -->
-    <section class="section section--white" id="preguntas" aria-labelledby="preguntas-title">
+    <section class="section section--white section--rule" id="preguntas" aria-labelledby="preguntas-title">
       <div class="wrap">
         <div class="section__head rv">
           <p class="eyebrow">Antes de agendar</p>
           <h2 id="preguntas-title">Preguntas frecuentes sobre el coaching profesional online</h2>
         </div>
-        <div class="faq rv">
-              {{FAQ_TOP}}
-        </div>
-        <details class="more more--quiet faq-more rv" id="mas-preguntas" data-ukuu-toggle="faq_more_open">
-          <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><span class="more__t">Ver {{FAQ_MORE_N}} preguntas más<small>Proceso, cambio de carrera, autoconocimiento y formación</small></span></summary>
-          <div class="more__body">
-            <div class="faq">
-              {{FAQ_MORE}}
+        <div class="faq-layout">
+          <div class="faq-layout__main">
+            <div class="faq rv">
+                  {{FAQ_TOP}}
             </div>
+            <details class="more more--quiet faq-more rv" id="mas-preguntas" data-ukuu-toggle="faq_more_open">
+              <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><span class="more__t">Ver {{FAQ_MORE_N}} preguntas más<small>Proceso, cambio de carrera, autoconocimiento y formación</small></span></summary>
+              <div class="more__body">
+                <div class="faq">
+                  {{FAQ_MORE}}
+                </div>
+              </div>
+            </details>
           </div>
-        </details>
+          <figure class="photo photo--tall faq-layout__photo"><img src="{{IMG_COMPASS}}" alt="Mano que sostiene una brújula frente a un bosque" width="480" height="600" loading="lazy" decoding="async"></figure>
+        </div>
         <div class="others rv" id="otros-acompanamientos">
           <div>
             <h2>Otros acompañamientos de <span translate="no">UKUU&nbsp;Coaching</span></h2>

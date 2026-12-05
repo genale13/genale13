@@ -1,0 +1,69 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>UKUU Coaching</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--white); color: var(--ink); font-family: var(--font-display); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .deep { fill: var(--jade-night); }
+  .jade { fill: var(--ukuu-jade); }
+  .teal { fill: var(--halo-teal); stroke: var(--line-jade); stroke-width: 1.5; }
+  .sun { fill: url(#cv-solar); }
+  .halo { fill: none; stroke: var(--ukuu-gold); stroke-width: 6; stroke-opacity: .55; }
+  .ray { fill: none; stroke: var(--ukuu-gold); stroke-width: 3; opacity: 0; transform-box: fill-box; transform-origin: center; }
+  .sun-live .ray { animation: cv-ray 7s ease-out infinite; }
+  @keyframes cv-ray { 0% { opacity: 0; transform: scale(1); } 15% { opacity: .5; } 100% { opacity: 0; transform: scale(1.45); } }
+  .trail { fill: none; stroke: var(--ukuu-jade); stroke-width: 14; stroke-linecap: round; }
+  .arcs { fill: none; stroke: var(--white); stroke-opacity: .45; stroke-width: 8; }
+  .cv-words { position: absolute; left: 40px; bottom: 36px; max-width: 420px; }
+  .cv-name { margin: 0; font-size: 88px; line-height: .92; font-weight: 800; letter-spacing: -.03em; color: var(--ink); }
+  .cv-tag { margin: 14px 0 0 3px; font-family: var(--font-body); font-size: 14px; line-height: 20px; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 480 288" width="480" height="288">
+      <!--
+        v5 (70/20/10) white page · jade-night slab (dark) · halo-teal square · ukuu-jade block bled off the right, with white sendero arcs · the sun (grad-solar) as the only warm accent.
+        sun   static gold halo; after startSun() adds .sun-live (2 s after load) one soft ray ring grows and fades every 7 s, clipped to the night slab.
+        scales corners radius-lg (18); arc radii 54 / 90 / 126; trail stroke 14
+      -->
+      <defs>
+        <linearGradient id="cv-solar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EA7926"/><stop offset="1" stop-color="#F4B619"/></linearGradient>
+        <clipPath id="cv-jade"><rect x="340" y="36" width="160" height="216" rx="18"/></clipPath>
+        <clipPath id="cv-deep"><rect x="0" y="-18" width="180" height="270" rx="18"/></clipPath>
+      </defs>
+      <rect class="deep" x="0" y="-18" width="180" height="270" rx="18"/>
+      <rect class="teal" x="196" y="124" width="128" height="128" rx="18"/>
+      <rect class="jade" x="340" y="36" width="160" height="216" rx="18"/>
+      <g clip-path="url(#cv-jade)">
+        <circle class="arcs" cx="500" cy="36" r="54"/>
+        <circle class="arcs" cx="500" cy="36" r="90"/>
+        <circle class="arcs" cx="500" cy="36" r="126"/>
+      </g>
+      <g clip-path="url(#cv-deep)"><circle class="ray" cx="126" cy="96" r="44"/></g>
+      <circle class="halo" cx="126" cy="96" r="44"/>
+      <circle class="sun" cx="126" cy="96" r="32"/>
+      <path class="trail" d="M36 232 A54 54 0 0 1 90 178 A36 36 0 0 0 126 142"/>
+    </svg>
+  </div>
+  <div class="cv-words">
+    <h1 class="cv-name" id="cv-logo">UKUU Coaching</h1>
+    <p class="cv-tag">Coaching profesional online, con calma y con método.</p>
+  </div>
+</div>
+<script>
+  /* Official logo on white (Logo component). Without the bundle, the name stays as text. */
+  if (window.UKUU && window.UKUU.Logo && window.React && window.ReactDOM) {
+    var el = document.getElementById('cv-logo'); el.style.lineHeight = '0';
+    ReactDOM.createRoot(el).render(React.createElement(window.UKUU.Logo, { width: 280 }));
+  }
+</script>
+</body>
+</html>

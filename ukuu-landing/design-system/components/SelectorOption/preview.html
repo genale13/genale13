@@ -1,0 +1,17 @@
+<!-- @dsCard group="Contenido" height=490 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>SelectorOption</title></head>
+<body>
+<div class="u-pad" style="background:var(--halo-teal)"><div id="root" class="selector__options" style="max-width:560px"></div></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  var OPTS = [['bolt', 'Estancamiento', '«Sé que puedo aportar más.»'], ['puzzle', 'Desconexión', '«Algo ya no encaja.»'], ['crossroads', 'Dudas persistentes', '«No sé qué debería cambiar.»'], ['hourglass', 'Postergación', '«Quiero avanzar, pero sigo sin decidirme.»'], ['sunrise', 'Cansancio mental', '«No puedo seguir así otros diez años.»']];
+  function Demo() {
+    var s = React.useState(0), on = s[0], set = s[1];
+    return h(React.Fragment, null, OPTS.map(function (o, i) { return h(U.SelectorOption, { key: o[1], icon: o[0], label: o[1], quote: o[2], pressed: on === i, onClick: function () { set(i); } }); }));
+  }
+  ReactDOM.createRoot(document.getElementById('root')).render(h(Demo));
+</script>
+</body>
+</html>

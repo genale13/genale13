@@ -1,0 +1,15 @@
+<!-- @dsCard group="Acciones" height=92 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Button</title></head>
+<body>
+<div id="root" class="u-row"></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.Button, { variant: 'primary', shine: true, icon: 'cal-spark' }, 'Agenda tu sesión diagnóstica →'),
+    h(U.Button, { variant: 'jade' }, 'Conversemos sobre tu caso →'),
+    h(U.Button, { variant: 'ghost' }, 'Haz el autodiagnóstico · 30 s')));
+</script>
+</body>
+</html>

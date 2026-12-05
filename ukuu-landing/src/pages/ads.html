@@ -27,7 +27,7 @@
 
   <header class="top">
     <div class="wrap top__inner">
-      <img class="top__logo" src="{{LOGO}}" alt="UKUU Coaching" width="320" height="151" fetchpriority="high" decoding="async">
+      <span class="top__brand"><img class="top__logo" src="{{LOGO}}" alt="UKUU Coaching" width="296" height="137" fetchpriority="high" decoding="async"></span>
       <div class="top__right">
         <span class="top__trust"><svg class="ico" aria-hidden="true"><use href="#i-icf"/></svg>Formada en un programa acreditado por la ICF</span>
         <a class="btn btn--primary btn--small top__cta" href="{{AGENDA}}" target="_top">Agenda tu sesión</a>
@@ -78,22 +78,20 @@
 {{> invest}}
 
     <!-- Cómo empezar -->
-    <section class="section section--sun" id="como-empezar" aria-labelledby="empezar-title">
-      <div class="wrap">
-        <div class="section__head rv">
+    <section class="section section--jade" id="como-empezar" aria-labelledby="empezar-title">
+      <div class="wrap booking-grid">
+        <div class="booking-grid__intro rv">
           <p class="eyebrow">Primer paso</p>
           <h2 id="empezar-title">Cómo empezar</h2>
           <p class="section__intro">Tres pasos y menos de un minuto. La sesión diagnóstica es gratuita y sin compromiso.</p>
-        </div>
-        <div class="rv">
 {{> steps}}
-        </div>
-        <div class="stack rv">
 {{> session_more}}
         </div>
-        <div class="section__cta rv" data-hide-sticky>
-          <a class="btn btn--primary btn--shine" href="{{AGENDA}}" target="_top">Elegir día y hora gratis <span aria-hidden="true">→</span></a>
-          <ul class="guarantees" aria-label="Condiciones de la sesión diagnóstica"><li>Gratuita · 30&nbsp;min</li><li>Sin compromiso</li><li>Google Meet</li></ul>
+        <div class="leadbox photocard rv" data-hide-sticky>
+          <figure class="photo photo--wide"><img src="{{IMG_SESSION}}" alt="Sesión online: portátil con una videollamada y un cuaderno abierto con un bolígrafo" width="800" height="604" loading="lazy" decoding="async"></figure>
+          <p class="leadbox__step">Gratuita · 30&nbsp;min · Sin compromiso</p>
+          <h3 class="leadbox__title">Tu sesión diagnóstica, por Google Meet</h3>
+          <a class="btn btn--primary btn--block btn--shine" href="{{AGENDA}}" target="_top">Elegir día y hora gratis <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -105,17 +103,22 @@
           <p class="eyebrow">Antes de agendar</p>
           <h2 id="preguntas-title">Preguntas frecuentes</h2>
         </div>
-        <div class="faq rv">
-              {{FAQ_TOP}}
-        </div>
-        <details class="more more--quiet faq-more rv" id="mas-preguntas" data-ukuu-toggle="faq_more_open">
-          <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><span class="more__t">Ver {{FAQ_MORE_N}} preguntas más<small>Sesiones, formato online y cambio de carrera</small></span></summary>
-          <div class="more__body">
-            <div class="faq">
-              {{FAQ_MORE}}
+        <div class="faq-layout">
+          <div class="faq-layout__main">
+            <div class="faq rv">
+                  {{FAQ_TOP}}
             </div>
+            <details class="more more--quiet faq-more rv" id="mas-preguntas" data-ukuu-toggle="faq_more_open">
+              <summary><span class="ico-chip ico-chip--sm"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></span><span class="more__t">Ver {{FAQ_MORE_N}} preguntas más<small>Sesiones, formato online y cambio de carrera</small></span></summary>
+              <div class="more__body">
+                <div class="faq">
+                  {{FAQ_MORE}}
+                </div>
+              </div>
+            </details>
           </div>
-        </details>
+          <figure class="photo photo--tall faq-layout__photo"><img src="{{IMG_COMPASS}}" alt="Mano que sostiene una brújula frente a un bosque" width="480" height="600" loading="lazy" decoding="async"></figure>
+        </div>
       </div>
     </section>
 

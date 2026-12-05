@@ -1,0 +1,16 @@
+<!-- @dsCard group="Datos" height=244 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Fact</title></head>
+<body>
+<div class="u-pad"><div id="root" class="facts__grid"></div></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.Fact, { value: 30, unit: 'min', label: 'Sesión diagnóstica gratuita', icon: 'clock' }),
+    h(U.Fact, { value: 5, unit: 'etapas', label: 'Método ALINEA PRO®', icon: 'path', delay: 115 }),
+    h(U.Fact, { value: 14, prefix: '+', unit: 'años', label: 'Acompañando procesos', icon: 'award', delay: 230 }),
+    h(U.Fact, { value: 100, unit: '%', label: 'Online y en español', icon: 'globe', delay: 345 })));
+</script>
+</body>
+</html>

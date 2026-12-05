@@ -7,10 +7,12 @@ Uso:  python3 src/build.py [carpeta_de_salida]   (por defecto: la carpeta que co
 - partials.html: bloques HTML marcados con <!-- @partial nombre --> ... <!-- @end -->.
 - pages/seo.html y pages/ads.html: esqueleto de cada página.
 - faq.py: preguntas frecuentes (se usan en el HTML y en los datos estructurados).
-- assets/: sprite SVG, logo, favicon e imagen final en base64 (páginas autónomas).
+- assets/: sprite SVG, favicon e imagen final en base64, logotipo oficial a color
+  (logo-color.webp) y fotos comprimidas (photos/*.webp). Todo va dentro del HTML.
 
 Sintaxis: {{> parcial}} incluye un parcial; {{VARIABLE}} inserta una variable.
 """
+import base64
 import html
 import json
 import pathlib
@@ -22,12 +24,19 @@ sys.path.insert(0, str(SRC))
 import faq  # noqa: E402
 
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else SRC.parent
+VERSION = "v5"
 WIX_ID = "57848e_e704312b9278452986528d9863529e97~mv2.jpeg"
 WIX = "https://static.wixstatic.com/media/" + WIX_ID
 
 
 def read(rel):
     return (SRC / rel).read_text(encoding="utf-8")
+
+
+def datauri(rel):
+    """Archivo binario (webp, png) como data URI, para que cada página sea autónoma."""
+    mime = {".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg"}[pathlib.Path(rel).suffix]
+    return "data:%s;base64,%s" % (mime, base64.b64encode((SRC / rel).read_bytes()).decode("ascii"))
 
 
 def load_partials():
@@ -79,8 +88,13 @@ def build(page, ctx_extra):
     partials = load_partials()
     ctx = {
         "FAVICON": read("assets/favicon.datauri").strip(),
-        "LOGO": read("assets/logo.datauri").strip(),
+        # Logotipo oficial «Color principal» (manual de marca), para fondo blanco o claro.
+        "LOGO": datauri("assets/logo-color.webp"),
         "BAND": read("assets/band.datauri").strip(),
+        # Fotos del banco de UKUU (Google Drive), recortadas y comprimidas en WebP.
+        "IMG_SESSION": datauri("assets/photos/session.webp"),
+        "IMG_COMPASS": datauri("assets/photos/compass.webp"),
+        "IMG_DESK": datauri("assets/photos/desk.webp"),
         "SPRITE": read("assets/sprite.svg").strip(),
         # Fotos de Beatriz servidas por Wix (retrato 4:5 y recorte de cara 1:1).
         "IMG_P480": WIX + "/v1/fill/w_480,h_600,q_82,enc_auto/" + WIX_ID,
@@ -112,18 +126,22 @@ def main():
         "FAQ_TOP": faq_html(faq.SEO_TOP),
         "FAQ_MORE": faq_html(faq.SEO_MORE),
         "FAQ_MORE_N": str(len(faq.SEO_MORE)),
-        "STEPS_MOD": "",
+        "COACH_MOD": "",
+        "COACH_PHOTO": "",
         "JSONLD": json.dumps(seo_ld, ensure_ascii=False, indent=2),
     })
     ads = build("ads", {
         "FAQ_TOP": faq_html(faq.ADS_TOP),
         "FAQ_MORE": faq_html(faq.ADS_MORE),
         "FAQ_MORE_N": str(len(faq.ADS_MORE)),
-        "STEPS_MOD": " steps--row",
+        # En Ads no hay retrato en la portada: la sección «Quién te acompaña» lo muestra.
+        "COACH_MOD": " coach--photo",
+        "COACH_PHOTO": "{{> coach_photo}}",
     })
-    (OUT / "ukuu-landing-seo_v4.html").write_text(seo, encoding="utf-8")
-    (OUT / "ukuu-landing-ads_v4.html").write_text(ads, encoding="utf-8")
-    for name in ("ukuu-landing-seo_v4.html", "ukuu-landing-ads_v4.html"):
+    names = ("ukuu-landing-seo_%s.html" % VERSION, "ukuu-landing-ads_%s.html" % VERSION)
+    (OUT / names[0]).write_text(seo, encoding="utf-8")
+    (OUT / names[1]).write_text(ads, encoding="utf-8")
+    for name in names:
         p = OUT / name
         print("%-28s %7.1f KB" % (name, p.stat().st_size / 1024))
 

@@ -1,0 +1,18 @@
+<!-- @dsCard group="Contenido" height=580 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>ProcessPath</title></head>
+<body>
+<div id="root" class="u-pad" style="max-width:620px"></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  var STEPS = [
+    { title: 'Reconocer dónde estás', summary: 'Qué funciona, qué ya no encaja y qué te frena.', what: 'Un diagnóstico de tu momento profesional y de lo que te ha traído hasta aquí.', take: 'Una imagen clara de tu punto de partida.' },
+    { title: 'Reconectar con tus fortalezas y valores', summary: 'Las capacidades que ya tienes y lo que te importa ahora.', what: 'Trabajamos con herramientas propias de autoconocimiento y con el análisis de tu trayectoria.', take: 'Tus fortalezas y valores, ordenados y por escrito.' },
+    { title: 'Decidir tu siguiente etapa', summary: 'Opciones evaluadas con criterios claros y propios.', what: 'Comparamos opciones: qué quieres conservar, qué quieres cambiar y qué riesgos aceptas asumir.', take: 'Una decisión tomada con criterio propio.' },
+    { title: 'Diseñar un plan de acción medible', summary: 'Objetivos, pasos y plazos concretos.', what: 'Definimos objetivos, pasos y plazos, con indicadores para saber si avanzas.', take: 'Tu plan de acción escrito.' },
+    { title: 'Avanzar con acompañamiento y seguimiento', summary: 'Pones el plan en marcha y lo ajustamos sesión a sesión.', what: 'Revisamos tus avances en cada sesión y ajustamos el plan cuando hace falta.', take: 'Un método que puedes seguir por tu cuenta cuando el proceso termina.' }];
+  ReactDOM.createRoot(document.getElementById('root')).render(h(U.ProcessPath, { steps: STEPS }));
+</script>
+</body>
+</html>

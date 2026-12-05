@@ -1,0 +1,15 @@
+<!-- @dsCard group="Formularios" height=350 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Field</title></head>
+<body>
+<div id="root" class="u-stack" style="max-width:520px"></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.Field, { id: 'f-nombre', label: 'Nombre y apellido', required: true, defaultValue: 'Laura Gómez' }),
+    h(U.Field, { id: 'f-whatsapp', label: 'WhatsApp', type: 'tel', required: true, placeholder: '+34 600 000 000', hint: 'Con prefijo de país. Solo lo usaré para coordinar tu sesión.' }),
+    h(U.Field, { id: 'f-email', label: 'Email', type: 'email', required: true, defaultValue: 'laura@', error: 'Escribe un email válido, por ejemplo nombre@dominio.com.' })));
+</script>
+</body>
+</html>

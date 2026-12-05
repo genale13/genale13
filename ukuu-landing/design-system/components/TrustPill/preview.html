@@ -1,0 +1,14 @@
+<!-- @dsCard group="Etiquetas" height=124 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>TrustPill</title></head>
+<body>
+<div class="u-pad"><div id="root" class="trust-logos"></div></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.TrustPill, { icon: 'icf' }, 'Programa acreditado por la ICF'), h(U.TrustPill, { icon: 'meet' }, 'Google Meet'),
+    h(U.TrustPill, { icon: 'calendly' }, 'Calendly'), h(U.TrustPill, { icon: 'shield' }, '100 % confidencial')));
+</script>
+</body>
+</html>

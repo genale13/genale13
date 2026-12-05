@@ -651,6 +651,16 @@
     }, { threshold: .12, rootMargin: "0px 0px -32px 0px" });
     d.querySelectorAll(".rv").forEach(function (el, i) { el.style.animationDelay = (i % 3) * 70 + "ms"; io.observe(el); });
   }
+  /* Sol con radiación suave: empieza 2 s después de la carga completa, para no
+     competir con la primera vista. Sin efecto con «reducir movimiento». */
+  if (!reduceMotion) {
+    var sunLive = function () {
+      setTimeout(function () {
+        d.querySelectorAll(".ukuu").forEach(function (el) { el.classList.add("sun-live"); });
+      }, 2000);
+    };
+    if (d.readyState === "complete") sunLive(); else window.addEventListener("load", sunLive, { once: true });
+  }
   function finalNum(el) {
     var n = el.querySelector("[data-num]");
     if (n) n.textContent = (el.getAttribute("data-prefix") || "") + el.getAttribute("data-value");

@@ -1,0 +1,15 @@
+<!-- @dsCard group="Contenido" height=300 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>ResultCard</title></head>
+<body>
+<div class="u-pad u-night"><div id="root" class="grid--five"></div></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.ResultCard, { num: '01', icon: 'rays', title: 'Confianza', text: 'Volver a confiar en tu criterio y en tus capacidades.', detail: 'Revisamos tus logros y las decisiones que ya tomaste bien para recuperar la evidencia de lo que sabes hacer. La confianza se construye actuando: cada sesión termina con un paso concreto que refuerza tu criterio.' }),
+    h(U.ResultCard, { num: '02', icon: 'needle', title: 'Dirección', text: 'Reconocer qué quieres para tu siguiente etapa profesional.', detail: 'Definimos qué quieres conservar, qué quieres cambiar y qué ya no quieres negociar. El resultado es una dirección escrita, con criterios para evaluar cualquier opción.' }),
+    h(U.ResultCard, { num: '05', icon: 'rings', title: 'Coherencia', text: 'Alinear tus decisiones con tus valores, fortalezas y prioridades.', detail: 'Trabajamos con herramientas propias de autoconocimiento para que tu siguiente etapa encaje con quien eres hoy, no con quien eras hace diez años.' })));
+</script>
+</body>
+</html>

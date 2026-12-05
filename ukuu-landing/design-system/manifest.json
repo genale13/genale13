@@ -1,0 +1,622 @@
+{
+  "manifestVersion": 3,
+  "name": "UKUU Coaching",
+  "namespace": "UKUU",
+  "files": [
+    "assets/Fotos/README.md",
+    "assets/Iconos/README.md",
+    "assets/Logotipos/README.md",
+    "assets/Resultados/README.md",
+    "components/AlineaSeal/README.md",
+    "components/Button/README.md",
+    "components/CtaBand/README.md",
+    "components/Fact/README.md",
+    "components/FaqItem/README.md",
+    "components/Field/README.md",
+    "components/FormProgress/README.md",
+    "components/Guarantees/README.md",
+    "components/Icon/README.md",
+    "components/InsightBridge/README.md",
+    "components/Logo/README.md",
+    "components/Pill/README.md",
+    "components/ProcessPath/README.md",
+    "components/QuickChip/README.md",
+    "components/ResultCard/README.md",
+    "components/SelectorOption/README.md",
+    "components/Tag/README.md",
+    "components/Ticker/README.md",
+    "components/TrustPill/README.md",
+    "components/bundle.css",
+    "components/bundle.js",
+    "components/index.d.ts",
+    "tokens.css"
+  ],
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18",
+      "global": "React"
+    },
+    {
+      "name": "react-dom",
+      "version": "18",
+      "global": "ReactDOM"
+    }
+  ],
+  "components": [
+    {
+      "name": "Icon",
+      "group": "Marca",
+      "summary": "Ícono de línea en dos tonos de la familia UKUU."
+    },
+    {
+      "name": "Logo",
+      "group": "Marca",
+      "summary": "Logotipo oficial «Color principal» sobre white o fondo claro, con un halo solar muy suave que respira tras 2 s."
+    },
+    {
+      "name": "AlineaSeal",
+      "group": "Marca",
+      "summary": "Sello circular de ALINEA PRO® con anillo tipográfico que gira (12 s; 3 s en hover)."
+    },
+    {
+      "name": "Ticker",
+      "group": "Marca",
+      "summary": "Franja superior fina sobre jade-night con el dato clave de la oferta y un punto solar que irradia un anillo muy suave tras 2 s."
+    },
+    {
+      "name": "Button",
+      "group": "Acciones",
+      "summary": "Botón de acción."
+    },
+    {
+      "name": "QuickChip",
+      "group": "Acciones",
+      "summary": "Chip de un toque que prellena el campo «Momento actual» del formulario (solo landing de Ads)."
+    },
+    {
+      "name": "Pill",
+      "group": "Etiquetas",
+      "summary": "Cápsula mono en mayúsculas sobre tint-teal, con un punto solar que irradia un anillo muy suave tras 2 s."
+    },
+    {
+      "name": "Tag",
+      "group": "Etiquetas",
+      "summary": "Etiqueta dorada en mono para clasificar: los tres temas de cada situación, códigos y horarios."
+    },
+    {
+      "name": "TrustPill",
+      "group": "Etiquetas",
+      "summary": "Cápsula de confianza: credencial o plataforma, con ícono."
+    },
+    {
+      "name": "Guarantees",
+      "group": "Etiquetas",
+      "summary": "Línea de reversión de riesgo que va junto a cada CTA principal."
+    },
+    {
+      "name": "Fact",
+      "group": "Datos",
+      "summary": "Cifra cinética: al entrar en pantalla rueda como un odómetro (2.6 s) y se fija con un rebote."
+    },
+    {
+      "name": "FormProgress",
+      "group": "Datos",
+      "summary": "Barra de progreso del formulario (gradiente de meta)."
+    },
+    {
+      "name": "Field",
+      "group": "Formularios",
+      "summary": "Campo de formulario con etiqueta, pista y error."
+    },
+    {
+      "name": "SelectorOption",
+      "group": "Contenido",
+      "summary": "Opción del selector «¿Te reconoces?»: ícono, situación en mono, la voz del cliente y una flecha."
+    },
+    {
+      "name": "ResultCard",
+      "group": "Contenido",
+      "summary": "Tarjeta oscura de resultado (jade-night-2): ícono animado, número, barra solar, título, frase y un panel «Cómo lo trabajamos»."
+    },
+    {
+      "name": "ProcessPath",
+      "group": "Contenido",
+      "summary": "Las etapas de ALINEA PRO® sobre la línea del sendero (grad-path)."
+    },
+    {
+      "name": "FaqItem",
+      "group": "Contenido",
+      "summary": "Pregunta frecuente con nativo y un indicador circular +/−."
+    },
+    {
+      "name": "InsightBridge",
+      "group": "Contenido",
+      "summary": "Puente de acción al pie de #situaciones: une el diagnóstico con el CTA (cierre Peak-End)."
+    },
+    {
+      "name": "CtaBand",
+      "group": "Contenido",
+      "summary": "Banda de cierre oscura (grad-cta-band) con un sol arriba a la derecha que irradia un halo muy suave tras 2 s, el CTA principal y las garantías."
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Iconos",
+      "tile": "s",
+      "order": [
+        "i-icf.svg",
+        "i-meet.svg",
+        "i-calendly.svg",
+        "i-shield.svg",
+        "i-cal-spark.svg",
+        "i-compass.svg",
+        "i-clock.svg",
+        "i-path.svg",
+        "i-award.svg",
+        "i-globe.svg",
+        "i-bolt.svg",
+        "i-puzzle.svg",
+        "i-crossroads.svg",
+        "i-hourglass.svg",
+        "i-sunrise.svg",
+        "i-blueprint.svg",
+        "i-workbook.svg",
+        "i-pen.svg",
+        "i-diamond.svg",
+        "i-plan.svg",
+        "i-sprout.svg",
+        "i-exec.svg",
+        "i-linkedin.svg",
+        "i-instagram.svg",
+        "i-whatsapp.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Iconos/i-icf.svg",
+          "id": "8e24f88f365c060dfd4a9cbe66d06570"
+        },
+        {
+          "path": "assets/Iconos/i-meet.svg",
+          "id": "98fb1635fe64a20d85a66c225b69f878"
+        },
+        {
+          "path": "assets/Iconos/i-calendly.svg",
+          "id": "b03034df938b270256554cd69c354e1b"
+        },
+        {
+          "path": "assets/Iconos/i-shield.svg",
+          "id": "96ae75dc9f62f23ac1efbcc65043b836"
+        },
+        {
+          "path": "assets/Iconos/i-cal-spark.svg",
+          "id": "546d6cf64ea4d05f518bd594450f0393"
+        },
+        {
+          "path": "assets/Iconos/i-compass.svg",
+          "id": "144c57e9f8405cd3187653bdacb9d3c3"
+        },
+        {
+          "path": "assets/Iconos/i-clock.svg",
+          "id": "0c7f2354774aa53bd9d0af048093d10a"
+        },
+        {
+          "path": "assets/Iconos/i-path.svg",
+          "id": "d930276c8f2245c915d6092e91c60386"
+        },
+        {
+          "path": "assets/Iconos/i-award.svg",
+          "id": "397e618a3c34116305d14dbe7cc4d720"
+        },
+        {
+          "path": "assets/Iconos/i-globe.svg",
+          "id": "92f99aec90a67e0279e3c60099b431c0"
+        },
+        {
+          "path": "assets/Iconos/i-bolt.svg",
+          "id": "aed9a15a705c74864f669de90a999bb5"
+        },
+        {
+          "path": "assets/Iconos/i-puzzle.svg",
+          "id": "4a7e1d9a1ece15d13636ac965bf428b6"
+        },
+        {
+          "path": "assets/Iconos/i-crossroads.svg",
+          "id": "bf869d93e752b6b3fc122506919082c7"
+        },
+        {
+          "path": "assets/Iconos/i-hourglass.svg",
+          "id": "a94b0a57bbe3e80a669f76c46dbabd98"
+        },
+        {
+          "path": "assets/Iconos/i-sunrise.svg",
+          "id": "1fbb4edc91b8a01ec2e3d46738de5445"
+        },
+        {
+          "path": "assets/Iconos/i-blueprint.svg",
+          "id": "926af473f3f222877532412ff6ea88d8"
+        },
+        {
+          "path": "assets/Iconos/i-workbook.svg",
+          "id": "cc6af6b3b2679d30500b6fe1d7309760"
+        },
+        {
+          "path": "assets/Iconos/i-pen.svg",
+          "id": "890e300b3a29f50051fb3bfaf9240854"
+        },
+        {
+          "path": "assets/Iconos/i-diamond.svg",
+          "id": "7ad066b85c09d8426e1cf686738a72c6"
+        },
+        {
+          "path": "assets/Iconos/i-plan.svg",
+          "id": "121e90c90f4851b1e0ff3d638fe492a5"
+        },
+        {
+          "path": "assets/Iconos/i-sprout.svg",
+          "id": "3d8e574d0eb6764b34b86b9ffd033284"
+        },
+        {
+          "path": "assets/Iconos/i-exec.svg",
+          "id": "48345e8b41ca6678427abfd11e8a8f40"
+        },
+        {
+          "path": "assets/Iconos/i-linkedin.svg",
+          "id": "64003a29af8ff5478de744d52b24ffb2"
+        },
+        {
+          "path": "assets/Iconos/i-instagram.svg",
+          "id": "a7c6786abfb3c8d636208c6f2db58ca6"
+        },
+        {
+          "path": "assets/Iconos/i-whatsapp.svg",
+          "id": "1e1aeb0b6f499e3f36d390ed3bbf4556"
+        }
+      ]
+    },
+    {
+      "name": "Resultados",
+      "tile": "s",
+      "order": [
+        "r-rays.svg",
+        "r-needle.svg",
+        "r-arrow-up.svg",
+        "r-spark.svg",
+        "r-rings.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Resultados/r-rays.svg",
+          "id": "abb6ede26891bd41122bb018b6e24da9"
+        },
+        {
+          "path": "assets/Resultados/r-needle.svg",
+          "id": "71cacf3f9535cd0f22dded400ac2c9a5"
+        },
+        {
+          "path": "assets/Resultados/r-arrow-up.svg",
+          "id": "d59ba83048c5c9a425a47220f4b0e157"
+        },
+        {
+          "path": "assets/Resultados/r-spark.svg",
+          "id": "5160998331706113628920f05c3119a1"
+        },
+        {
+          "path": "assets/Resultados/r-rings.svg",
+          "id": "e6a5a8fae0f87e12498f005b73a8b0a1"
+        }
+      ]
+    },
+    {
+      "name": "Logotipos",
+      "tile": "s",
+      "order": [
+        "ukuu-logo-color.png",
+        "ukuu-logo-color-296.webp",
+        "ukuu-logo-grises.png",
+        "ukuu-logo-contorno.png",
+        "ukuu-logo-negativo-blanco.png",
+        "ukuu-logo-positivo-petroleo.png",
+        "ukuu-favicon-64.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Logotipos/ukuu-logo-color.png",
+          "id": "3697b69b963352ff8377b358b9639f5a"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-logo-color-296.webp",
+          "id": "4732f8431a1a8129eaf02d40f7b838a4"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-logo-grises.png",
+          "id": "f7e1e0e525e9993be6961fc22d53f151"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-logo-contorno.png",
+          "id": "24f2f3af5343d43b331d7b2a8d3a9a14"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-logo-negativo-blanco.png",
+          "id": "72d05bc45d9151928d8f519d3820785b"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-logo-positivo-petroleo.png",
+          "id": "9866891c24a5280aa35b3b6662b8deba"
+        },
+        {
+          "path": "assets/Logotipos/ukuu-favicon-64.png",
+          "id": "0f21da2d4db89c9e1a5d86b90d9910c1"
+        }
+      ]
+    },
+    {
+      "name": "Fotos",
+      "tile": "s",
+      "order": [
+        "sesion-online.webp",
+        "brujula.webp",
+        "escritorio.webp"
+      ],
+      "files": [
+        {
+          "path": "assets/Fotos/sesion-online.webp",
+          "id": "0159efc7ccd59ae429033097098e0e50"
+        },
+        {
+          "path": "assets/Fotos/brujula.webp",
+          "id": "1a1d8709ef7574c2874b6b0d446f9c98"
+        },
+        {
+          "path": "assets/Fotos/escritorio.webp",
+          "id": "43b478f835abfc4703d663d7858d0426"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Iconos/i-award.svg": {
+        "store": "blob",
+        "id": "397e618a3c34116305d14dbe7cc4d720",
+        "bytes": 348,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-blueprint.svg": {
+        "store": "blob",
+        "id": "926af473f3f222877532412ff6ea88d8",
+        "bytes": 348,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-bolt.svg": {
+        "store": "blob",
+        "id": "aed9a15a705c74864f669de90a999bb5",
+        "bytes": 245,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-cal-spark.svg": {
+        "store": "blob",
+        "id": "546d6cf64ea4d05f518bd594450f0393",
+        "bytes": 358,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-calendly.svg": {
+        "store": "blob",
+        "id": "b03034df938b270256554cd69c354e1b",
+        "bytes": 365,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-clock.svg": {
+        "store": "blob",
+        "id": "0c7f2354774aa53bd9d0af048093d10a",
+        "bytes": 348,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-compass.svg": {
+        "store": "blob",
+        "id": "144c57e9f8405cd3187653bdacb9d3c3",
+        "bytes": 305,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-crossroads.svg": {
+        "store": "blob",
+        "id": "bf869d93e752b6b3fc122506919082c7",
+        "bytes": 336,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-diamond.svg": {
+        "store": "blob",
+        "id": "7ad066b85c09d8426e1cf686738a72c6",
+        "bytes": 342,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-exec.svg": {
+        "store": "blob",
+        "id": "48345e8b41ca6678427abfd11e8a8f40",
+        "bytes": 377,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-globe.svg": {
+        "store": "blob",
+        "id": "92f99aec90a67e0279e3c60099b431c0",
+        "bytes": 381,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-hourglass.svg": {
+        "store": "blob",
+        "id": "a94b0a57bbe3e80a669f76c46dbabd98",
+        "bytes": 373,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-icf.svg": {
+        "store": "blob",
+        "id": "8e24f88f365c060dfd4a9cbe66d06570",
+        "bytes": 344,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-instagram.svg": {
+        "store": "blob",
+        "id": "a7c6786abfb3c8d636208c6f2db58ca6",
+        "bytes": 356,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-linkedin.svg": {
+        "store": "blob",
+        "id": "64003a29af8ff5478de744d52b24ffb2",
+        "bytes": 341,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-meet.svg": {
+        "store": "blob",
+        "id": "98fb1635fe64a20d85a66c225b69f878",
+        "bytes": 366,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-path.svg": {
+        "store": "blob",
+        "id": "d930276c8f2245c915d6092e91c60386",
+        "bytes": 328,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-pen.svg": {
+        "store": "blob",
+        "id": "890e300b3a29f50051fb3bfaf9240854",
+        "bytes": 335,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-plan.svg": {
+        "store": "blob",
+        "id": "121e90c90f4851b1e0ff3d638fe492a5",
+        "bytes": 370,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-puzzle.svg": {
+        "store": "blob",
+        "id": "4a7e1d9a1ece15d13636ac965bf428b6",
+        "bytes": 304,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-shield.svg": {
+        "store": "blob",
+        "id": "96ae75dc9f62f23ac1efbcc65043b836",
+        "bytes": 337,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-sprout.svg": {
+        "store": "blob",
+        "id": "3d8e574d0eb6764b34b86b9ffd033284",
+        "bytes": 386,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-sunrise.svg": {
+        "store": "blob",
+        "id": "1fbb4edc91b8a01ec2e3d46738de5445",
+        "bytes": 399,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-whatsapp.svg": {
+        "store": "blob",
+        "id": "1e1aeb0b6f499e3f36d390ed3bbf4556",
+        "bytes": 348,
+        "type": "image/svg+xml"
+      },
+      "assets/Iconos/i-workbook.svg": {
+        "store": "blob",
+        "id": "cc6af6b3b2679d30500b6fe1d7309760",
+        "bytes": 425,
+        "type": "image/svg+xml"
+      },
+      "assets/Resultados/r-arrow-up.svg": {
+        "store": "blob",
+        "id": "d59ba83048c5c9a425a47220f4b0e157",
+        "bytes": 383,
+        "type": "image/svg+xml"
+      },
+      "assets/Resultados/r-needle.svg": {
+        "store": "blob",
+        "id": "71cacf3f9535cd0f22dded400ac2c9a5",
+        "bytes": 382,
+        "type": "image/svg+xml"
+      },
+      "assets/Resultados/r-rays.svg": {
+        "store": "blob",
+        "id": "abb6ede26891bd41122bb018b6e24da9",
+        "bytes": 434,
+        "type": "image/svg+xml"
+      },
+      "assets/Resultados/r-rings.svg": {
+        "store": "blob",
+        "id": "e6a5a8fae0f87e12498f005b73a8b0a1",
+        "bytes": 437,
+        "type": "image/svg+xml"
+      },
+      "assets/Resultados/r-spark.svg": {
+        "store": "blob",
+        "id": "5160998331706113628920f05c3119a1",
+        "bytes": 346,
+        "type": "image/svg+xml"
+      },
+      "assets/Logotipos/ukuu-logo-color.png": {
+        "store": "blob",
+        "id": "3697b69b963352ff8377b358b9639f5a",
+        "bytes": 27319,
+        "type": "image/png"
+      },
+      "assets/Logotipos/ukuu-logo-color-296.webp": {
+        "store": "blob",
+        "id": "4732f8431a1a8129eaf02d40f7b838a4",
+        "bytes": 12956,
+        "type": "image/webp"
+      },
+      "assets/Logotipos/ukuu-logo-grises.png": {
+        "store": "blob",
+        "id": "f7e1e0e525e9993be6961fc22d53f151",
+        "bytes": 22266,
+        "type": "image/png"
+      },
+      "assets/Logotipos/ukuu-logo-contorno.png": {
+        "store": "blob",
+        "id": "24f2f3af5343d43b331d7b2a8d3a9a14",
+        "bytes": 4458,
+        "type": "image/png"
+      },
+      "assets/Logotipos/ukuu-logo-negativo-blanco.png": {
+        "store": "blob",
+        "id": "72d05bc45d9151928d8f519d3820785b",
+        "bytes": 10950,
+        "type": "image/png"
+      },
+      "assets/Logotipos/ukuu-logo-positivo-petroleo.png": {
+        "store": "blob",
+        "id": "9866891c24a5280aa35b3b6662b8deba",
+        "bytes": 20777,
+        "type": "image/png"
+      },
+      "assets/Logotipos/ukuu-favicon-64.png": {
+        "store": "blob",
+        "id": "0f21da2d4db89c9e1a5d86b90d9910c1",
+        "bytes": 2135,
+        "type": "image/png"
+      },
+      "assets/Fotos/sesion-online.webp": {
+        "store": "blob",
+        "id": "0159efc7ccd59ae429033097098e0e50",
+        "bytes": 11110,
+        "type": "image/webp"
+      },
+      "assets/Fotos/brujula.webp": {
+        "store": "blob",
+        "id": "1a1d8709ef7574c2874b6b0d446f9c98",
+        "bytes": 17474,
+        "type": "image/webp"
+      },
+      "assets/Fotos/escritorio.webp": {
+        "store": "blob",
+        "id": "43b478f835abfc4703d663d7858d0426",
+        "bytes": 14082,
+        "type": "image/webp"
+      }
+    },
+    "blobBytesUsed": 154274
+  }
+}

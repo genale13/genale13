@@ -1,0 +1,15 @@
+<!-- @dsCard group="Marca" height=170 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Logo</title></head>
+<body>
+<div id="root" class="u-row" style="gap:28px"></div>
+<script>
+  var U = window.UKUU, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(U.Logo, null),
+    h('div', { style: { padding: '14px 18px', borderRadius: 18, background: 'var(--halo-teal)' } }, h(U.Logo, { width: 108 })),
+    h(U.Logo, { width: 82 })));
+</script>
+</body>
+</html>
