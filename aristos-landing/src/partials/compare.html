@@ -1,0 +1,23 @@
+<div class="win win-float cmp">
+  <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="win-body">
+    <h3>Monthly management fee</h3>
+    <p class="cmp-sub">What small businesses usually pay an agency, and what you pay us.</p>
+    <div class="bars" role="img" aria-label="Monthly management fee. Typical agency: US${{market.typicalLow}} to US${{market.typicalHigh}}. Aristos: ${{price.monthly}}, fixed.">
+      <div class="brow"><span class="lb">Typical agency<small>US$, survey*</small></span><span class="track"><span class="fill them"><span>${{market.typicalLow}}–${{market.typicalHigh}}</span></span></span></div>
+      <div class="brow"><span class="lb">Aristos<small>CA$, fixed</small></span><span class="track"><span class="fill us">${{price.monthly}}</span></span></div>
+    </div>
+    <p class="save">{{icon:paiement}}<span>That's at least ${{saveMin}} a month back in your pocket.*</span></p>
+    <table class="ctab">
+      <caption class="sr">Typical agency terms compared with Aristos</caption>
+      <colgroup><col class="c1"><col class="c2"><col></colgroup>
+      <thead><tr><th scope="col"><span class="sr">Item</span></th><th scope="col">Typical agency*</th><th scope="col" class="us">Aristos</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Setup fee</th><td>US${{market.typicalSetup}}</td><td class="us">Included in month 1</td></tr>
+        <tr><th scope="row">Minimum contract</th><td>{{market.typicalContract}}</td><td class="us">None</td></tr>
+        <tr><th scope="row">How the fee is set</th><td>{{market.typicalPercent}} of ad spend, US${{market.typicalLow}} minimum</td><td class="us">Fixed ${{price.monthly}}</td></tr>
+      </tbody>
+    </table>
+    <p class="src">* {{market.source}} <a href="{{market.sourceUrl}}" target="_blank" rel="noopener">See the survey</a></p>
+  </div>
+</div>

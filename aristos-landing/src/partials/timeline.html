@@ -1,0 +1,52 @@
+<section class="sec" id="included" aria-labelledby="tl-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="kicker">{{page.tlKicker}}</p>
+      <h2 id="tl-h">{{page.tlTitle}}</h2>
+      <p>{{page.tlSub}}</p>
+    </div>
+    <ol class="tl">
+      <li class="rv">
+        <div class="win"><div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="win-body">
+          <span class="tl-when">Today · free</span>
+          <h3>Your 15-minute audit</h3>
+          <p class="tl-lead">We review your current ads, website and Google listing. You get a clear list of what to fix first, even if you don't hire us.</p>
+        </div></div>
+      </li>
+      <li class="rv">
+        <div class="win"><div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="win-body">
+          <span class="tl-when">Days 1 to 5 · included in your first month</span>
+          <h3>We set everything up for you</h3>
+          <ul class="items c3">
+            <li><span class="ib">{{icon:propriete}}</span><div><b>Google Ads account in your name</b><p>You own the account, the data and the history from day 1.</p></div></li>
+            <li><span class="ib">{{icon:recherche}}</span><div><b>Keyword research</b><p>We choose the searches that bring buyers in your area and block the ones that waste money.</p></div></li>
+            <li><span class="ib">{{icon:publicite}}</span><div><b>Ads written for you</b><p>Your services, prices and phone number, in English, French or Spanish.</p></div></li>
+            <li><span class="ib">{{icon:site-web}}</span><div><b>A landing page for your ads</b><p>A fast page made to turn clicks into calls and requests.</p></div></li>
+            <li><span class="ib">{{icon:local}}</span><div><b>Google Maps profile</b><p>We set up or improve your Google Business Profile, so you can show up on Maps.</p></div></li>
+            <li><span class="ib">{{icon:demandes}}</span><div><b>Call and request tracking</b><p>We count every call and form, so you see what each request costs.</p></div></li>
+          </ul>
+        </div></div>
+      </li>
+      <li class="rv">
+        <div class="win"><div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="win-body">
+          <span class="tl-when">Day 5</span>
+          <h3>Your ads go live</h3>
+          <p class="tl-lead">You show up when local customers search for your service. Calls and requests go straight to you.</p>
+        </div></div>
+      </li>
+      <li class="rv">
+        <div class="win"><div class="win-bar" aria-hidden="true"><i></i><i></i><i></i></div><div class="win-body">
+          <span class="tl-when">Every week and every month · ${{price.monthly}}/month</span>
+          <h3>We keep improving your results</h3>
+          <ul class="items">
+            <li><span class="ib">{{icon:optimisation}}</span><div><b>Weekly fine-tuning</b><p>We cut wasted clicks every week and move your budget to what brings calls.</p></div></li>
+            <li><span class="ib">{{icon:remarketing}}</span><div><b>Remarketing ads</b><p>Reminder ads for people who visited your page but did not call yet.</p></div></li>
+            <li><span class="ib">{{icon:rapport}}</span><div><b>Monthly report in plain language</b><p>Calls, requests, cost per request, and what we will do next month.</p></div></li>
+            <li><span class="ib">{{icon:accompagnement}}</span><div><b>A real person to talk to</b><p>Ask us anything, in English, French or Spanish.</p></div></li>
+          </ul>
+        </div></div>
+      </li>
+    </ol>
+    {{#if page.budgetNote}}<p class="budget-note rv">{{icon:paiement}}<span><b>Your ad budget is separate:</b> from ${{price.adBudgetMin}} a month, paid directly to Google, not to us.</span></p>{{/if}}
+  </div>
+</section>

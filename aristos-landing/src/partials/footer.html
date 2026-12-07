@@ -1,0 +1,27 @@
+<footer class="foot dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="brand"><img src="lp-assets/img/logo-mark.svg?v={{hash.logo}}" width="40" height="40" alt="" loading="lazy"><span>{{brand}} <span class="sig">· {{signature}}</span></span></div>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="tel:{{phone}}" data-where="footer">{{phoneDisplay}}</a>
+        <a href="{{privacyUrl}}">Privacy policy</a>
+      </nav>
+    </div>
+    <div class="foot-fine">
+      <p>Prices in Canadian dollars, before tax. Your ad budget is paid directly to Google. Phone hours: {{callHours}}</p>
+      <p>© 2026 {{brand}}. Google Ads is a trademark of Google LLC. {{brand}} is an independent agency.</p>
+    </div>
+  </div>
+</footer>
+<div class="sticky" id="sticky">
+  <div class="brand"><img src="lp-assets/img/logo-mark.svg?v={{hash.logo}}" width="34" height="34" alt="" loading="lazy"><span>{{brand}}</span></div>
+  <p class="st-txt"><b>{{launchLabel}}: ${{price.monthly}}/month</b> · No contract</p>
+  <a class="btn btn-line on-light" href="tel:{{phone}}" data-where="sticky">{{icon:telephone}}Call</a>
+  <a class="btn btn-gold" href="#audit">Book free audit</a>
+</div>
+<button class="cb-launch" type="button" id="cb-launch" aria-expanded="false" aria-controls="cb" aria-label="Chat with the Aristos assistant"><img src="lp-assets/img/logo-mark.svg?v={{hash.logo}}" width="42" height="42" alt=""><span class="badge" aria-hidden="true">1</span></button>
+<div class="cb-teaser" id="cb-teaser" hidden>
+  <button class="t-open" type="button"><b data-teaser="t">Questions about price or setup?</b><span data-teaser="s">I answer in seconds, day or night.</span></button>
+  <button class="t-x" type="button" aria-label="Close this message">{{icon:fermer}}</button>
+</div>
+<section class="cb" id="cb" role="dialog" aria-modal="false" aria-label="Chat with the Aristos assistant" tabindex="-1" hidden></section>

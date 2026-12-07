@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{page.title}}</title>
+<meta name="description" content="{{page.description}}">
+{{#if noindex}}<meta name="robots" content="noindex,follow">{{/if}}
+{{#if siteUrl}}<link rel="canonical" href="{{siteUrl}}/{{page.file}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:title" content="{{page.title}}">
+<meta property="og:description" content="{{page.description}}">
+<meta property="og:url" content="{{siteUrl}}/{{page.file}}">
+<meta name="twitter:card" content="summary">{{/if}}
+<meta name="theme-color" content="#383776">
+<link rel="icon" href="lp-assets/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="lp-assets/img/apple-touch-icon.png">
+<link rel="preload" href="lp-assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="lp-assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="lp-assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className='js'</script>
+<style>{{css}}</style>
+<script id="lp-cfg" type="application/json">{{cfgjson}}</script>
+{{#if googleAdsId}}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{if(localStorage.getItem('lp-consent')==='yes')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'})}catch(e){}gtag('js',new Date());gtag('config','{{googleAdsId}}')</script>{{/if}}
+<script src="lp-assets/js/app.js?v={{hash.app}}" defer></script>
+</head>

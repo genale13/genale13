@@ -1,0 +1,67 @@
+{{> head}}
+<body data-intent="agency">
+{{sprite}}
+{{> topbar}}
+<main id="main">
+<section class="hero dark" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot">{{icon:local}}</span>Local Google Ads management · English, French, Spanish</p>
+      <h1 id="h1">Your Google Ads agency in <span id="city">Ottawa, Gatineau and Montréal</span></h1>
+      {{> dtr}}
+      <p class="lede">Help your next customers find you. We set up and run your Google Ads, so people who search for your service call you, not a competitor.</p>
+      <ul class="checks">
+        <li><span class="tick">{{icon:valider}}</span><span><b>Fixed launch price.</b> ${{price.monthly}} a month.</span></li>
+        <li><span class="tick">{{icon:valider}}</span><span><b>Live in 5 days.</b> Setup included.</span></li>
+        <li><span class="tick">{{icon:valider}}</span><span><b>No contract.</b> Your account stays yours.</span></li>
+      </ul>
+      <div class="hero-cta mob"><a class="btn btn-gold" href="#audit">Book my free 15-min audit {{icon:fleche-droite}}</a></div>
+      <p class="hero-note">Prefer to talk? <a href="tel:{{phone}}" data-where="hero">Call {{phoneDisplay}}</a> · {{callHours}}</p>
+    </div>
+    <div class="stage rise" id="audit">
+      {{> form}}
+      <div class="fl a1" aria-hidden="true"><span class="dot">{{icon:local}}</span><span>Google Maps profile<small>included</small></span></div>
+      <div class="fl a2 f2" aria-hidden="true"><span class="dot">{{icon:site-web}}</span><span>Landing page<small>included</small></span></div>
+      <div class="fl a3 f3" aria-hidden="true"><span class="dot">{{icon:rapport}}</span><span>Monthly report<small>in plain language</small></span></div>
+    </div>
+  </div>
+</section>
+{{> demo}}
+{{> timeline}}
+<section class="sec mist" id="price" aria-labelledby="price-h">
+  <div class="wrap price-grid">
+    <div class="rv">
+      <p class="kicker">One clear price</p>
+      <h2 id="price-h">Agency work for a fraction of the usual fee.</h2>
+      <p class="pill price-pill">{{launchLabel}}</p>
+      <p class="big-price"><b>${{price.monthly}}</b><span>a month</span></p>
+      <ul class="price-list">
+        <li>{{icon:valider}}<span>About ${{price.perDay}} a day, fixed.</span></li>
+        <li>{{icon:valider}}<span><b>${{price.firstMonth}} the first month,</b> with the full setup included.</span></li>
+        <li>{{icon:valider}}<span><b>Ad budget from ${{price.adBudgetMin}} a month,</b> paid directly to Google, not to us.</span></li>
+      </ul>
+      <a class="btn btn-gold" href="#audit">Book my free 15-min audit {{icon:fleche-droite}}</a>
+      <p class="src">Prices in Canadian dollars, before tax.</p>
+    </div>
+    <div class="rv">{{> compare}}</div>
+  </div>
+</section>
+{{> fit}}
+<section class="sec {{page.faqBg}}" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="kicker">Questions</p><h2 id="faq-h">Straight answers before you book.</h2></div>
+    <div class="faq rv">
+      {{> faq-cost}}
+      {{> faq-contract}}
+      <details><summary>How fast will I get calls?{{icon:chevron-bas}}</summary><div class="a"><p>Your ads can be live within 5 days of your go-ahead. The number of calls depends on your trade, your area and your budget. In the audit, we estimate clicks and cost per request for your business.</p></div></details>
+      <details><summary>I already run Google Ads. Can you help?{{icon:chevron-bas}}</summary><div class="a"><p>Yes. The free audit reviews your current account. We keep what works and fix what wastes money.</p></div></details>
+      {{> faq-why}}
+      {{> faq-guarantee}}
+    </div>
+  </div>
+</section>
+{{> cta}}
+</main>
+{{> footer}}
+</body>
+</html>
