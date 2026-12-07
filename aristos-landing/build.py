@@ -211,6 +211,8 @@ def placeholders(cfg):
         notes.append('phone and phoneDisplay are still the 555-01xx test number.')
     if cfg.get('privacyUrl') in ('', '/privacy'):
         notes.append('privacyUrl is "{}". Make sure your privacy policy is at this address.'.format(cfg.get('privacyUrl')))
+    if not cfg.get('launchDeadline'):
+        notes.append('launchDeadline is empty. Set the real end date of the launch price (recommended).')
     if not cfg.get('googleAdsId'):
         notes.append('googleAdsId is empty. No Google Ads conversion tracking loads (optional).')
     return notes
@@ -266,7 +268,7 @@ def build():
         (assets / 'fonts').mkdir(parents=True, exist_ok=True)
         shutil.copy2(font, assets / 'fonts' / font.name)
     (assets / 'img').mkdir(parents=True, exist_ok=True)
-    for name in IMAGES:
+    for name in IMAGES + ((cfg['teamPhoto'],) if cfg.get('teamPhoto') else ()):
         shutil.copy2(SRC / 'assets' / 'img' / name, assets / 'img' / name)
     htaccess, netlify = headers_files()
     write(assets / '.htaccess', htaccess)
@@ -274,8 +276,6 @@ def build():
 
     base = {k: v for k, v in cfg.items() if not k.startswith('_') and k != 'pages'}
     base['launchLabel'] = 'Launch price' + (' until ' + cfg['launchDeadline'] if cfg.get('launchDeadline') else '')
-    digits = lambda s: int(re.sub(r'\D', '', str(s)) or 0)
-    base['saveMin'] = '{:,}'.format(digits(cfg['market']['typicalLow']) - digits(cfg['price']['monthly']))
     base['hash'] = {'app': short_hash(app_js), 'logo': short_hash((SRC / 'assets' / 'img' / 'logo-mark.svg').read_bytes())}
     app_icons = set(re.findall(r"icon\('([\w-]+)'", app_src))
 
@@ -291,7 +291,8 @@ def build():
             'formspreeId': cfg['formspreeId'], 'privacyUrl': cfg['privacyUrl'], 'bookingUrl': cfg['bookingUrl'],
             'adsId': cfg['googleAdsId'], 'labelLead': cfg['conversionLabelLead'], 'labelCall': cfg['conversionLabelCall'],
             'price': cfg['price'],
-            'market': {k: cfg['market'][k] for k in ('typicalLow', 'typicalHigh', 'typicalSetup', 'typicalContract')},
+            'launchDeadline': cfg.get('launchDeadline', ''),
+            'market': {k: cfg['market'][k] for k in ('exampleLow', 'exampleHigh', 'exampleSetup', 'exampleContract', 'sourceUrl')},
         }
         cfg_json = json.dumps(public, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
         text = tidy_html(text)

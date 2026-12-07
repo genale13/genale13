@@ -2,8 +2,14 @@
   <div class="wrap">
     <div class="sec-head rv">
       <p class="kicker">How customers find you</p>
-      <h2 id="demo-h">They search for your service. Your business shows up first.</h2>
-      <p>When someone nearby searches for what you sell, your ad shows at the top of Google. One tap, and they call you or send a request.</p>
+      <h2 id="demo-h">They search for your service. Your ad can show at the top.</h2>
+    </div>
+    <div class="demo-try" role="group" aria-label="Show an example">
+      <span>See an example:</span>
+      <button type="button" data-ex="0" aria-pressed="true">Plumber</button>
+      <button type="button" data-ex="1" aria-pressed="false">Dentist</button>
+      <button type="button" data-ex="2" aria-pressed="false">Accountant</button>
+      <button type="button" data-ex="3" aria-pressed="false">Electrician</button>
     </div>
     <div class="demo rv" aria-hidden="true">
       <div class="panel">
@@ -11,7 +17,7 @@
         <div class="mock">
           <div class="mock-bar"><i></i><i></i><i></i></div>
           <div class="mock-in">
-            <div class="gsearch">{{icon:recherche}}<span class="q" data-demo="q">plumber in kanata</span></div>
+            <div class="gsearch" data-demo="bar">{{icon:recherche}}<span class="q" data-demo="q">plumber in kanata</span></div>
             <div class="gad" data-demo="ad">
               <div class="sp">Sponsored</div>
               <div class="nm"><i></i><span data-demo="name">Your Plumbing Co.</span></div>
@@ -35,10 +41,10 @@
         </div>
       </div>
     </div>
-    <p class="sr">Example: a customer searches for a plumber in Kanata, sees the sponsored ad at the top of Google, opens the business page, then calls or sends a request.</p>
+    <p class="sr" data-demo="sr" aria-live="polite">Example: a customer searches for a plumber in Kanata, sees the sponsored ad on Google, opens the business page, then calls or sends a request.</p>
     <ol class="flow rv">
       <li>{{icon:recherche}}<span>They search for your service</span></li>
-      <li>{{icon:publicite}}<span>They see your ad at the top</span></li>
+      <li>{{icon:publicite}}<span>They see your ad</span></li>
       <li>{{icon:demandes}}<span>They call you or send a request</span></li>
     </ol>
     <p class="ideal"><b>Ideal for:</b> local businesses that want more calls from people who are ready to buy.</p>

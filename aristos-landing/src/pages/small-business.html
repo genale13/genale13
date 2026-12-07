@@ -6,48 +6,48 @@
 <section class="hero dark" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow"><span class="dot">{{icon:paiement}}</span>Google Ads management for small businesses</p>
-      <h1 id="h1">Google Ads management for ${{price.monthly}} a month. No contract.</h1>
-      <p class="lede">A fixed launch price for small businesses in <span id="city">Ottawa, Gatineau and Montréal</span>. Setup is included, and the Google Ads account stays in your name.</p>
+      <p class="eyebrow"><span class="dot">{{icon:publicite}}</span>Google Ads management for small businesses</p>
+      <h1 id="h1">Google Ads management from ${{price.monthly}} a month. No contract.</h1>
+      <p class="lede">For small businesses in <span id="city">Ottawa, Gatineau and Montréal</span>. The Google Ads account stays in your name.</p>
       {{> dtr}}
-      <p class="price-line"><span class="pill">{{launchLabel}}</span><span><b>${{price.firstMonth}}</b> the first month, then <b>${{price.monthly}}</b>/month. About ${{price.perDay}} a day.</span></p>
+      <p class="price-line"><span class="pill">{{launchLabel}}</span><span><b>${{price.firstMonth}}</b> the first month with setup, then <b>${{price.monthly}}</b>/month.</span></p>
       <div class="hero-cta"><a class="btn btn-gold" href="#audit">Get the launch price {{icon:fleche-droite}}</a><a class="btn btn-line" href="#included">See what's included</a></div>
     </div>
     <div class="stage rise">
       {{> compare}}
       <div class="fl b1" aria-hidden="true"><span class="dot">{{icon:site-web}}</span><span>Landing page<small>included</small></span></div>
-      <div class="fl b2 f2" aria-hidden="true"><span class="dot">{{icon:local}}</span><span>Google Maps profile<small>included</small></span></div>
+      <div class="fl b2 f2" aria-hidden="true"><span class="dot">{{icon:local}}</span><span>Google Maps profile<small>setup included</small></span></div>
       <div class="fl b3 f3" aria-hidden="true"><span class="dot">{{icon:rapport}}</span><span>Monthly report<small>included</small></span></div>
     </div>
   </div>
 </section>
 {{> timeline}}
-<section class="sec mist" id="audit" aria-labelledby="form-sec-h">
+<section class="sec mist" aria-labelledby="form-sec-h">
   <div class="wrap form-grid">
     <div class="rv">
-      <p class="kicker">Start with a free audit</p>
+      <p class="kicker">Next step</p>
       <h2 id="form-sec-h">Get the launch price. Start with a free audit.</h2>
       <p class="sec-lead">In 15 minutes, you will know what to fix, what it costs and when your ads can go live.</p>
       <ol class="next-steps big">
         <li><span><b>Send the form</b>3 quick steps, about 1 minute. No credit card.</span></li>
         <li><span><b>We call you</b>{{callHours}}, to book your audit.</span></li>
-        <li><span><b>Audit, then you decide</b>No pressure, no contract. If it's a fit, your ads go live in 5 days.</span></li>
+        <li><span><b>Audit, then you decide</b>No pressure, no contract. If it's a fit, your ads can go live within 5 days of your approval.</span></li>
       </ol>
     </div>
-    <div class="stage">{{> form}}</div>
+    <div class="stage" id="audit">{{> form}}</div>
   </div>
 </section>
 {{> demo}}
 {{> fit}}
 <section class="sec {{page.faqBg}}" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="sec-head rv"><p class="kicker">Questions</p><h2 id="faq-h">Straight answers about the price.</h2></div>
+    <div class="sec-head rv"><p class="kicker">Questions</p><h2 id="faq-h">Clear answers about the price.</h2></div>
     <div class="faq rv">
       {{> faq-cost}}
+      {{> faq-excluded}}
       {{> faq-why}}
       {{> faq-contract}}
-      <details><summary>What is not included?{{icon:chevron-bas}}</summary><div class="a"><p>Your ad budget, which you pay directly to Google (from ${{price.adBudgetMin}} a month). Full websites, online stores and social media ads are separate services. Ask us about them in the audit.</p></div></details>
-      <details><summary>Who owns the account and the data?{{icon:chevron-bas}}</summary><div class="a"><p>You do. We create the Google Ads account in your name, or work in the one you have. You keep the data, the history and full access, always.</p></div></details>
+      {{> faq-speed}}
       {{> faq-guarantee}}
     </div>
   </div>

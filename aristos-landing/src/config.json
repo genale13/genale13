@@ -17,28 +17,32 @@
   "bookingUrl": "",
   "_bookingUrl_help": "Optional. A calendar link (Calendly, Google Calendar...). When set, the thank-you message offers it.",
   "launchDeadline": "",
-  "_launchDeadline_help": "Optional. End date of the launch price, e.g. March 31, 2027. Shown next to the price. Leave empty to show 'Launch price' only.",
+  "_launchDeadline_help": "Recommended. The real end date of the launch price, e.g. March 31, 2027. Every 'Launch price' label then shows it. An open-ended 'launch price' can look misleading.",
   "noindex": true,
   "_noindex_help": "true keeps these ad pages out of Google search results (recommended for ad-only pages).",
   "googleAdsId": "",
   "conversionLabelLead": "",
   "conversionLabelCall": "",
   "_tracking_help": "Optional. Google Ads tag ID (AW-123456789) and conversion labels. When empty, no tracking script and no cookie banner load.",
+  "teamName": "",
+  "teamFact": "",
+  "teamPhoto": "",
+  "_team_help": "Optional, real facts only. teamName: first name of the person who runs the ads. teamFact: 1 true sentence, e.g. 'Google Ads certified.' or 'Based in Gatineau.' teamPhoto: a square photo in src/assets/img/ (e.g. team.webp, 144x144 px). When teamName is set, a 'who runs your ads' line shows in the fit section.",
   "price": {
     "firstMonth": "350",
     "monthly": "250",
-    "perDay": "8",
     "adBudgetMin": "600"
   },
   "market": {
-    "typicalLow": "750",
-    "typicalHigh": "1,250",
-    "typicalSetup": "1,000",
-    "typicalContract": "6 months",
-    "typicalPercent": "10–15%",
-    "source": "DesignRush PPC Pricing Survey, October 2026, accounts with under US$5,000 a month in ad spend. Their figures are in US dollars; ours are in Canadian dollars, so the real gap is larger.",
+    "exampleLow": "750",
+    "exampleHigh": "1,250",
+    "exampleSetup": "1,000",
+    "exampleContract": "6 months",
+    "examplePercent": "10–15%",
+    "source": "Published prices of one agency, for accounts that spend under $5,000 a month on ads, in the DesignRush PPC pricing guide (October 2026). These are one agency's prices, not an average. The guide does not name the currency.",
     "sourceUrl": "https://www.designrush.com/agency/paid-media-pay-per-click/pricing"
   },
+  "_market_help": "Comparison card. Use only figures you can show in a public source, and keep the source line exact. Do not call them 'typical' unless the source says so.",
   "pages": [
     {
       "file": "google-ads-agency.html",
@@ -46,24 +50,25 @@
       "intent": "agency",
       "adGroup": "1 · Agency + city",
       "title": "Google Ads Agency in Ottawa, Gatineau & Montréal | Aristos Soluciones",
-      "description": "Google Ads agency for local businesses in Ottawa, Gatineau and Montréal. Launch price $250/month, setup included, no contract, you own the account. Book a free 15-minute audit.",
+      "description": "Google Ads agency for local businesses in Ottawa, Gatineau and Montréal. $350 the first month with setup, then $250/month. No contract. Book a free 15-minute audit.",
       "subject": "New audit request: Agency page",
       "tlKicker": "What you get",
-      "tlTitle": "Here is exactly what we do for you.",
+      "tlTitle": "The work we do, so local customers can find and call you.",
       "tlSub": "Concrete work, done for you, from the first call to your monthly report.",
       "budgetNote": false,
       "doneSteps": true,
       "demoBg": "mist",
       "fitBg": "",
-      "faqBg": "mist"
+      "faqBg": "",
+      "cmpTag": "h3"
     },
     {
       "file": "google-ads-small-business.html",
       "template": "small-business.html",
       "intent": "smb",
       "adGroup": "2 · Small business + price",
-      "title": "Google Ads Management for Small Business: $250/Month, No Contract | Aristos Soluciones",
-      "description": "Affordable Google Ads management for small businesses: launch price $250/month, setup included, no contract, you own the account. Ottawa, Gatineau and Montréal.",
+      "title": "Google Ads Management for Small Business: From $250/Month, No Contract | Aristos Soluciones",
+      "description": "Google Ads management for small businesses in Ottawa, Gatineau and Montréal. $350 the first month with setup, then $250/month. No contract. Book a free 15-minute audit.",
       "subject": "New audit request: Small business page",
       "tlKicker": "Everything included",
       "tlTitle": "Here is the work behind the ${{price.monthly}}.",
@@ -72,7 +77,8 @@
       "doneSteps": false,
       "demoBg": "",
       "fitBg": "mist",
-      "faqBg": ""
+      "faqBg": "",
+      "cmpTag": "h2"
     }
   ]
 }

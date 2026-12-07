@@ -22,6 +22,6 @@
 <script>document.documentElement.className='js'</script>
 <style>{{css}}</style>
 <script id="lp-cfg" type="application/json">{{cfgjson}}</script>
-{{#if googleAdsId}}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{if(localStorage.getItem('lp-consent')==='yes')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'})}catch(e){}gtag('js',new Date());gtag('config','{{googleAdsId}}')</script>{{/if}}
+{{#if googleAdsId}}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});try{if(localStorage.getItem('lp-consent')==='yes')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted'})}catch(e){}gtag('js',new Date());gtag('config','{{googleAdsId}}')</script>{{/if}}
 <script src="lp-assets/js/app.js?v={{hash.app}}" defer></script>
 </head>

@@ -3,9 +3,9 @@
   <div class="win-body">
     <div class="f-head">
       <h2 class="f-title" id="form-title">Book your free 15-minute audit</h2>
-      <p class="f-sub">We review your ads, website and Google listing, then tell you what to fix first. No cost. No obligation.</p>
+      <p class="f-sub">We review your ads, website and Google Maps profile. Then we tell you what to fix first.</p>
     </div>
-    <div class="prog" aria-hidden="true"><span class="prog-t">Step 1 of 3</span><span class="bar"><span></span></span></div>
+    <div class="prog"><span class="prog-t">Step 1 of 3</span><span class="bar" aria-hidden="true"><span></span></span></div>
     <p class="sr f-live" aria-live="polite"></p>
     <form class="lead at-first" action="https://formspree.io/f/{{formspreeId}}" method="POST" novalidate aria-labelledby="form-title">
       <input type="hidden" name="_subject" value="{{page.subject}}">
@@ -13,7 +13,7 @@
       <input type="hidden" name="source" value="form">
       <div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
       <fieldset class="step on" data-step="1">
-        <legend>What type of business do you have?</legend>
+        <legend>What type of business do you have?<small>Choose one to go to the next question.</small></legend>
         <div class="opts">
           <label class="opt"><input type="radio" name="business_type" value="Trades and home services" required><span>Trades and home services</span></label>
           <label class="opt"><input type="radio" name="business_type" value="Health and wellness"><span>Health and wellness</span></label>
@@ -24,21 +24,16 @@
         </div>
       </fieldset>
       <fieldset class="step" data-step="2">
-        <legend>Where are your customers?</legend>
+        <legend>Where are your customers?<small>Choose one to go to the next question.</small></legend>
         <div class="opts c4">
           <label class="opt"><input type="radio" name="area" value="Ottawa" required><span>Ottawa</span></label>
           <label class="opt"><input type="radio" name="area" value="Gatineau"><span>Gatineau</span></label>
           <label class="opt"><input type="radio" name="area" value="Montréal"><span>Montréal</span></label>
           <label class="opt"><input type="radio" name="area" value="Other area"><span>Other</span></label>
         </div>
-        <div class="field">
-          <label for="f-site">Your website <small>(optional)</small></label>
-          <input id="f-site" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourbusiness.ca">
-        </div>
-        <label class="check"><input type="checkbox" name="no_website" value="yes"> I don't have a website yet</label>
       </fieldset>
       <fieldset class="step last" data-step="3">
-        <legend>Where should we call you?<small>Only to book your 15-minute audit.</small></legend>
+        <legend>Last step: your details<small>We call you only to book your 15-minute audit.</small></legend>
         <div class="field">
           <label for="f-name">First name</label>
           <input id="f-name" name="name" type="text" autocomplete="given-name" required aria-describedby="f-name-err">
@@ -49,25 +44,29 @@
           <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="613-555-0123" required aria-describedby="f-phone-err">
           <span class="err" id="f-phone-err"></span>
         </div>
+        <div class="field">
+          <label for="f-site">Your website <small>(optional)</small></label>
+          <input id="f-site" name="website" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourbusiness.ca">
+        </div>
       </fieldset>
-      <span class="err step-err" role="alert"></span>
+      <span class="err step-err" id="{{page.intent}}-step-err" role="alert"></span>
       <div class="f-nav">
         <button type="button" class="link-btn f-back">Back</button>
-        <button type="button" class="btn btn-violet f-next">Next {{icon:fleche-droite}}</button>
+        <button type="button" class="btn btn-gold f-next">Next {{icon:fleche-droite}}</button>
         <button type="submit" class="btn btn-gold f-submit">Book my free audit {{icon:fleche-droite}}</button>
       </div>
-      <p class="f-trust">{{icon:propriete}}<span>Private. We use your details only to contact you about your audit. <a href="{{privacyUrl}}">Privacy policy</a></span></p>
+      <p class="f-trust">We use your details to call you about your audit and to see which of our ads work. Formspree, our form service, stores them in the United States. You can ask us to see, correct or delete them. <a href="{{privacyUrl}}">Privacy policy</a></p>
       <div class="f-alert" role="alert" hidden></div>
     </form>
     <p class="f-mini"><span>{{icon:valider}}Free</span><span>{{icon:valider}}15 minutes</span><span>{{icon:valider}}No obligation</span></p>
     <div class="done">
       <span class="done-tick">{{icon:valider}}</span>
-      <h3 tabindex="-1">Thank you<span class="done-name"></span>. Your request is in.</h3>
+      <h2 tabindex="-1">Thank you<span class="done-name"></span>. Your request is in.</h2>
       <p>We'll call you at <b class="done-phone"></b> to book your free 15-minute audit.</p>
       {{#if page.doneSteps}}<ol class="next-steps">
         <li><span><b>We call you</b>{{callHours}}</span></li>
-        <li><span><b>15-minute audit</b>By phone or video. You get a clear list of what to fix first.</span></li>
-        <li><span><b>You decide</b>No pressure, no contract. If it's a fit, your ads go live in 5 days.</span></li>
+        <li><span><b>15-minute audit</b>By phone. We tell you what to fix first.</span></li>
+        <li><span><b>You decide</b>No pressure, no contract. If it's a fit, your ads can go live within 5 days of your approval.</span></li>
       </ol>{{/if}}
       {{#if bookingUrl}}<a class="btn btn-gold btn-wide" href="{{bookingUrl}}" target="_blank" rel="noopener">Pick a time now</a>{{/if}}
     </div>
