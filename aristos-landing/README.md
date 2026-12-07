@@ -23,6 +23,7 @@ Each page has:
 | `dist/google-ads-small-business.html` | Page 2 |
 | `dist/lp-assets/` | Fonts, logo, icons and the script. Keep this folder next to the 2 pages. |
 | `dist/_headers` | Cache rules for Netlify or Cloudflare Pages only. Other hosts ignore it. |
+| `preview/` | 1-file copies of the 2 pages. Open them in a browser for a quick look, or send them to a colleague. **Do not upload these.** They are larger (about 150 KB each) and load slower. |
 | `src/` | Source files. Edit these, then rebuild. |
 | `src/config.json` | All settings: phone, Formspree, prices, tracking, page titles. |
 | `build.py` | Build script. Needs Python 3.8 or later. No packages. |
@@ -77,7 +78,8 @@ python3 build.py
 ```
 
 The script:
-- writes a fresh `dist/` folder;
+- writes fresh `dist/` and `preview/` folders;
+- sets the file permissions that web servers need (files 644, folders 755);
 - prints the page sizes;
 - lists the settings that are still missing.
 
@@ -89,7 +91,8 @@ Optional: if the `esbuild` tool is installed, the script uses it to make the Jav
 
 1. Upload the **contents** of `dist/` to 1 folder on your site, e.g. `/lp/`.
 2. Keep `lp-assets/` in the same folder as the 2 pages.
-3. Test: `https://www.yoursite.ca/lp/google-ads-agency.html`
+3. If your FTP program asks for permissions, use 644 for files and 755 for folders.
+4. Test: `https://www.yoursite.ca/lp/google-ads-agency.html`
 
 Host notes:
 - **Apache / cPanel**: `lp-assets/.htaccess` sets long caching for the fonts and the script. It affects only that folder.

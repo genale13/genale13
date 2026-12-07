@@ -5,10 +5,13 @@
 
 Reads src/ (config.json, pages, partials, styles.css, app.js, icons.json, assets)
 and writes dist/, the folder you upload. Needs Python 3.8 or later, no packages.
+It also writes preview/: 1 self-contained file per page, for a quick look or to send
+by email. Do not upload preview/; upload dist/.
 
 If the esbuild tool is installed (on the PATH, or ESBUILD=/path/to/esbuild),
 the CSS and JavaScript are minified with it. If not, a built-in safe minifier is used.
 """
+import base64
 import gzip
 import hashlib
 import html
@@ -23,6 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / 'src'
 DIST = ROOT / 'dist'
+PREVIEW = ROOT / 'preview'
 ASSET_DIR = 'lp-assets'          # every page asset lives in this one folder
 IMAGES = ('logo-mark.svg', 'favicon.ico', 'apple-touch-icon.png')
 TARGET = 'chrome90,edge90,firefox90,safari14'
@@ -218,6 +222,39 @@ def placeholders(cfg):
     return notes
 
 
+MIME = {'.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.png': 'image/png', '.webp': 'image/webp',
+        '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.woff2': 'font/woff2'}
+
+
+def data_uri(path):
+    path = Path(path)
+    return 'data:' + MIME[path.suffix.lower()] + ';base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
+
+
+def preview_page(text, app_js):
+    """1 self-contained file (fonts, images and script inside) for a quick look. Not for upload."""
+    a = DIST / ASSET_DIR
+    text = re.sub(r'<link rel="(preload|apple-touch-icon)"[^>]*>\n?', '', text)
+    text = re.sub(r'url\(' + ASSET_DIR + r'/fonts/([\w-]+\.woff2)\)', lambda m: 'url(' + data_uri(a / 'fonts' / m.group(1)) + ')', text)
+    text = re.sub(ASSET_DIR + r'/img/([\w.-]+?)(\?v=\w+)?(?=")', lambda m: data_uri(a / 'img' / m.group(1)), text)
+    text = re.sub(r'<script src="' + ASSET_DIR + r'/js/app\.js\?v=\w+" defer></script>\n?', '', text)
+    text = text.replace('<!doctype html>', '<!doctype html>\n<!-- Preview copy for a quick look. To publish, upload the files in dist/. -->', 1)
+    return text.replace('</body>', '<script>' + app_js.replace('</script', '<\\/script') + '</script>\n</body>', 1)
+
+
+def clean(folder):
+    if folder.exists():
+        if folder.name not in ('dist', 'preview') or folder.parent != ROOT:
+            raise BuildError('Refusing to clean an unexpected folder: ' + str(folder))
+        shutil.rmtree(folder)
+
+
+def open_permissions(folder):
+    """Readable by the web server: 644 files, 755 folders (some uploads keep owner-only modes)."""
+    for path in folder.rglob('*'):
+        os.chmod(path, 0o755 if path.is_dir() else 0o644)
+
+
 def headers_files():
     htaccess = """# Apache / cPanel: cache rules for the landing-page assets only (this folder).
 # app.js and the logo are versioned by the build (?v=...), fonts never change.
@@ -254,10 +291,8 @@ def build():
     icons = json.loads(read(SRC / 'icons.json'))
     partials = {p.stem: read(p).rstrip('\n') for p in sorted((SRC / 'partials').glob('*.html'))}
 
-    if DIST.exists():
-        if DIST.name != 'dist' or DIST.parent != ROOT:
-            raise BuildError('Refusing to clean an unexpected folder: ' + str(DIST))
-        shutil.rmtree(DIST)
+    clean(DIST)
+    clean(PREVIEW)
     assets = DIST / ASSET_DIR
 
     app_src = read(SRC / 'app.js')
@@ -266,10 +301,10 @@ def build():
     css = min_css(read(SRC / 'styles.css'))
     for font in sorted((SRC / 'assets' / 'fonts').glob('*.woff2')):
         (assets / 'fonts').mkdir(parents=True, exist_ok=True)
-        shutil.copy2(font, assets / 'fonts' / font.name)
+        shutil.copyfile(font, assets / 'fonts' / font.name)
     (assets / 'img').mkdir(parents=True, exist_ok=True)
     for name in IMAGES + ((cfg['teamPhoto'],) if cfg.get('teamPhoto') else ()):
-        shutil.copy2(SRC / 'assets' / 'img' / name, assets / 'img' / name)
+        shutil.copyfile(SRC / 'assets' / 'img' / name, assets / 'img' / name)
     htaccess, netlify = headers_files()
     write(assets / '.htaccess', htaccess)
     write(DIST / '_headers', netlify)
@@ -301,12 +336,16 @@ def build():
                     .replace('\x00cfgjson\x00', cfg_json))
         check_page(name, text)
         write(DIST / name, text)
+        write(PREVIEW / name, preview_page(text, app_js))
         report.append((name, len(text.encode('utf-8')), gz_size(text)))
+    open_permissions(DIST)
+    open_permissions(PREVIEW)
 
     print('Built dist/ with ' + ('esbuild' if esbuild_path() else 'the built-in minifier') + ':')
     for name, raw, gz in report:
         print('  {:<36} {:>6.1f} KB  ({:.1f} KB gzip)'.format(name, raw / 1024, gz / 1024))
     print('  {:<36} {:>6.1f} KB  ({:.1f} KB gzip)'.format(ASSET_DIR + '/js/app.js', len(app_js.encode()) / 1024, gz_size(app_js) / 1024))
+    print('Preview copies (1 file each, not for upload): preview/')
     notes = placeholders(cfg)
     if notes:
         print('\nBefore going live:')
