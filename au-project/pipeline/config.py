@@ -48,7 +48,8 @@ ALIASES = {
     'square box #13': 'ING-005002', 'lindor tablets 100g - milk salted caramel': 'ING-002012',
     'lindor bags 123g - milk salted caramel': 'ING-002011', 'lindor tablets 100g - tiramisu': 'ING-002013',
     'lindor bags 123g - tiramisu': 'ING-002010',
-    'gourmet - marshmallows - 50g': 'ING-4401',   # Joomla SKU = ING-<id>, no leading zeros (importer rule, 8 Dec 2026)
+    'gourmet - marshmallows - 50g': 'ING-4401',
+    'koko black - chocolatier box 80g': 'ING-2030', 'koko black - chocolatier box 150g': 'ING-2031',   # Joomla SKU = ING-<id>, no leading zeros (importer rule, 8 Dec 2026)
 }
 # A code the resolver finds -> the code Joomla holds for the same item.
 CODE_FIX = {'ING-001500': 'ING-1493', 'ING-003800': 'ING-1504', 'ING-000602': 'ING-000605', 'ING-005003': 'ING-005002',
