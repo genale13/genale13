@@ -10,8 +10,8 @@ PROJECT = ROOT / 'au-project'
 INPUTS = PROJECT / 'inputs'
 
 # ---- inputs (refresh these, then rebuild) -------------------------------------------
-INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3.csv'           # Joomla ingredient export (all codes Joomla knows)
-ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-03_rev95.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
+INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3_plus-new_2026-12-08.csv'  # Joomla export of 3 Dec + ING-004401 Marshmallows (to create in Joomla, 8 Dec)
+ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-08_rev104.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
 IMAGES_LIST = INPUTS / 'images-list_2026-12-03.csv'                  # 'AU product images: one list' (status Y list)
 KEEP_N = INPUTS / 'keep-n.csv'                                       # SKUs that stay N whatever the list says, with the reason
 JOOMLA_TEMPLATE = ROOT / 'Joomla_AU-Recipes-Prices_v18.xlsx'         # export-format template (passes the writer's golden test)
@@ -23,7 +23,9 @@ SIZES = ['Petite', 'Standard', 'Deluxe', 'Supersize']
 FACTOR = {'Petite': 5.5, 'Standard': 5.5, 'Deluxe': 4.95, 'Supersize': 4.675}
 FACTOR_ROSES_EVERYWHERE = {'Petite': 4.0, 'Standard': 4.0, 'Deluxe': 3.6, 'Supersize': 3.4}
 LADDER_STEP = 5
-FIXED_PRICES = {'VC-01': ('Standard', 20)}                          # A$20 voucher
+# Free gourmet items (Kensy, 8 Dec 2026): 1 x Marshmallows, price 0 is OK.
+FREE_ZERO_PRICE = {'BLX-FG', 'PRM-01', 'PRM-04'}
+FIXED_PRICES = {'VC-01': ('Standard', 20), **{s: ('Standard', 0) for s in FREE_ZERO_PRICE}}   # A$20 voucher; free items A$0
 ADDON_CATEGORY = 'Add-Ons'                                           # master category: add-ons keep their current price (rule A1)
 ADDON_SKU_PATTERN = r'(AURP|AU-ADD-|RP)'                             # add-on test for products that are not in the master
 

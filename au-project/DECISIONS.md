@@ -25,3 +25,9 @@ Newest first. "T" = the project owner. Decisions before 2 Dec 2026: see `HANDOVE
 | 2 Dec | Joomla ingredient codes recreated with new ids (au_8). Ingredient prices = artifact costs (au_9 to au_11). | Joomla upload | — |
 | 2 Dec | 2 renames (AU100-119 "Heavenly White Roses", AU65-30 "30 Assorted Carnations"). 12 products whose picture shows another flower → N. | T, Ashraf | Master v53, Joomla v21 |
 | 2 Dec | Lavender and mauve titles → "Purple". Fuchsia Bouquet → Pink Bouquet. | T's v21 email | Master v47 |
+
+## 8 Dec 2026: free gourmet items = Marshmallows; costs of 8 Dec (master v55.1, Joomla v28)
+- **Decision (Kensy, 8 Dec 2026):** free gourmet items BLX-FG, PRM-01, PRM-04: Standard = 1 × Gourmet - Marshmallows - 50g (ING-004401), old lines quantity 0, price A$0 (`FREE_ZERO_PRICE` in `pipeline/config.py`). Kensy said 40 g; the held item in the Ingredients Master Artifact is 50 g.
+- **Joomla:** ING-004401 is not in the Joomla export of 3 Dec. Create it first (`Joomla_ingredients_to_create_2026-12-08.csv`), then upload v28a, then v28b.
+- **Costs (artifact rev 104, V9.10):** Christmas Greens ING-1414 A$1.15 → 1.20; Chocolatier Gift Box 140g ING-1121 A$4.00 → 10.65 (no recipe uses it); Koko Black 80g / 150g added; Candy Fruit Slices 70g → 40g.
+- **Checked:** Deluxe / Supersize of the 32 changed products were already rebuilt from the new Standard in v55 (22 laddered, 10 Standard only).
