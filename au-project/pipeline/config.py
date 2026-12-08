@@ -24,7 +24,7 @@ FACTOR = {'Petite': 5.5, 'Standard': 5.5, 'Deluxe': 4.95, 'Supersize': 4.675}
 FACTOR_ROSES_EVERYWHERE = {'Petite': 4.0, 'Standard': 4.0, 'Deluxe': 3.6, 'Supersize': 3.4}
 LADDER_STEP = 5
 # Free gourmet items (Kensy, 8 Dec 2026): 1 x Marshmallows, price 0 is OK.
-FREE_ZERO_PRICE = {'BLX-FG', 'PRM-01', 'PRM-04'}
+FREE_ZERO_PRICE = {'BLX-FG', 'PRM-01', 'PRM-04', 'PRM-05'}   # PRM-05 = 1 x Coffee Regular 15g (Kensy, 8 Dec)
 FIXED_PRICES = {'VC-01': ('Standard', 20), **{s: ('Standard', 0) for s in FREE_ZERO_PRICE}}   # A$20 voucher; free items A$0
 ADDON_CATEGORY = 'Add-Ons'                                           # master category: add-ons keep their current price (rule A1)
 ADDON_SKU_PATTERN = r'(AURP|AU-ADD-|RP)'                             # add-on test for products that are not in the master
@@ -48,9 +48,9 @@ ALIASES = {
     'square box #13': 'ING-005002', 'lindor tablets 100g - milk salted caramel': 'ING-002012',
     'lindor bags 123g - milk salted caramel': 'ING-002011', 'lindor tablets 100g - tiramisu': 'ING-002013',
     'lindor bags 123g - tiramisu': 'ING-002010',
-    'gourmet - marshmallows - 50g': 'ING-004401',
+    'gourmet - marshmallows - 50g': 'ING-004401', 'gourmet : coffee regular - 15g': 'ING-002004',
     'koko black - chocolatier box 80g': 'ING-002030', 'koko black - chocolatier box 150g': 'ING-002031',   # identical to the NetSuite / stock SKU (Kensy, 8 Dec 2026)
 }
 # A code the resolver finds -> the code Joomla holds for the same item.
 CODE_FIX = {'ING-001500': 'ING-1493', 'ING-003800': 'ING-1504', 'ING-000602': 'ING-000605', 'ING-005003': 'ING-005002',
-            'ING-002004': 'ING-1351', 'ING-1203': 'ING-1351', 'ING-303': 'ING-1024'}
+            'ING-1203': 'ING-1351', 'ING-303': 'ING-1024'}
