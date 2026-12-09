@@ -11,7 +11,7 @@ INPUTS = PROJECT / 'inputs'
 
 # ---- inputs (refresh these, then rebuild) -------------------------------------------
 INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3_plus-new_2026-12-08.csv'  # Joomla export of 3 Dec + ING-004401 Marshmallows (to create in Joomla, 8 Dec)
-ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-08_rev104.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
+ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-09_rev110.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
 IMAGES_LIST = INPUTS / 'images-list_2026-12-03.csv'                  # 'AU product images: one list' (status Y list)
 KEEP_N = INPUTS / 'keep-n.csv'                                       # SKUs that stay N whatever the list says, with the reason
 JOOMLA_TEMPLATE = ROOT / 'Joomla_AU-Recipes-Prices_v18.xlsx'         # export-format template (passes the writer's golden test)
@@ -44,10 +44,11 @@ ALIASES = {
     'red apple': 'ING-001700', 'green apple': 'ING-001700', 'apple': 'ING-001700', 'green pear': 'ING-001700',
     'yellow pear': 'ING-001700', 'brown pear': 'ING-001700', 'pear': 'ING-001700', 'banana': 'ING-001701',
     'red grape bunch': 'ING-001702', 'green grape bunch': 'ING-001702', 'kiwi': 'ING-001703', 'mango': 'ING-001704',
-    'orange': 'ING-001705', 'lindor 150g gift box - assorted': 'ING-002015', 'cavalier bridge mix 40g': 'ING-004402',
-    'square box #13': 'ING-005002', 'lindor tablets 100g - milk salted caramel': 'ING-002012',
-    'lindor bags 123g - milk salted caramel': 'ING-002011', 'lindor tablets 100g - tiramisu': 'ING-002013',
-    'lindor bags 123g - tiramisu': 'ING-002010',
+    'orange': 'ING-001705', 'lindor 150g gift box - assorted': 'ING-002036', 'cavalier bridge mix 40g': 'ING-004402',
+    'square box #13': 'ING-005002', 'lindor tablets 100g - milk salted caramel': 'ING-002035',
+    'lindor bags 123g - milk salted caramel': 'ING-002033', 'lindor tablets 100g - tiramisu': 'ING-002034',
+    'lindor bags 123g - tiramisu': 'ING-002032',
+    'lindor 150g gift box - pink assorted': 'ING-002037',   # new Lindt codes (artifact V9.13, Kensy 9 Dec: NetSuite codes)
     'gourmet - marshmallows - 50g': 'ING-004401', 'gourmet : coffee regular - 15g': 'ING-002004',
     'koko black - chocolatier box 80g': 'ING-002030', 'koko black - chocolatier box 150g': 'ING-002031',   # identical to the NetSuite / stock SKU (Kensy, 8 Dec 2026)
 }
