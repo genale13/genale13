@@ -10,8 +10,8 @@ PROJECT = ROOT / 'au-project'
 INPUTS = PROJECT / 'inputs'
 
 # ---- inputs (refresh these, then rebuild) -------------------------------------------
-INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3_plus-new_Dec 10.csv'  # Joomla export of 3 Dec + the new items (Marshmallows = NetSuite ING-002016, Kensy 10 Dec rule)
-ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-10_rev112.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
+INGREDIENT_LIST = INPUTS / 'ingredient-list-au_v9_Dec 10.csv'  # Joomla import v9 (Dec 10): Kensy's export + new items with NetSuite SKU
+ARTIFACT_COSTS = INPUTS / 'artifact-costs_Dec 10_rev113.csv'  # artifact rev 113 (V9.15 keys)
 OLD_JOOMLA_LIST = INPUTS / 'ingredient-list-au_Dec_3.csv'           # Joomla codes that existed before the new NetSuite items: old ingredients keep these SKUs (Kensy, 10 Dec 2026)
 IMAGES_LIST = INPUTS / 'images-list_2026-12-03.csv'                  # 'AU product images: one list' (status Y list)
 KEEP_N = INPUTS / 'keep-n.csv'                                       # SKUs that stay N whatever the list says, with the reason
