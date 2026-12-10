@@ -35,3 +35,6 @@ Newest first. "T" = the project owner. Decisions before 2 Dec 2026: see `HANDOVE
 ## 10 Dec 2026: old ingredients keep the old Joomla SKU (Joomla v35)
 - **Decision (Kensy, 10 Dec 2026):** the NEW SKU (NetSuite) goes to Joomla only for new ingredients, identical in both systems. An old ingredient keeps its old Joomla SKU (artifact column A); Joomla cannot change old SKUs. Code: `Catalog.old_sku` in `pipeline/lib.py`, old list = `inputs/ingredient-list-au_Dec_3.csv`.
 - Joomla v35 (from master v62): Card ING-000605 → ING-1007, Gerbera Pink ING-001903 → ING-1105, Rose Spray ING-004000 → ING-1200, Square Box #13 ING-005002 → ING-1500, Marshmallows ING-004401 (stock code) → ING-002016 (NetSuite). Artifact rev 112 costs = rev 110: 0 price changes.
+
+## 10 Dec 2026: not-held swaps approved for master v63 (not built yet)
+- **Decision (Kensy, 10 Dec 2026):** Seafood → Water crackers (better price); Asiatic Lily (all colours) → Roses same colour; Oriental Lily Pink/White → Roses Pink/White; Stargazer Lily pink → Roses Hot Pink; Stock Purple → Carnation Purple; Phalaenopsis Orchid White products (AU31-60, COR-01, COR-02) → N; 6" Poinsettia products (AU57-01, AU57-31) → N; Milk Chocolate Seashells (RP-73) → Sorini Chocolates. Build only when Kensy asks.
