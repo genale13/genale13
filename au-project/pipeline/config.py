@@ -10,7 +10,7 @@ PROJECT = ROOT / 'au-project'
 INPUTS = PROJECT / 'inputs'
 
 # ---- inputs (refresh these, then rebuild) -------------------------------------------
-INGREDIENT_LIST = INPUTS / 'ingredient-list-au_v9_Dec 10.csv'  # Joomla import v9 (Dec 10): Kensy's export + new items with NetSuite SKU
+INGREDIENT_LIST = INPUTS / 'ingredient-list-au_v10_Dec 10.csv'  # Joomla import v10 (Dec 10): SKU = artifact column A (Kensy)
 ARTIFACT_COSTS = INPUTS / 'artifact-costs_Dec 10_rev113.csv'  # artifact rev 113 (V9.15 keys)
 OLD_JOOMLA_LIST = INPUTS / 'ingredient-list-au_Dec_3.csv'           # Joomla codes that existed before the new NetSuite items: old ingredients keep these SKUs (Kensy, 10 Dec 2026)
 IMAGES_LIST = INPUTS / 'images-list_2026-12-03.csv'                  # 'AU product images: one list' (status Y list)
@@ -50,9 +50,10 @@ ALIASES = {
     'lindor bags 123g - milk salted caramel': 'ING-002033', 'lindor tablets 100g - tiramisu': 'ING-002034',
     'lindor bags 123g - tiramisu': 'ING-002032',
     'lindor 150g gift box - pink assorted': 'ING-002037',   # new Lindt codes (artifact V9.13, Kensy 9 Dec: NetSuite codes)
-    'gourmet - marshmallows - 50g': 'ING-002016', 'gourmet : coffee regular - 15g': 'ING-002004',
+    'gourmet - marshmallows - 50g': 'ING-004401', 'gourmet : coffee regular - 15g': 'ING-002004',
     'koko black - chocolatier box 80g': 'ING-002030', 'koko black - chocolatier box 150g': 'ING-002031',   # identical to the NetSuite / stock SKU (Kensy, 8 Dec 2026)
 }
 # A code the resolver finds -> the code Joomla holds for the same item.
-CODE_FIX = {'ING-001500': 'ING-1493', 'ING-003800': 'ING-1504', 'ING-000602': 'ING-000605', 'ING-005003': 'ING-005002',
+CODE_FIX = {'ING-002016': 'ING-004401', 'ING-008000': 'ING-009100',   # SKU = artifact column A (Kensy, 10 Dec 2026)
+            'ING-001500': 'ING-1493', 'ING-003800': 'ING-1504', 'ING-000602': 'ING-000605', 'ING-005003': 'ING-005002',
             'ING-1203': 'ING-1351', 'ING-303': 'ING-1024'}
