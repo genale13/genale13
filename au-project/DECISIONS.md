@@ -31,3 +31,7 @@ Newest first. "T" = the project owner. Decisions before 2 Dec 2026: see `HANDOVE
 - **Joomla:** ING-004401 is not in the Joomla export of 3 Dec. Create it first (`Joomla_ingredients_to_create_2026-12-08.csv`), then upload v28a, then v28b.
 - **Costs (artifact rev 104, V9.10):** Christmas Greens ING-1414 A$1.15 → 1.20; Chocolatier Gift Box 140g ING-1121 A$4.00 → 10.65 (no recipe uses it); Koko Black 80g / 150g added; Candy Fruit Slices 70g → 40g.
 - **Checked:** Deluxe / Supersize of the 32 changed products were already rebuilt from the new Standard in v55 (22 laddered, 10 Standard only).
+
+## 10 Dec 2026: old ingredients keep the old Joomla SKU (Joomla v35)
+- **Decision (Kensy, 10 Dec 2026):** the NEW SKU (NetSuite) goes to Joomla only for new ingredients, identical in both systems. An old ingredient keeps its old Joomla SKU (artifact column A); Joomla cannot change old SKUs. Code: `Catalog.old_sku` in `pipeline/lib.py`, old list = `inputs/ingredient-list-au_Dec_3.csv`.
+- Joomla v35 (from master v62): Card ING-000605 → ING-1007, Gerbera Pink ING-001903 → ING-1105, Rose Spray ING-004000 → ING-1200, Square Box #13 ING-005002 → ING-1500, Marshmallows ING-004401 (stock code) → ING-002016 (NetSuite). Artifact rev 112 costs = rev 110: 0 price changes.

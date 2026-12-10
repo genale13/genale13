@@ -10,8 +10,9 @@ PROJECT = ROOT / 'au-project'
 INPUTS = PROJECT / 'inputs'
 
 # ---- inputs (refresh these, then rebuild) -------------------------------------------
-INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3_plus-new_2026-12-08.csv'  # Joomla export of 3 Dec + ING-004401 Marshmallows (to create in Joomla, 8 Dec)
-ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-09_rev110.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
+INGREDIENT_LIST = INPUTS / 'ingredient-list-au_Dec_3_plus-new_Dec 10.csv'  # Joomla export of 3 Dec + the new items (Marshmallows = NetSuite ING-002016, Kensy 10 Dec rule)
+ARTIFACT_COSTS = INPUTS / 'artifact-costs_2026-12-10_rev112.csv'      # snapshot of the ingredients artifact (cost per key / v5 code)
+OLD_JOOMLA_LIST = INPUTS / 'ingredient-list-au_Dec_3.csv'           # Joomla codes that existed before the new NetSuite items: old ingredients keep these SKUs (Kensy, 10 Dec 2026)
 IMAGES_LIST = INPUTS / 'images-list_2026-12-03.csv'                  # 'AU product images: one list' (status Y list)
 KEEP_N = INPUTS / 'keep-n.csv'                                       # SKUs that stay N whatever the list says, with the reason
 JOOMLA_TEMPLATE = ROOT / 'Joomla_AU-Recipes-Prices_v18.xlsx'         # export-format template (passes the writer's golden test)
@@ -49,7 +50,7 @@ ALIASES = {
     'lindor bags 123g - milk salted caramel': 'ING-002033', 'lindor tablets 100g - tiramisu': 'ING-002034',
     'lindor bags 123g - tiramisu': 'ING-002032',
     'lindor 150g gift box - pink assorted': 'ING-002037',   # new Lindt codes (artifact V9.13, Kensy 9 Dec: NetSuite codes)
-    'gourmet - marshmallows - 50g': 'ING-004401', 'gourmet : coffee regular - 15g': 'ING-002004',
+    'gourmet - marshmallows - 50g': 'ING-002016', 'gourmet : coffee regular - 15g': 'ING-002004',
     'koko black - chocolatier box 80g': 'ING-002030', 'koko black - chocolatier box 150g': 'ING-002031',   # identical to the NetSuite / stock SKU (Kensy, 8 Dec 2026)
 }
 # A code the resolver finds -> the code Joomla holds for the same item.
