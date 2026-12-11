@@ -1,0 +1,589 @@
+row,key,name,cost,basis,netsuite_v5
+3,ING-241,Ruscus Israeli,0.75,Real cost,ING-100015
+4,ING-1192,Cellophane,0.07,Real cost,ING-100002
+5,ING-1215,Bloomex Flower Box,1.38,Real cost,ING-001601
+6,ING-1493,Bouquet Foam 1/16,0.06,Real cost,ING-001500
+7,ING-1504,Tissue Paper,0.07,Real cost,ING-003801
+8,ING-23,Baby's Breath,0.86,Real cost,ING-100001
+9,ING-345,Roses Red,1.03,Real cost,ING-003008
+10,ING-1007,Greeting Card,0.04,Real cost,ING-000605
+11,ING-1191,Shredded Paper,0.15,Real cost,ING-100017
+12,ING-1189,Red Bow,0.17,Real cost,ING-000400
+13,ING-55,Roses Pink,1.03,Real cost,ING-003006
+14,ING-1212,Mason Jar,0.51,Real cost,ING-100011
+15,ING-1180,Gourmet Items,1.5,Real cost,DEL-034
+16,ING-1497,Medium Basket,1.82,Real cost,ING-002102
+17,ING-1039,Chrysanthemum Spray White,1.34,Real cost,ING-001208
+18,ING-970,Roses Assorted,1.03,Real cost,ING-003000
+19,ING-57,Roses White,1.03,Real cost,ING-003009
+20,ING-1040,Teddy Bear,2.11,Real cost,ING-003701
+21,ING-979,Alstroemeria Pink,1.0,Real cost,ING-000103
+22,ING-151,Roses Purple,1.03,Real cost,ING-003007
+23,ING-1352,Small Chocolates,5.75,Real cost,
+24,ING-7,Alstroemeria White,1.0,Real cost,ING-000106
+25,ING-1518,Leather Fern,0.6,Real cost,
+26,ING-39,Carnation Red,1.18,Real cost,ING-000707
+27,ING-990,Glass Vase Clear,1.22,Real cost,ING-009001
+28,ING-995,Chrysanthemum Spray purple,1.34,Real cost,ING-001206
+29,ING-59,Roses Yellow,1.03,Real cost,ING-003010
+30,ING-115,Mini Carnations Red,1.12,Real cost,
+31,ING-004402,Bridge Mix 40g,1.5,Real cost,ING-002000
+32,ING-35,Carnation Pink,1.18,Real cost,ING-000705
+33,ING-427,Roses Orange,1.03,Real cost,ING-003004
+34,ING-1219,Christmas Card,0.04,Real cost,ING-000601
+35,ING-41,Carnation White,1.18,Real cost,ING-000708
+36,ING-123,Gerbera Daisies Red,1.58,Real cost,ING-001905
+37,ING-1252,Gift Basket Box - Medium,2.22,Real cost,ING-005001
+38,ING-1020,Red Vase,1.05,Real cost,ING-009002
+39,ING-5,Alstroemeria Red,1.0,Real cost,ING-000105
+40,ING-155,Roses Hot Pink,1.03,Real cost,ING-003003
+41,ING-1496,Small Basket,1.43,Real cost,ING-002103
+42,ING-53,Roses Peach,1.03,Real cost,ING-003005
+43,ING-1028,Designer Collection stems,1.08,Real cost,ING-001401
+44,ING-157,Roses Spray Red,1.27,Real cost,ING-004008
+45,ING-327,Viburnum Green Stem,0.26,Real cost,ING-100018
+46,ING-153,Roses Cream,1.03,Real cost,ING-003002
+47,ING-111,Mini Carnations Pink,1.12,Real cost,
+48,ING-1105,Gerbera Daisies Pink,1.58,Real cost,ING-001903
+49,ING-181,Roses Spray Pink,1.27,Real cost,ING-004006
+50,ING-1011,Alstroemeria assorted,1.0,Real cost,ING-000100
+51,ING-9,Alstroemeria Yellow,1.0,Real cost,ING-000107
+52,ING-1033,Eryngium,0.86,Real cost,ING-100005
+53,ING-1056,Gerbera Daisies assorted,1.58,Real cost,ING-001900
+54,ING-1024,Chrysanthemum Spray yellow,1.34,Real cost,ING-001210
+55,ING-1236,Brown Craft Paper Wrap,0.09,Real cost,ING-100004
+56,ING-433,Chrysanthemum Button Green,1.34,Real cost,ING-000901
+57,ING-109,Mini Carnations White,1.12,Real cost,
+58,ING-231,Limonium Pink,0.91,Real cost,ING-002801
+59,ING-1546,Fresh Fruit,2.0,Real cost,DEL-009
+60,ING-1205,Regular Red Wine,4.95,Real cost,
+61,ING-1414,Christmas Greens,1.2,Real cost,ING-100003
+62,ING-17,Asiatic Lily White,1.5,Real cost,ING-002505
+63,ING-43,Carnation Yellow,1.18,Real cost,ING-000709
+64,ING-125,Gerbera Daisies White,1.58,Real cost,ING-001906
+65,ING-1237,raffia string,0.04,Real cost,ING-100013
+66,ING-289,Limonium White,0.91,Real cost,ING-002804
+67,ING-1031,Alstroemeria orange,1.0,Real cost,ING-000102
+68,ING-1181,Beer,2.5,Real cost,
+69,ING-1137,Premium Red Wine,6.95,Real cost,
+70,ING-127,Gerbera Daisies Yellow,1.58,Real cost,ING-001907
+71,ING-945,Chrysanthemum button Yellow,1.34,Real cost,ING-000908
+72,ING-1138,Premium White Wine,6.95,Real cost,
+73,ING-31,Carnation Orange,1.18,Real cost,ING-000704
+74,ING-1218,VDAY Card,0.04,Real cost,ING-000603
+75,ING-1330,Chrysanthemums Daisies Pink-Mauve,1.39,Real cost,
+76,ING-1200,roses spray assorted,1.27,Real cost,ING-004000
+77,ING-185,Roses Spray White,1.27,Real cost,ING-004009
+78,ING-229,Limonium Purple,0.91,Real cost,ING-002802
+79,ING-37,Carnation Purple,1.18,Real cost,ING-000706
+80,ING-3,Alstroemeria Purple,1.0,Real cost,ING-000104
+81,ING-133,Gerbera Daisies Orange,1.58,Real cost,ING-001902
+82,ING-1206,LINDT RED,3.24,Real cost,
+83,ING-113,Mini Carnations Purple,1.12,Real cost,
+84,ING-19,Asiatic Lily Yellow,1.5,Real cost,ING-002506
+85,ING-1251,Gift Basket Box - Small,1.65,Real cost,ING-005000
+86,ING-1159,Valentine Designer stems,1.08,Real cost,ING-001408
+87,ING-131,Gerbera Daisies Hot Pink,1.58,Real cost,ING-001901
+88,ING-1184,Assorted Inventory Flowers,1.08,Real cost,
+89,ING-1026,Birthday Designer Stems,1.08,Real cost,ING-001402
+90,ING-1016,Mini Carnations Hot Pink,1.12,Real cost,
+91,ING-1207,LINDT GOLD,3.24,Real cost,
+92,ING-1027,Sympathy Designer stems,1.08,Real cost,ING-001407
+93,ING-1023,Casket saddle single green,2.38,Real cost,
+94,ING-1204,Regular White Wine,4.95,Real cost,
+95,ING-1101,Asiatic Lily assorted,1.6,Real cost,ING-002500
+96,ING-1067,Chocolatier Gift Box 80g,6.2,Real cost,
+97,ING-1025,Anniversary Designer stems,1.08,Real cost,ING-001400
+98,ING-119,Mini Carnations Orange,1.12,Real cost,
+99,ING-1029,XMas Designer stems,1.08,Real cost,ING-001404
+100,ING-1368,Mothers Day Designer Stems,1.08,Real cost,ING-001405
+101,ING-1404,Gold/Black Gift Box,2.0,Real cost,
+102,ING-971,Carnations Assorted,1.18,Real cost,ING-000700
+103,ING-1188,Red Ribbon,0.2,Real cost,ING-003202
+104,ING-177,Roses Spray Yellow,1.27,Real cost,ING-004010
+105,ING-1081,Solidago yellow,1.15,Real cost,ING-003508
+106,ING-385,Limonium Yellow,0.91,Real cost,ING-002805
+107,ING-1500,Square Box #13,2.76,Real cost,ING-005002
+108,ING-137,Oriental Lilies Pink,1.48,Estimated,ING-002601
+109,ING-1203,Gourmet Coffee,1.92,Real cost,
+110,ING-183,Roses Spray Hot Pink,1.27,Real cost,ING-004003
+111,ING-383,Delphinium blue,1.95,Real cost,ING-001301
+112,ING-13,Asiatic Lily Pink,1.5,Real cost,ING-002502
+113,ING-1080,Christmas bow,0.25,Real cost,
+114,ING-1084,Carnation Green,1.18,Real cost,ING-000702
+115,ING-941,Chrysanthemum Button White,1.34,Real cost,ING-000907
+116,ING-105,Carnations Hot Pink,1.18,Real cost,ING-000703
+117,ING-1193,Carnations Blue,1.18,Real cost,ING-000701
+118,ING-942,Chrysanthemum button Pink,1.34,Real cost,ING-000904
+119,ING-637,Aster Purple,0.79,Real cost,ING-000202
+120,ING-1507,Sympathy Card,0.04,Real cost,ING-000606
+121,ING-1112,Daisy poms purple,1.39,Real cost,
+122,NEW: Chrysanthemum Disbud White,Chrysanthemum Disbud White,1.34,Real cost,ING-001008
+123,ING-1085,"15"" wreath form",4.65,Real cost,
+124,ING-1153,Chrysanthemum button purple,1.34,Real cost,ING-000905
+125,ING-461,Chrysanthemum Cushion white,1.21,Real cost,
+126,ING-1113,Chrysanthemum spray orange,1.34,Real cost,ING-001204
+127,ING-1329,Native Flowers Designer Stem,1.1,Real cost,
+128,ING-1238,Purple Disbuds,1.34,Real cost,
+129,ING-187,Roses Spray Cream,1.27,Real cost,ING-004002
+130,ING-1585,Sorini Chocolates Large,2.32,Estimated,
+131,ING-313,Delphinium,1.7,Real cost,
+132,ING-1034,Chrysanthemum spray red,1.34,Real cost,ING-001207
+133,ING-1121,Chocolatier Gift Box 140g,10.65,Real cost,
+134,ING-1124,Large Teddy Bear,6.97,Real cost,ING-003700
+135,ING-291,Stock White,1.94,Real cost,ING-007005
+136,ING-1216,Wolf Blass Red,6.95,Real cost,
+137,ING-11,Asiatic Lily Orange,1.5,Real cost,ING-002501
+138,ING-1013,Daisy poms assorted,1.39,Real cost,
+139,ING-998,Floral Foam,0.45,Real cost,
+140,ING-135,Oriental Lilies White,1.48,Estimated,ING-002603
+141,ING-960,Roses Spray Peach,1.27,Real cost,ING-004005
+142,ING-201,Hypericum Berries Red,0.8,Real cost,ING-002202
+143,ING-992,"18"" wreath form",9.81,Real cost,
+144,ING-1202,gourmet tea,1.5,Real cost,
+145,ING-1068,Heart Chocolates,2.32,Estimated,
+146,ING-117,Mini Carnation Yellow,1.12,Real cost,
+147,ING-1087,Mini Gerbera Hot Pink,1.58,Real cost,ING-001801
+148,ING-1211,Pineapple,3.48,Real cost,
+149,ING-1506,Birthday Card,0.04,Real cost,ING-000600
+150,ING-1104,Daisy poms white,1.39,Real cost,
+151,ING-1217,Wolf Blass White,6.95,Real cost,
+152,ING-1209,LINDT BAR 100g,3.53,Real cost,
+153,ING-1208,LINDT EXCELLANCE BAR,2.16,Real cost,
+154,ING-309,Solidago,1.3,Estimated,
+155,ING-1198,Sparkling white wine,4.95,Real cost,
+156,ING-179,Roses Spray Orange,1.27,Real cost,ING-004004
+157,ING-317,Stock Purple,1.94,Real cost,ING-007003
+158,ING-1038,Spiral Eucalyptus,0.93,Estimated,
+159,ING-1157,Stargazer Lily pink,1.0,Estimated,ING-002702
+160,ING-1194,"18"" Open Heart Oasis",5.32,Real cost,
+161,ING-1577,Clear Vase,1.1,Real cost,
+162,ING-1149,Gerbera Daisies Peach,1.55,Real cost,
+163,ING-1150,Mini Gerbera Red,1.58,Real cost,ING-001805
+164,ING-641,Aster white,0.79,Real cost,ING-000204
+165,ING-1141,Chrysanthemum cushion lavender,1.21,Real cost,
+166,ING-315,Statice Purple,1.2,Real cost,ING-003604
+167,ING-1327,Moet & Chandon Champagne,68.95,Real cost,
+168,ING-1064,"30"" Cross",12.8,Real cost,
+169,ING-1041,Birthday Balloon,0.98,Real cost,ING-000301
+170,ING-1363,Lindt Excellence Small Bar,2.16,Real cost,
+171,ING-1361,Lindt Red - 3 Piece Pack,3.24,Real cost,
+172,ING-1558,Bloomex Box,1.38,Real cost,
+173,ING-293,Stock Pink,1.94,Real cost,ING-007002
+174,ING-391,Satin chocolate,2.32,Estimated,
+175,ING-897,Seeded Eucalyptus,0.93,Estimated,
+176,ING-1051,Mini Gerbera Orange,1.58,Real cost,ING-001802
+177,ING-295,Statice White,1.2,Real cost,ING-003606
+178,ING-1015,Daisy poms yellow,1.39,Real cost,
+179,ING-1098,"20"" Cross",12.8,Real cost,
+180,ING-779,Asiatic Lily peach,1.6,Real cost,
+181,ING-1030,Chrysanthemum button bronze,1.21,Real cost,
+182,ING-1092,Chrysanthemum cushion yellow,1.21,Real cost,
+183,ING-557,Cushion Daisy White,1.39,Real cost,
+184,ING-1144,Delphinium purple,1.95,Real cost,ING-001303
+185,ING-1214,Highland Select Tea,1.5,Real cost,
+186,ING-1147,Mini Gerbera Pink,1.58,Real cost,ING-001803
+187,ING-1036,Mini Gerbera yellow,1.58,Real cost,ING-001807
+188,ING-1576,Mother's Day Card,0.04,Real cost,ING-000604
+189,ING-1103,Oriental Lilies Orange,1.48,Estimated,ING-002600
+190,ING-1134,Oriental Lilies Yellow,1.48,Estimated,ING-002604
+191,ING-1474,Spray Form,2.63,Real cost,
+192,ING-1158,Stargazer Lily Yellow,1.0,Real cost,ING-002705
+193,ING-297,Statice Pink,1.2,Real cost,ING-003603
+194,ING-1532,Balloon - I Love You,0.82,Real cost,ING-000302
+195,ING-27,Birds of Paradise,1.3,Estimated,
+196,ING-1353,Blue vase,1.05,Real cost,ING-009000
+197,ING-1492,Highland Specialty Shortbread Cookies,2.17,Real cost,
+198,ING-1362,Lindt Gold - 2 Piece Pack,2.16,Real cost,
+199,ING-1336,Wreath Form Large,9.81,Real cost,
+200,ING-1452,Fontazzi Pretzels,2.57,Real cost,
+201,ING-639,Aster pink,0.79,Real cost,ING-000201
+202,ING-1229,Chocolate Milano Biscotti,2.32,Estimated,
+203,ING-1066,Hand blown vase,1.1,Real cost,DEL-046
+204,ING-1600,Monbana Choco French Choco Squares 0.7 oz Gold,2.32,Estimated,
+205,ING-1050,Roses bi-colour (Orange),1.3,Real cost,
+206,ING-1586,Large Box,3.95,Real cost,
+207,ING-972,Mini Carnation Assorted,1.12,Real cost,
+208,ING-1338,Premium Chocolates,2.0,Real cost,
+209,ING-1612,Bloomex Pecan Dante,2.32,Estimated,
+210,ING-1088,"Balloons ""Get Well""",0.82,Real cost,ING-000300
+211,ING-1004,"Balloons ""Its a boy""",1.04,Real cost,ING-000303
+212,ING-1005,"Balloons ""Its a girl""",0.94,Real cost,ING-000304
+213,ING-1616,Bellagio Hot cocoa 1.25 oz Red,2.32,Estimated,
+214,ING-1433,California Mixed Fruit Candies,2.32,Real cost,
+215,ING-1021,candy cane,0.4,Real cost,
+216,ING-1062,Carnation Fuscia,1.04,Real cost,
+217,ING-1615,Claeys Kettle Fresh choco fudge 1.4 oz Gold,2.32,Estimated,
+218,ING-1653,ferrero,2.32,Estimated,
+219,ING-1588,Foam Heart,9.85,Real cost,
+220,ING-1342,Large Box of Chocolates,4.0,Real cost,
+221,ING-1372,Lindt Assorted,0.7,Real cost,
+222,ING-1508,Milk Chocolate Seashells,1.25,Real cost,DEL-021
+223,ING-1354,Sorini Chocolates,1.25,Real cost,
+224,ING-1182,Cheese,3.0,Real cost,
+225,ING-323,Iris,0.85,Real cost,
+226,ING-1178,Tulips Assorted,2.07,Real cost,
+227,ING-1053,red candle,1.28,Real cost,ING-000500
+228,ING-267,Dendrobium Orchids Lavender,1.97,Real cost,
+229,ING-349,Sunflowers Medium,1.7,Real cost,
+230,ING-1246,centrepiece tray,1.01,Real cost,
+231,ING-1126,Green Plant,2.37,Estimated LOW,
+232,ING-1129,4 Poinsettia,2.37,Estimated LOW,
+233,ING-1125,Blooming Plant,2.37,Estimated LOW,
+234,ING-199,Hydrangea Green,1.3,Estimated,
+235,ING-1146,Orchids assorted,2.5,Real cost,ING-002900
+236,ING-954,Phalaenopsis Orchid White,1.97,Real cost,
+237,ING-1079,white pine,0.3,Real cost,
+238,ING-1199,bottle McAllister Scotch,15.0,Real cost,
+239,ING-1196,can Jack Daniels/Cola pre-mix,3.0,Real cost,
+240,ING-1197,can Jim Beam/Cola pre-mix,3.0,Real cost,
+241,ING-753,Gladiolus white,1.3,Estimated,
+242,ING-1133,Green tropical plant,1.3,Estimated,
+243,ING-197,Hydrangea Blue,1.3,Estimated,
+244,ING-195,Hydrangea White,1.3,Estimated,
+245,ING-1186,Iris Blue,0.74,Real cost,
+246,ING-413,Satin ribbon,0.3,Real cost,
+247,ING-1097,noble fir,1.5,Real cost,
+248,ING-745,Gladiolus red,1.3,Estimated,
+249,ING-1145,Wax Pink,1.3,Estimated,
+250,ING-1049,Gladiolus yellow,1.3,Estimated,
+251,ING-583,Fuji Spider Mums Green,1.2,Real cost,
+252,ING-1127,Kalanchoe Plant,2.37,Estimated LOW,
+253,ING-63,Calla Lilies Yellow,1.48,Estimated,ING-002306
+254,ING-1210,Can of Seafood,2.5,Real cost,
+255,ING-251,Cymbidium Orchids Green (small),2.04,Estimated,
+256,ING-1074,Gladiolus Pink,1.3,Estimated,
+257,ING-417,organza ribbon bow,0.23,Estimated,
+258,ING-1130,"6"" Poinsettia",2.37,Estimated LOW,
+259,ING-699,Dahlia pink,1.3,Estimated,
+260,ING-1601,Mini baybel Gouda - Bloomex Box,1.74,Estimated,
+261,ING-1598,Angelina's Sweet Butter Cookies 2.2 oz Green,2.32,Estimated,
+262,ING-1617,Balderson Mini Cheddar - Bloomex Box,1.74,Estimated,
+263,ING-1604,Beaver Smoked Mussels,2.32,Estimated,
+264,ING-69,Calla Lilies Red,1.48,Estimated,ING-002304
+265,ING-771,Kale green/white,1.3,Estimated,
+266,ING-325,Leucadendron,1.3,Estimated,
+267,ING-1603,Olympic Escargots,2.32,Estimated,
+268,ING-1235,Palma,1.3,Estimated,ING-100012
+269,ING-857,Protea red,1.3,Estimated,
+270,ING-1221,Almond Roca,2.32,Estimated,
+271,ING-21,Aspidistra,0.93,Estimated,
+272,ING-1426,Assorted Mini Calla Lilies,1.48,Estimated,ING-002400
+273,ING-1179,Banksia,1.3,Estimated,
+274,ING-1220,California Rail Fruit Candies,2.29,Real cost,
+275,ING-1599,California Smoked Almonds,2.32,Estimated,
+276,ING-73,Calla Lilies Dark Purple,1.48,Estimated,ING-002303
+277,ING-65,Calla Lilies Orange,1.48,Estimated,ING-002301
+278,ING-1000,Casket saddle double black,2.38,Estimated,
+279,ING-1227,Chocolate Crackle Cookies,2.32,Estimated,
+280,ING-1223,Chocolate Wafers,2.32,Estimated,
+281,ING-1037,Chrysanthemum spray green,1.34,Real cost,ING-001202
+282,ING-677,Cocculus greenery,0.93,Estimated,
+283,ING-1351,Coffee,1.13,Real cost,
+284,ING-1226,Cream Puffs,2.32,Estimated,
+285,ING-1119,Cymbidium Orchids brown,2.04,Estimated,
+286,ING-249,Cymbidium Orchids Purple (small),2.04,Estimated,
+287,ING-683,Daffodils yellow,1.3,Estimated,
+288,ING-695,Dahlia yellow,1.3,Estimated,
+289,ING-1128,Daisy poms green,1.21,Real cost,
+290,ING-1140,dendrobium orchids,1.97,Real cost,
+291,ING-381,Dendrobium Orchids purple,1.84,Real cost,
+292,ING-265,Dendrobium Orchids White,1.97,Real cost,
+293,ING-988,eucalyptus baby blue,0.93,Estimated,
+294,ING-743,Gladiolus green,1.3,Estimated,
+295,ING-1110,Gladiolus Lavender,1.3,Estimated,
+296,ING-1358,Hydrangea Assorted,1.3,Estimated,
+297,ING-1109,Hydrangea Lavender,1.3,Estimated,
+298,ING-1108,Hydrangea Pink,1.3,Estimated,
+299,ING-205,Hypericum Berries Green,0.8,Real cost,ING-002200
+300,ING-1075,Larkspur Pink,1.3,Estimated,
+301,ING-1076,Larkspur Purple,1.3,Estimated,
+302,ING-1073,Lily LA Hybrid pink,1.6,Real cost,
+303,ING-189,Lisianthus Purple,1.3,Estimated,
+304,ING-87,Mini Calla Lilies Lavender,1.48,Estimated,DEL-036
+305,ING-841,Myrtle long green,0.93,Estimated,
+306,ING-1224,Nuts - Almonds,2.32,Estimated,
+307,ING-1022,Oregonia,0.93,Estimated,
+308,ING-1077,Parvifolia Eucalyptus,0.93,Estimated,
+309,ING-1228,Peppermint Chocolate Cream Filled Rolled Wafers,2.32,Estimated,
+310,ING-1225,Petite de Fruits Candy,2.32,Estimated,
+311,ING-964,roses Green,1.3,Real cost,
+312,ING-1222,Sorrento Hot Cocoa Mix,2.2,Real cost,
+313,ING-991,Sprengeri,1.3,Estimated,
+314,ING-1111,Stargazer Lily white,1.0,Estimated,ING-002704
+315,ING-347,Sunflowers Small,1.5,Real cost,
+316,ING-273,Tulips Light Pink,2.07,Real cost,
+317,ING-1114,Tulips Pink,2.07,Real cost,
+318,ING-588,Tulips Purple,2.07,Real cost,
+319,ING-931,Wax lavender,1.3,Estimated,
+320,ING-923,Wax white,1.3,Estimated,
+321,ING-1136,White blooming plant,2.37,Estimated LOW,
+322,ING-1605,Beaver Smoked oyster,2.32,Estimated,
+323,ING-1608,Bloomex Cashews,2.32,Estimated,
+324,ING-1611,Bloomex Smoked Almonds,2.32,Estimated,
+325,ING-1609,Cashew Roca buttercrunch candy 1.27 oz Gold,2.32,Estimated,
+326,ING-1596,Flying Table Tavolare Savory Snack 2 oz,2.32,Estimated,
+327,ING-1096,Holly variegated,0.93,Estimated,
+328,ING-1509,Leather Leaf,0.6,Real cost,ING-100010
+329,ING-1602,LS Duplex Cookies,2.32,Estimated,
+330,ING-1594,Mini baybel original - Bloomex Box,1.74,Estimated,
+331,ING-1627,"10 5/8"" Classic Urn",1.0,Estimated,
+332,ING-1622,Balls,1.3,Estimated,
+333,ING-1619,Berry Spray,1.3,Estimated,
+334,ING-1642,bottle of Carrington Vintage Brut White (750ml),4.95,Real cost,
+335,ING-1663,Bundle Spark Celeb,1.3,Estimated,
+336,ING-1587,Casket Saddle,1.3,Estimated,
+337,ING-1384,Chocolate Truffle Cookies,2.32,Estimated,
+338,ING-1437,Chrysanthemum spray bronze,1.39,Real cost,
+339,ING-1607,Club Supreme Espresso,2.32,Estimated,
+340,ING-1610,CS Puff Pastry Palmiers,2.32,Estimated,
+341,ING-1232,disbuds yellow,1.34,Real cost,
+342,ING-1086,Emerald Palm,1.3,Estimated,
+343,ING-1116,Freesia Lavender,1.3,Estimated,
+344,ING-455,Freesia White,1.3,Estimated,
+345,ING-1648,gourmet collection I,1.0,Estimated,
+346,ING-1649,gourmet collection II,1.0,Estimated,
+347,ING-1650,gourmet collection III,1.0,Estimated,
+348,ING-1651,gourmet collection IV,1.0,Estimated,
+349,ING-1631,Indiana Glass,1.3,Estimated,
+350,ING-793,Larkspur lavender,1.3,Estimated,
+351,ING-827,Matsumoto white,1.3,Estimated,
+352,ING-1625,monte cassino,1.3,Estimated,
+353,ING-1638,of boronia,1.3,Estimated,
+354,ING-1100,Plumosus,1.3,Estimated,
+355,ING-1071,Stock Lavender,1.94,Real cost,
+356,ING-1628,Sweet William Pink,1.3,Estimated,
+357,ING-1350,Tea,0.84,Real cost,
+358,ING-275,Tulips Red,2.07,Real cost,
+359,ING-1606,Tuna Chunk in Water,2.32,Estimated,
+360,ING-1377,$10 Gift Certificate,2.5,Real cost,
+361,ING-1008,$100 Gift Certificate,25.0,Real cost,
+362,ING-1010,$20 Gift Certificate,5.0,Real cost,
+363,ING-1009,$200 Gift Certificate,50.0,Real cost,
+364,ING-1044,18.0,1.0,Estimated,
+365,ING-1115,Alstroemeria Lavender,1.0,Real cost,ING-000101
+366,ING-1161,Alstroemeria Pink/White,0.98,Real cost,
+367,ING-955,areca palm leaf,0.93,Estimated,
+368,ING-1154,Aster Hot Pink,1.3,Estimated,
+369,ING-1185,Basket,1.5,Real cost,
+370,ING-1344,Beer (Tall-Boy 473 ml),2.0,Real cost,
+371,ING-321,Bells of Ireland,1.3,Estimated,
+372,ING-999,Bowl tape green (1 yard),0.1,Real cost,
+373,ING-661,Bupleurum greenery,0.93,Estimated,
+374,ING-67,Calla Lilies Pink,1.48,Estimated,ING-002302
+375,ING-61,Calla Lilies White,1.48,Estimated,ING-002305
+376,ING-1061,Carnation Lavender,1.04,Real cost,
+377,ING-33,Carnation Peach,1.04,Real cost,
+378,ING-107,Carnations Cream,1.04,Real cost,
+379,ING-445,Carnations Light Pink,1.04,Real cost,
+380,ING-1017,Cedar boughs,1.5,Real cost,
+381,ING-1421,Cello Sleeve,0.1,Real cost,DEL-007
+382,ING-1106,Chrysanthemum button lavender,1.39,Real cost,
+383,ING-1139,Chrysanthemum Daisies Burgundy,1.21,Real cost,
+384,ING-949,Chrysanthemum Daisies Red,1.39,Real cost,
+385,ING-1524,Chrysanthemum Daisy Lavender,1.39,Real cost,
+386,ING-1534,Chrysanthemum Daisy Pink,1.39,Real cost,
+387,ING-1529,Chrysanthemum Daisy Purple,1.39,Real cost,
+388,ING-1522,Chrysanthemum Daisy White,1.39,Real cost,
+389,ING-1530,Chrysanthemum Daisy Yellow,1.39,Real cost,
+390,ING-1063,Chrysanthemum Spray Lavender,1.39,Real cost,
+391,ING-1337,Cross Form,12.8,Real cost,
+392,ING-701,Dahlia orange,1.3,Estimated,
+393,ING-705,Dianthus green,1.04,Real cost,
+394,ING-1018,Douglas fir,1.2,Real cost,
+395,ING-301,Fuji Spider Mums Lavender,1.2,Real cost,
+396,ING-299,Fuji Spider Mums White,1.2,Real cost,
+397,ING-303,Fuji Spider Mums Yellow,1.2,Real cost,
+398,ING-1032,Gerbera Daisies Bi-colour,1.55,Real cost,DEL-010
+399,ING-129,Gerbera Daisies Light Pink,1.55,Real cost,DEL-011
+400,ING-004407,Gourmet - Coffee Decaf - 15g,1.5,Real cost,ING-002003
+401,ING-004405,Gourmet - Cream Crackers,1.5,Real cost,ING-002005
+402,ING-004401,Gourmet - Marshmallows - 50g,1.5,Real cost,ING-002016
+403,ING-004403,Gourmet - Milk Chocolate Raisins - 40g,1.5,Real cost,ING-002017
+404,ING-004425,Gourmet - Pitted Olives - 30g,1.5,Real cost,ING-002019
+405,ING-004426,Gourmet - Pitted Olives with Spice - 30g,1.5,Real cost,ING-002020
+406,ING-004414,Gourmet - Shortbread - Cinnamon,1.5,Real cost,ING-002021
+407,ING-004415,Gourmet - Shortbread - Ginger,1.5,Real cost,ING-002022
+408,ING-004413,Gourmet - Shortbread - Lemon,1.5,Real cost,ING-002023
+409,ING-004404,Gourmet - Tea Biscuit,1.5,Real cost,ING-002027
+410,ING-004408,Gourmet - Truffle Cocoa,1.5,Real cost,ING-002029
+411,ING-1374,Gourmet CHOCOLATE Items,2.0,Real cost,DEL-033
+412,ING-1478,Heart Form,5.32,Real cost,
+413,ING-1019,Holiday ribbon,0.25,Real cost,
+414,ING-997,Huckleberry,0.93,Estimated,
+415,ING-1043,Ivy variegated,0.93,Estimated,
+416,ING-1482,Large Green Bowl #72,0.65,Real cost,
+417,ING-329,Lily Grass,0.93,Estimated,
+418,ING-1117,Limonium Lavender,1.17,Real cost,
+419,ING-1364,Lindt large bar (100 gr),3.53,Real cost,
+420,ING-1042,Ming Fern,0.93,Estimated,
+421,ING-77,Mini Calla Lilies White,1.48,Estimated,ING-002405
+422,ING-1083,Mini Gerbera Peach,1.55,Real cost,
+423,ING-1461,MoldMaster Custom Card (all wearing masks),0.2,Real cost,
+424,ING-1328,OASIS FLORACAGE Grande Holder,1.0,Estimated,
+425,ING-1054,pine cone,0.35,Real cost,
+426,ING-1012,pink vase,0.93,Real cost,DEL-047
+427,ING-1047,pitta negra,1.3,Estimated,
+428,ING-855,Pittosporum Variegated,0.93,Estimated,
+429,ING-1187,Plastic Design Bowl,1.0,Real cost,
+430,ING-1367,Plastic Designer White Large Urn,1.25,Real cost,
+431,ING-1349,Plastic Designer White Small Urn,0.81,Real cost,
+432,ING-1370,Purple Vase,0.93,Real cost,
+433,ING-1505,Red Flower Box,1.25,Real cost,DEL-008
+434,ING-1365,Red Plastic Christmas Pot,0.86,Real cost,
+435,ING-1345,Red Wine,4.95,Real cost,ING-003901
+436,ING-939,ribbon pink,0.2,Real cost,ING-003201
+437,ING-1055,Roses Coral,1.11,Real cost,
+438,ING-437,Roses Lavender,1.11,Real cost,DEL-037
+439,ING-429,Roses light pink,1.3,Real cost,
+440,ING-243,Ruscus Italian,0.93,Real cost,
+441,ING-341,Salal Lemon Leaf,0.75,Real cost,ING-100016
+442,ING-1343,Seafood,2.5,Real cost,
+443,ING-1483,Small Green Bowl #73,0.39,Real cost,
+444,ING-1422,Small ribbon,0.05,Real cost,
+445,ING-1122,Snapdragons Assorted,1.94,Real cost,ING-003400
+446,ING-1102,Snapdragons Lavender,1.94,Real cost,DEL-040
+447,ING-239,Snapdragons Pink,1.94,Real cost,ING-003402
+448,ING-1107,Snapdragons Purple,1.94,Real cost,ING-003403
+449,ING-233,Snapdragons White,1.94,Real cost,ING-003405
+450,ING-235,Snapdragons Yellow,1.94,Real cost,ING-003406
+451,ING-1245,solidago red,1.15,Real cost,ING-003506
+452,ING-1584,Sorini Chocolates Small,1.25,Real cost,
+453,ING-1347,Sparkling wine,4.95,Real cost,ING-003902
+454,ING-1560,Square Box,2.0,Estimated,DEL-041
+455,ING-1048,Stargazer Lily,1.0,Estimated,
+456,ING-963,Stock Cream,1.94,Real cost,
+457,ING-1059,Sword Fern,0.93,Estimated,
+458,ING-1069,sympathy urn,1.0,Real cost,DEL-042
+459,ING-1407,Three Pepper Blend Water Crackers,2.32,Estimated,
+460,ING-1152,tiger lilies assorted,1.48,Estimated,
+461,ING-1006,Truffles 100g,1.5,Real cost,
+462,ING-989,Truffles 200g,2.5,Real cost,
+463,ING-1213,Twillings Tea,1.2,Real cost,
+464,ING-1399,Water crackers,2.0,Real cost,
+465,ING-1131,white candle,1.0,Real cost,
+466,ING-1346,White Wine,4.95,Real cost,ING-003903
+467,ING-1339,Wreath Form Small,4.65,Real cost,
+468,NEW: Lindor Bag 123g Tiramisu,Gourmet - Lindt - Tiramisu - 123g,3.5,Real cost,ING-002032
+469,NEW: Lindor Bag 123g Milk Salted Caramel,Gourmet - Lindt - Salted Caramel - 123g,3.5,Real cost,ING-002033
+470,NEW: Lindor Tablet 100g Tiramisu,Gourmet - Lindt Bar - Tiramisu - 100g,2.2,Real cost,ING-002034
+471,NEW: Lindor Tablet 100g Milk Salted Caramel,Gourmet - Lindt Bar - Salted Caramel - 100g,2.2,Real cost,ING-002035
+472,NEW: Lindor Gift Box 150g Assorted,Gourmet - Lindt - Gold Box - 150g,4.5,Real cost,ING-002036
+473,NEW: Lindor Gift Box 150g Pink Assorted,Gourmet - Lindt - Pink Box - 150g,4.5,Real cost,ING-002037
+474,"NEW: Lindt Balls, clear bag of 6","Lindt Balls, clear bag of 6",3.22,Real cost,
+475,"NEW: Lindt Balls, clear bag of 3","Lindt Balls, clear bag of 3",1.61,Real cost,
+476,NEW: Aster : Assorted,Aster : Assorted,0.79,Real cost,ING-000200
+477,NEW: Aster : Red,Aster : Red,0.79,Real cost,ING-000203
+478,NEW: Aster : Yellow,Aster : Yellow,0.79,Real cost,ING-000205
+479,NEW: Beer : IPA,Beer : IPA,2.5,Real cost,ING-008001
+480,NEW: Beer : Lager,Beer : Lager,2.5,Real cost,ING-008002
+481,NEW: Card : Get Well,Card : Get Well,0.04,Real cost,ING-000602
+482,NEW: Carnation - Spray : Blue,Carnation - Spray : Blue,1.12,Real cost,ING-000801
+483,NEW: Carnation - Spray : Green,Carnation - Spray : Green,1.12,Real cost,ING-000809
+484,NEW: Chrysanthemum - Button : Assorted,Chrysanthemum - Button : Assorted,1.34,Real cost,ING-000900
+485,NEW: Chrysanthemum - Button : Hot Pink,Chrysanthemum - Button : Hot Pink,1.34,Real cost,ING-000902
+486,ING-000606,Chrysanthemum : Button Orange,1.34,Real cost,ING-000903
+487,ING-1090,Chrysanthemum button red,1.34,Real cost,ING-000906
+488,NEW: Chrysanthemum - Disbud : Assorted,Chrysanthemum - Disbud : Assorted,1.34,Real cost,ING-001000
+489,NEW: Chrysanthemum - Disbud : Blue,Chrysanthemum - Disbud : Blue,1.34,Real cost,ING-001001
+490,NEW: Chrysanthemum - Disbud : Green,Chrysanthemum - Disbud : Green,1.34,Real cost,ING-001002
+491,NEW: Chrysanthemum - Disbud : Hot Pink,Chrysanthemum - Disbud : Hot Pink,1.34,Real cost,ING-001003
+492,NEW: Chrysanthemum - Disbud : Orange,Chrysanthemum - Disbud : Orange,1.34,Real cost,ING-001004
+493,NEW: Chrysanthemum - Disbud : Pink,Chrysanthemum - Disbud : Pink,1.34,Real cost,ING-001005
+494,NEW: Chrysanthemum - Disbud : Red,Chrysanthemum - Disbud : Red,1.34,Real cost,ING-001007
+495,NEW: Chrysanthemum - PomPom : Assorted,Chrysanthemum - PomPom : Assorted,1.34,Real cost,ING-001100
+496,NEW: Chrysanthemum - PomPom : Blue,Chrysanthemum - PomPom : Blue,1.34,Real cost,ING-001101
+497,NEW: Chrysanthemum - PomPom : Green,Chrysanthemum - PomPom : Green,1.34,Real cost,ING-001102
+498,NEW: Chrysanthemum - PomPom : Hot Pink,Chrysanthemum - PomPom : Hot Pink,1.34,Real cost,ING-001104
+499,NEW: Chrysanthemum - PomPom : Orange,Chrysanthemum - PomPom : Orange,1.34,Real cost,ING-001105
+500,NEW: Chrysanthemum - PomPom : Pink,Chrysanthemum - PomPom : Pink,1.34,Real cost,ING-001106
+501,NEW: Chrysanthemum - PomPom : Purple,Chrysanthemum - PomPom : Purple,1.34,Real cost,ING-001107
+502,NEW: Chrysanthemum - PomPom : Red,Chrysanthemum - PomPom : Red,1.34,Real cost,ING-001108
+503,NEW: Chrysanthemum - PomPom : White,Chrysanthemum - PomPom : White,1.34,Real cost,ING-001109
+504,NEW: Chrysanthemum - PomPom : Yellow,Chrysanthemum - PomPom : Yellow,1.34,Real cost,ING-001110
+505,NEW: Chrysanthemum - Spray : Assorted,Chrysanthemum - Spray : Assorted,1.34,Real cost,ING-001200
+506,NEW: Chrysanthemum - Spray : Blue,Chrysanthemum - Spray : Blue,1.34,Real cost,ING-001201
+507,NEW: Chrysanthemum - Spray : Hot Pink,Chrysanthemum - Spray : Hot Pink,1.34,Real cost,ING-001203
+508,NEW: Chrysanthemum - Spray : Pink,Chrysanthemum - Spray : Pink,1.34,Real cost,ING-001205
+509,NEW: Delphinium : Assorted,Delphinium : Assorted,1.95,Real cost,ING-001300
+510,NEW: Delphinium : Pink,Delphinium : Pink,1.95,Real cost,ING-001302
+511,ING-1376,Delphinium White,1.95,Real cost,ING-001304
+512,NEW: Designer Stem : Bunches Collection,Designer Stem : Bunches Collection,1.08,Real cost,ING-001403
+513,NEW: Eucalyptus,Eucalyptus,0.86,Real cost,ING-100006
+514,NEW: Floral Foam : 1/12 Brick,Floral Foam : 1/12 Brick,0.06,Real cost,ING-001500
+515,NEW: Floral Foam : Casket Spray,Floral Foam : Casket Spray,2.38,Real cost,ING-001501
+516,NEW: Flower Bag,Flower Bag,0.05,Real cost,ING-100007
+517,NEW: Flower Box : Large,Flower Box : Large,1.8,Real cost,ING-001600
+518,NEW: Flower Food,Flower Food,0.05,Real cost,ING-100008
+519,NEW: Fruit : Apple,Fruit : Apple,0.86,Real cost,ING-001700
+520,NEW: Fruit : Banana,Fruit : Banana,0.83,Real cost,ING-001701
+521,NEW: Fruit : Grape,Fruit : Grape,0.68,Real cost,ING-001702
+522,NEW: Fruit : Kiwi,Fruit : Kiwi,1.51,Real cost,ING-001703
+523,NEW: Fruit : Mango,Fruit : Mango,1.35,Real cost,ING-001704
+524,NEW: Fruit : Orange,Fruit : Orange,1.1,Real cost,ING-001705
+525,NEW: Gerbera - Mini : Assorted,Gerbera - Mini : Assorted,1.58,Real cost,ING-001800
+526,NEW: Gerbera - Mini : Purple,Gerbera - Mini : Purple,1.58,Real cost,ING-001804
+527,ING-1471,Mini Gerbera - White,1.58,Real cost,ING-001806
+528,NEW: Gerbera - Standard : Purple,Gerbera - Standard : Purple,1.58,Real cost,ING-001904
+529,NEW: Gift Basket : Extra Large,Gift Basket : Extra Large,2.41,Real cost,ING-002100
+530,NEW: Gift Basket : Large,Gift Basket : Large,2.13,Real cost,ING-002101
+531,NEW: Gourmet : Candy Fruit Slices - 40g,Gourmet : Candy Fruit Slices - 40g,1.5,Real cost,ING-002001
+532,NEW: Gourmet : Chai Tea,Gourmet : Chai Tea,1.5,Real cost,ING-002002
+533,NEW: Gourmet : Coffee Regular - 15g,Gourmet : Coffee Regular - 15g,1.5,Real cost,ING-002004
+534,NEW: Gourmet : Double Mocha Hot Chocolate,Gourmet : Double Mocha Hot Chocolate,1.5,Real cost,ING-002006
+535,NEW: Gourmet : Eccelenze Gellies - 80g,Gourmet : Eccelenze Gellies - 80g,1.5,Real cost,ING-002007
+536,NEW: Gourmet : Fida Bonbons - 175g,Gourmet : Fida Bonbons - 175g,1.5,Real cost,ING-002008
+537,NEW: Gourmet : Honey Mustard Pretzel,Gourmet : Honey Mustard Pretzel,1.5,Real cost,ING-002009
+538,NEW: Gourmet : Mocha cocoa,Gourmet : Mocha cocoa,1.5,Real cost,ING-002018
+539,NEW: Gourmet : Shortbread - Regular,Gourmet : Shortbread - Regular,1.5,Real cost,ING-002024
+540,NEW: Gourmet : Sweet & Salty Pretzels,Gourmet : Sweet & Salty Pretzels,1.5,Real cost,ING-002026
+541,NEW: Gum,Gum,0.85,Real cost,ING-100009
+542,ING-203,Hypericum Berries Pink,0.8,Real cost,ING-002201
+543,NEW: Hypericum Berries : White,Hypericum Berries : White,0.8,Real cost,ING-002203
+544,NEW: Limonium : Red,Limonium : Red,0.91,Real cost,ING-002803
+545,NEW: Ribbon : Blue,Ribbon : Blue,0.2,Real cost,ING-003200
+546,NEW: Ribbon : White,Ribbon : White,0.2,Real cost,ING-003203
+547,NEW: Rose : Blue,Rose : Blue,1.03,Real cost,ING-003001
+548,NEW: Rose - Spray : Blue,Rose - Spray : Blue,1.27,Real cost,ING-004001
+549,NEW: Rose - Spray : Purple,Rose - Spray : Purple,1.27,Real cost,ING-004007
+550,NEW: Rubber Band,Rubber Band,0.01,Real cost,ING-100014
+551,ING-1419,Brown Shredded Paper,0.15,Real cost,ING-003300
+552,NEW: Shredded Paper : Green,Shredded Paper : Green,0.15,Real cost,ING-003301
+553,NEW: Shredded Paper : Red,Shredded Paper : Red,0.15,Real cost,ING-003302
+554,NEW: Shredded Paper : White,Shredded Paper : White,0.15,Real cost,ING-003303
+555,NEW: Solidago : Assorted,Solidago : Assorted,1.15,Real cost,ING-003500
+556,NEW: Solidago : Brown,Solidago : Brown,1.15,Real cost,ING-003501
+557,ING-958,solidago Green,1.15,Real cost,ING-003502
+558,NEW: Solidago : Orange,Solidago : Orange,1.15,Real cost,ING-003503
+559,ING-1240,solidago pink,1.15,Real cost,ING-003504
+560,ING-1243,solidago purple,1.15,Real cost,ING-003505
+561,NEW: Solidago : White,Solidago : White,1.15,Real cost,ING-003507
+562,NEW: Square Box : #15 Extra Large,Square Box : #15 Extra Large,3.95,Real cost,ING-005003
+563,NEW: Square Gift Box : Red & Gold,Square Gift Box : Red & Gold,2.0,Real cost,ING-006001
+564,NEW: Statice : Assorted,Statice : Assorted,1.2,Real cost,ING-003600
+565,NEW: Statice : Blue,Statice : Blue,1.2,Real cost,ING-003601
+566,NEW: Statice : Orange,Statice : Orange,1.2,Real cost,ING-003602
+567,NEW: Statice : Red,Statice : Red,1.2,Real cost,ING-003605
+568,NEW: Statice : Yellow,Statice : Yellow,1.2,Real cost,ING-003607
+569,NEW: Tissue Paper : Green,Tissue Paper : Green,0.07,Real cost,ING-003800
+570,NEW: Tissue Paper : Red,Tissue Paper : Red,0.07,Real cost,ING-003802
+571,NEW: Vase Large : Clear,Vase Large : Clear,1.59,Real cost,ING-008000
+572,ING-1536,Gerbera Daisy Pink,1.58,Estimated,
+573,ING-1515,Designer Collection stem,1.08,Real cost,
+574,ING-1553,Rose Purple,1.03,Estimated,
+575,ING-1533,Rose spray assorted,1.27,Estimated,
+576,ING-1563,Medium Box,1.59,Estimated,
+577,ING-1231,cordeline,1.36,Estimated LOW,
+578,ING-1230,coculos,1.36,Estimated LOW,
+579,ING-1233,matsumoto red,1.36,Estimated LOW,
+580,ING-1332,Balloons it's a boy,1.04,Estimated,
+581,ING-1333,Balloons it's a girl,0.94,Estimated,
+582,NEW: Conifer,Conifer,1.2,Real cost,
+583,NEW: Pine,Pine,1.2,Real cost,
+584,ING-1183,Small Teddy Bear,2.11,Real cost,
+585,ING-1499,Square Box #11,1.12,Estimated,
+586,ING-1498,Square Box #9,1.12,Estimated,
+587,ING-1253,Gift Basket Box - Large,1.0,Estimated,
+588,ING-1135,Carnation Hot Pink,0.94,Estimated,
+589,ING-002030,Koko Black - Chocolatier Box 80g,3.72,Real cost,
+590,ING-002031,Koko Black - Chocolatier Box 150g,6.3,Real cost,

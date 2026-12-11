@@ -49,7 +49,7 @@ def verify(master_path, file_path, prev_path, keep_n=C.KEEP_N):
             has_q = any(q for c, n, q in rows)
             if price < 0:
                 E('NEGATIVE price', (s, sz, price))
-            if has_q and not price:
+            if has_q and not price and s not in C.FREE_ZERO_PRICE:
                 E('recipe but price 0', (s, sz))
             if price and not has_q:
                 E('price but no recipe', (s, sz, price))
@@ -86,7 +86,7 @@ def verify(master_path, file_path, prev_path, keep_n=C.KEEP_N):
                     E('price differs from the rule', (s, sz, pr[sz], rule[sz]))
         if pr.get('Petite') and pr.get('Standard') and pr['Petite'] >= pr['Standard'] and p['status'] == 'Y':
             petite.append(s)
-        if p['status'] == 'Y' and not any(pr.values()):
+        if p['status'] == 'Y' and not any(pr.values()) and s not in C.FREE_ZERO_PRICE:
             E('Y product with no priced size', s)
     status = {p['sku']: p['status'] for p in P}
     for r in lib.read_csv(keep_n):

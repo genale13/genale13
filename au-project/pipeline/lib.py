@@ -71,7 +71,21 @@ class Catalog:
 
     def code(self, name):
         c = self.resolve(name)
-        return C.CODE_FIX.get(c, c)
+        c = C.CODE_FIX.get(c, c)
+        return self.old_sku(c)
+
+    def old_sku(self, c):
+        """Kensy, 10 Dec 2026: an old ingredient keeps its old Joomla SKU (artifact column A); the NEW SKU
+        (NetSuite) is used in Joomla only for new ingredients, which have no old Joomla SKU."""
+        if not hasattr(self, '_old'):
+            self._old = {}
+            with open(C.OLD_JOOMLA_LIST, encoding='utf-8', errors='replace') as f:
+                old = {r['sku'] for r in csv.DictReader(f) if r.get('is-active', '1') == '1'}
+            for r in self.art:
+                k, ns = r['key'], r['netsuite_v5']
+                if ns and k != ns and k in old and k in self.au:
+                    self._old.setdefault(ns, k)
+        return self._old.get(c, c)
 
     def unit_cost(self, code):
         """Cost from the ingredients artifact (first row that has the key or the v5 code); else the Joomla list price."""
