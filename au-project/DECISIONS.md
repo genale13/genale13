@@ -39,3 +39,10 @@ Newest first. "T" = the project owner. Decisions before 2 Dec 2026: see `HANDOVE
 ## 10 Dec 2026: not-held swaps approved for master v63 (not built yet)
 - **Decision (Kensy, 10 Dec 2026):** Seafood → Water crackers (better price); Asiatic Lily (all colours) → Roses same colour; Oriental Lily Pink/White → Roses Pink/White; Stargazer Lily pink → Roses Hot Pink; Stock Purple → Carnation Purple; Phalaenopsis Orchid White products (AU31-60, COR-01, COR-02) → N; 6" Poinsettia products (AU57-01, AU57-31) → N; Milk Chocolate Seashells (RP-73) → Sorini Chocolates. Build only when Kensy asks.
 - **Status rule for v63 / Joomla v38 (Kensy, 10 Dec 2026):** Y = every product in Google Sheet "AU product images: one list…" (id 1dIh97o44DoL_dxqBY0kNU_3__gU4DJsWZ1XN54YFxmc, tabs Bouquets, Gift baskets, Add-ons; 691 SKUs, saved in `inputs/images-list-Y_Dec 10.txt`); every other product = N. Match SKUs case-insensitively. Against Joomla v37: 627 Y, 1,412 N, 32 N→Y, 0 Y→N; 64 sheet SKUs not in Joomla (55 NBH-xx). Poinsettia AU57-01 and AU57-31 stay N: this overrides the sheet (Kensy, 10 Dec 2026).
+
+## 11 Dec 2026: master v63 + Joomla v38 a/b (built)
+- **Column J (Kensy, 11 Dec 2026):** Standard = column J "Recipe shown in approved photo" of tabs `lindt` and `Gift baskets` (images sheet) for 93 products (`inputs/images-colJ-recipes_Dec 11.txt`). Deluxe/Supersize = same items, v62 size gap kept (Claude rule). Standard prices drop (median A$184.95 → A$114.95).
+- Approved 10 Dec swaps applied; Fontazzi → Sweet & Salty + Honey Mustard evenly (artifact V9.20, Alejandro); Highland cost A$1.50; "Bridge Mix 35g" = ING-004402 (V9.21).
+- Status: images-sheet SKUs = Y; Poinsettia AU57-01/AU57-31 and Orchid AU31-60/COR-01/COR-02 = N; keep-n list stays N (AU65-30, AURP05, RP-06 are in the sheet; flagged).
+- 61 sheet SKUs missing from Joomla created from the master (55 NBH + AU102-01, AU57-01, RBC-02C, AU54-28, RP-100, AURP06); categories proposed from master category. AURP-W11WB, AURP-C01, AURP-B4 not created (no master recipe).
+- Artifact snapshot `inputs/artifact-costs_Dec 11_rev124.csv`. Check report: artifact tab "Joomla v38 check (11 Dec)".
