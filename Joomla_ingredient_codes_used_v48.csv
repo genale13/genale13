@@ -1,0 +1,341 @@
+code,name,cost AUD,already in Joomla Dec 15
+ING-001600,Flower Box : Large,1.80,no
+ING-001700,Fruit : Apple,0.86,no
+ING-001701,Fruit : Banana,0.83,no
+ING-001702,Fruit : Grape,0.68,no
+ING-001703,Fruit : Kiwi,1.51,no
+ING-001704,Fruit : Mango,1.35,no
+ING-001705,Fruit : Orange,1.10,no
+ING-001707,Fruit : Pear,1.00,no
+ING-002001,Gourmet : Candy Fruit Slices - 40g,1.50,no
+ING-002002,Gourmet : Chai Tea,1.50,no
+ING-002003,Gourmet - Coffee Decaf - 15g,1.50,no
+ING-002004,Gourmet : Coffee Regular - 15g,1.50,no
+ING-002005,Gourmet - Cream Crackers,1.50,no
+ING-002006,Gourmet : Double Mocha Hot Chocolate,1.50,no
+ING-002009,Gourmet : Honey Mustard Pretzel,1.50,no
+ING-002017,Gourmet - Milk Chocolate Raisins - 40g,1.50,no
+ING-002019,Gourmet - Pitted Olives - 30g,1.50,no
+ING-002020,Gourmet - Pitted Olives with Spice - 30g,1.50,no
+ING-002021,Gourmet - Shortbread - Cinnamon,1.50,no
+ING-002022,Gourmet - Shortbread - Ginger,1.50,no
+ING-002023,Gourmet - Shortbread - Lemon,1.50,no
+ING-002024,Gourmet : Shortbread - Regular,1.50,no
+ING-002026,Gourmet : Sweet & Salty Pretzels,1.50,no
+ING-002027,Gourmet - Tea Biscuit,1.50,no
+ING-002029,Gourmet - Truffle Cocoa,1.50,no
+ING-002030,Koko Black - Chocolatier Box 80g,3.72,yes
+ING-002031,Koko Black - Chocolatier Box 150g,6.30,yes
+ING-002032,Gourmet - Lindt - Tiramisu - 123g,3.50,no
+ING-002033,Gourmet - Lindt - Salted Caramel - 123g,3.50,no
+ING-002034,Gourmet - Lindt Bar - Tiramisu - 100g,2.20,no
+ING-002035,Gourmet - Lindt Bar - Salted Caramel - 100g,2.20,no
+ING-002036,Gourmet - Lindt - Gold Box - 150g,4.50,no
+ING-002101,Gift Basket : Large,2.13,no
+ING-004401,Gourmet - Marshmallows - 50g,1.50,yes
+ING-004402,Bridge Mix 35g,1.50,no
+ING-008002,Beer : Lager,2.50,no
+ING-1006,Truffles 100g,1.50,yes
+ING-1010,$20 Gift Certificate,5.00,yes
+ING-1011,Alstroemeria assorted,0.88,yes
+ING-1013,Daisy poms assorted,1.29,yes
+ING-1015,Daisy poms yellow,1.29,yes
+ING-1016,Mini Carnations Hot Pink,0.94,yes
+ING-1018,Douglas fir,1.20,yes
+ING-1019,Holiday ribbon,0.25,yes
+ING-1020,Red Vase,0.81,yes
+ING-1021,candy cane,0.40,yes
+ING-1023,Casket saddle single green,6.14,yes
+ING-1024,Chrysanthemum Spray yellow,1.29,yes
+ING-1025,Anniversary Designer stems,1.02,yes
+ING-1026,Birthday Designer Stems,1.02,yes
+ING-1027,Sympathy Designer stems,1.02,yes
+ING-1028,Designer Collection stems,1.02,yes
+ING-1029,XMas Designer stems,1.02,yes
+ING-1030,Chrysanthemum button bronze,1.21,yes
+ING-1031,Alstroemeria orange,0.88,yes
+ING-1033,Eryngium,0.77,yes
+ING-1034,Chrysanthemum spray red,1.29,yes
+ING-1036,Mini Gerbera yellow,1.45,yes
+ING-1037,Chrysanthemum spray green,1.29,yes
+ING-1038,Spiral Eucalyptus,0.00,yes
+ING-1039,Chrysanthemum Spray White,1.29,yes
+ING-1040,Teddy Bear,1.00,yes
+ING-1041,Birthday Balloon,0.00,yes
+ING-1044,18,0.00,yes
+ING-105,Carnations Hot Pink,1.11,yes
+ING-1050,Roses bi-colour (Orange),1.01,yes
+ING-1051,Mini Gerbera Orange,1.45,yes
+ING-1053,red candle,1.00,yes
+ING-1054,pine cone,0.25,yes
+ING-1056,Gerbera Daisies assorted,1.45,yes
+ING-1062,Carnation Fuscia,0.94,yes
+ING-1063,Chrysanthemum Spray Lavender,1.29,yes
+ING-1064,"30"" Cross",10.53,yes
+ING-1065,Chrysanthemum Daisies Pink,1.21,yes
+ING-1067,Chocolatier Gift Box 80g,1.85,yes
+ING-1069,sympathy urn,1.00,yes
+ING-1074,Gladiolus Pink,0.00,yes
+ING-1076,Larkspur Purple,0.00,yes
+ING-1077,Parvifolia Eucalyptus,0.00,yes
+ING-1079,white pine,0.30,yes
+ING-1080,Christmas bow,0.25,yes
+ING-1081,Solidago yellow,0.00,yes
+ING-1083,Mini Gerbera Peach,1.45,yes
+ING-1084,Carnation Green,0.94,yes
+ING-1085,"15"" wreath form",0.00,yes
+ING-1086,Emerald Palm,0.00,yes
+ING-1087,Mini Gerbera Hot Pink,1.45,yes
+ING-1088,"Balloons ""Get Well""",1.00,yes
+ING-109,Mini Carnations White,0.94,yes
+ING-1092,Chrysanthemum cushion yellow,1.21,yes
+ING-1097,noble fir,1.50,yes
+ING-1098,"20"" Cross",0.00,yes
+ING-1103,Oriental Lilies Orange,0.00,yes
+ING-111,Mini Carnations Pink,0.94,yes
+ING-1112,Daisy poms purple,1.29,yes
+ING-1113,Chrysanthemum spray orange,1.29,yes
+ING-1114,Tulips Pink,2.07,yes
+ING-1115,Alstroemeria Lavender,0.88,yes
+ING-1119,Cymbidium Orchids brown,0.00,yes
+ING-1121,Chocolatier Gift Box 140g,4.00,yes
+ING-1122,Snapdragons Assorted,1.94,yes
+ING-1124,Large Teddy Bear,5.18,yes
+ING-1125,Blooming Plant,0.00,yes
+ING-1126,Green Plant,0.00,yes
+ING-1127,Kalanchoe Plant,0.00,yes
+ING-1128,Daisy poms green,1.21,yes
+ING-1129,4 Poinsettia,0.00,yes
+ING-113,Mini Carnations Purple,0.94,yes
+ING-1130,"6"" Poinsettia",0.00,yes
+ING-1131,white candle,1.00,yes
+ING-1133,Green tropical plant,0.00,yes
+ING-1135,Carnation Hot Pink,0.94,yes
+ING-1136,White blooming plant,0.00,yes
+ING-1137,Premium Red Wine,6.00,yes
+ING-1138,Premium White Wine,6.00,yes
+ING-1139,Chrysanthemum Daisies Burgundy,1.21,yes
+ING-1144,Delphinium purple,1.70,yes
+ING-1145,Wax Pink,0.00,yes
+ING-1146,Orchids assorted,0.00,yes
+ING-1147,Mini Gerbera Pink,1.45,yes
+ING-1149,Gerbera Daisies Peach,1.45,yes
+ING-115,Mini Carnations Red,0.94,yes
+ING-1150,Mini Gerbera Red,1.45,yes
+ING-1153,Chrysanthemum button purple,1.29,yes
+ING-1157,Stargazer Lily pink,0.00,yes
+ING-117,Mini Carnation Yellow,0.94,yes
+ING-1178,Tulips Assorted,2.07,yes
+ING-1181,Beer,3.50,yes
+ING-1183,Small Teddy Bear,2.00,yes
+ING-1184,Assorted Inventory Flowers,0.85,yes
+ING-1185,Basket,0.00,yes
+ING-1186,Iris Blue,0.74,yes
+ING-1187,Plastic Design Bowl,1.00,yes
+ING-1188,Red Ribbon,0.25,yes
+ING-1189,Red Bow,0.15,yes
+ING-119,Mini Carnations Orange,0.94,yes
+ING-1191,Shredded Paper,0.05,yes
+ING-1192,Cellophane,0.12,yes
+ING-1193,Carnations Blue,1.30,yes
+ING-1194,"18"" Open Heart Oasis",5.32,yes
+ING-1198,Sparkling white wine,7.50,yes
+ING-1202,gourmet tea,1.50,yes
+ING-1204,Regular White Wine,4.00,yes
+ING-1206,LINDT RED,3.24,yes
+ING-1207,LINDT GOLD,3.24,yes
+ING-1208,LINDT EXCELLANCE BAR,2.16,yes
+ING-1209,LINDT BAR 100g,3.53,yes
+ING-1211,Pineapple,5.00,yes
+ING-1212,Mason Jar,0.32,yes
+ING-1213,Twillings Tea,1.20,yes
+ING-1214,Highland Select Tea,1.50,yes
+ING-1215,Bloomex Flower Box,1.33,yes
+ING-1216,Wolf Blass Red,6.00,yes
+ING-1217,Wolf Blass White,6.00,yes
+ING-1218,VDAY Card,0.50,yes
+ING-1219,Christmas Card,0.50,yes
+ING-1220,California Rail Fruit Candies,0.00,yes
+ING-1221,Almond Roca,0.00,yes
+ING-1222,Sorrento Hot Cocoa Mix,0.00,yes
+ING-1223,Chocolate Wafers,0.00,yes
+ING-1224,Nuts - Almonds,0.00,yes
+ING-1225,Petite de Fruits Candy,0.00,yes
+ING-1226,Cream Puffs,0.00,yes
+ING-1227,Chocolate Crackle Cookies,0.00,yes
+ING-1228,Peppermint Chocolate Cream Filled Rolled Wafers,0.00,yes
+ING-1229,Chocolate Milano Biscotti,0.00,yes
+ING-123,Gerbera Daisies Red,1.45,yes
+ING-1230,coculos,0.00,yes
+ING-1231,cordeline,0.00,yes
+ING-1232,disbuds yellow,0.94,yes
+ING-1233,matsumoto red,0.00,yes
+ING-1236,Brown Craft Paper Wrap,0.61,yes
+ING-1237,raffia string,0.10,yes
+ING-1238,Purple Disbuds,0.94,yes
+ING-1245,solidago red,0.00,yes
+ING-1246,centrepiece tray,2.00,yes
+ING-125,Gerbera Daisies White,1.45,yes
+ING-1251,Gift Basket Box - Small,1.00,yes
+ING-1252,Gift Basket Box - Medium,1.00,yes
+ING-127,Gerbera Daisies Yellow,1.45,yes
+ING-129,Gerbera Daisies Light Pink,1.45,yes
+ING-131,Gerbera Daisies Hot Pink,1.45,yes
+ING-1327,Moet & Chandon Champagne,61.95,yes
+ING-1328,OASIS FLORACAGE Grande Holder,0.00,yes
+ING-1329,Native Flowers Designer Stem,1.41,yes
+ING-133,Gerbera Daisies Orange,1.45,yes
+ING-1330,Chrysanthemums Daisies Pink-Mauve,1.29,yes
+ING-1331,Mini Balloons I LOVE YOU,0.00,yes
+ING-1332,Balloons it's a boy,0.00,yes
+ING-1333,Balloons it's a girl,0.00,yes
+ING-1334,Truffles 100gr,1.25,yes
+ING-1336,Wreath Form Large,0.00,yes
+ING-1337,Cross Form,8.66,yes
+ING-1339,Wreath Form Small,0.00,yes
+ING-1347,Sparkling wine,10.00,yes
+ING-135,Oriental Lilies White,0.00,yes
+ING-1350,Tea,0.84,yes
+ING-1351,Coffee,1.13,yes
+ING-1352,Small Chocolates,2.00,yes
+ING-1353,Blue vase,1.10,yes
+ING-1354,Sorini Chocolates,1.25,yes
+ING-1358,Hydrangea Assorted,0.00,yes
+ING-1362,Lindt Gold - 2 Piece Pack,2.16,yes
+ING-1367,Plastic Designer White Large Urn,1.25,yes
+ING-1368,Mothers Day Designer Stems,1.25,yes
+ING-137,Oriental Lilies Pink,0.00,yes
+ING-1370,Purple Vase,1.33,yes
+ING-1377,$10 Gift Certificate,2.50,yes
+ING-1399,Water crackers,2.00,yes
+ING-1404,Gold/Black Gift Box,0.00,yes
+ING-1414,Christmas Greens,1.02,yes
+ING-1422,Small ribbon,0.05,yes
+ING-1433,California Mixed Fruit Candies,0.00,yes
+ING-1474,Spray Form,2.63,yes
+ING-1483,Small Green Bowl #73,0.44,yes
+ING-1492,Highland Specialty Shortbread Cookies,0.00,yes
+ING-1493,Bouquet Foam 1/17,0.07,yes
+ING-1496,Small Basket,0.97,yes
+ING-1497,Medium Basket,1.21,yes
+ING-1498,Square Box #9,1.12,yes
+ING-1499,Square Box #11,1.12,yes
+ING-1504,Tissue Paper,0.17,yes
+ING-1506,Birthday Card,0.50,yes
+ING-1507,Sympathy Card,0.50,yes
+ING-1508,Milk Chocolate Seashells,1.25,yes
+ING-1509,Leather Leaf,0.50,yes
+ING-151,Roses Purple,1.01,yes
+ING-1518,Leather Fern,0.86,yes
+ING-1522,Chrysanthemum Daisy White,1.29,yes
+ING-1524,Chrysanthemum Daisy Lavender,1.29,yes
+ING-153,Roses Cream,1.01,yes
+ING-1532,Balloon - I Love You,1.00,yes
+ING-1533,Rose spray assorted,0.00,yes
+ING-155,Roses Hot Pink,1.01,yes
+ING-1553,Rose Purple,0.00,yes
+ING-1559,Bouquet Foam,0.00,yes
+ING-1560,Square Box,0.00,yes
+ING-157,Roses Spray Red,1.29,yes
+ING-1576,Mother's Day Card,0.00,yes
+ING-1577,Clear Vase,0.00,yes
+ING-1584,Sorini Chocolates Small,0.00,yes
+ING-1585,Sorini Chocolates Large,0.00,yes
+ING-1586,Large Box,0.00,yes
+ING-1587,Casket Saddle,0.00,yes
+ING-1588,Foam Heart,0.00,yes
+ING-17,Asiatic Lily White,1.50,yes
+ING-177,Roses Spray Yellow,1.29,yes
+ING-179,Roses Spray Orange,1.29,yes
+ING-181,Roses Spray Pink,1.29,yes
+ING-183,Roses Spray Hot Pink,1.29,yes
+ING-185,Roses Spray White,1.29,yes
+ING-187,Roses Spray Cream,1.29,yes
+ING-19,Asiatic Lily Yellow,1.50,yes
+ING-197,Hydrangea Blue,0.00,yes
+ING-199,Hydrangea Green,0.00,yes
+ING-201,Hypericum Berries Red,0.00,yes
+ING-21,Aspidistra,0.00,yes
+ING-229,Limonium Purple,1.06,yes
+ING-23,Baby's Breath,1.08,yes
+ING-231,Limonium Pink,1.06,yes
+ING-233,Snapdragons White,1.94,yes
+ING-235,Snapdragons Yellow,1.94,yes
+ING-239,Snapdragons Pink,1.94,yes
+ING-241,Ruscus Israeli,1.18,yes
+ING-243,Ruscus Italian,0.00,yes
+ING-251,Cymbidium Orchids Green (small),0.00,yes
+ING-267,Dendrobium Orchids Lavender,1.97,yes
+ING-273,Tulips Light Pink,2.07,yes
+ING-283,Chrysanthemum Daisies Lavender,1.21,yes
+ING-285,Chrysanthemum Daisies Yellow,1.21,yes
+ING-289,Limonium White,1.06,yes
+ING-291,Stock White,1.94,yes
+ING-293,Stock Pink,1.94,yes
+ING-295,Statice White,0.00,yes
+ING-297,Statice Pink,0.00,yes
+ING-299,Fuji Spider Mums White,1.20,yes
+ING-3,Alstroemeria Purple,0.88,yes
+ING-309,Solidago,0.00,yes
+ING-31,Carnation Orange,0.94,yes
+ING-313,Delphinium,1.70,yes
+ING-315,Statice Purple,0.00,yes
+ING-327,Viburnum Green Stem,0.55,yes
+ING-341,Salal Lemon Leaf,0.00,yes
+ING-345,Roses Red,1.20,yes
+ING-35,Carnation Pink,0.94,yes
+ING-37,Carnation Purple,0.94,yes
+ING-383,Delphinium blue,1.70,yes
+ING-385,Limonium Yellow,1.06,yes
+ING-39,Carnation Red,0.94,yes
+ING-391,Satin chocolate,0.00,yes
+ING-41,Carnation White,0.94,yes
+ING-413,Satin ribbon,0.00,yes
+ING-417,organza ribbon bow,0.00,yes
+ING-427,Roses Orange,1.01,yes
+ING-429,Roses light pink,1.01,yes
+ING-43,Carnation Yellow,0.94,yes
+ING-433,Chrysanthemum Button Green,1.29,yes
+ING-461,Chrysanthemum Cushion white,1.21,yes
+ING-5,Alstroemeria Red,0.88,yes
+ING-53,Roses Peach,1.01,yes
+ING-55,Roses Pink,1.01,yes
+ING-557,Cushion Daisy White,1.29,yes
+ING-57,Roses White,1.01,yes
+ING-59,Roses Yellow,1.01,yes
+ING-61,Calla Lilies White,0.00,yes
+ING-63,Calla Lilies Yellow,0.00,yes
+ING-637,Aster Purple,0.00,yes
+ING-639,Aster pink,0.00,yes
+ING-641,Aster white,0.00,yes
+ING-65,Calla Lilies Orange,0.00,yes
+ING-67,Calla Lilies Pink,0.00,yes
+ING-69,Calla Lilies Red,0.00,yes
+ING-7,Alstroemeria White,0.88,yes
+ING-73,Calla Lilies Dark Purple,0.00,yes
+ING-745,Gladiolus red,0.00,yes
+ING-753,Gladiolus white,0.00,yes
+ING-77,Mini Calla Lilies White,0.00,yes
+ING-779,Asiatic Lily peach,1.60,yes
+ING-87,Mini Calla Lilies Lavender,0.00,yes
+ING-897,Seeded Eucalyptus,0.00,yes
+ING-9,Alstroemeria Yellow,0.88,yes
+ING-931,Wax lavender,0.00,yes
+ING-939,ribbon pink,0.00,yes
+ING-941,Chrysanthemum Button White,1.29,yes
+ING-942,Chrysanthemum button Pink,1.29,yes
+ING-945,Chrysanthemum button Yellow,1.29,yes
+ING-954,Phalaenopsis Orchid White,0.00,yes
+ING-955,areca palm leaf,0.00,yes
+ING-960,Roses Spray Peach,1.29,yes
+ING-970,Roses Assorted,1.10,yes
+ING-971,Carnations Assorted,0.94,yes
+ING-972,Mini Carnation Assorted,0.94,yes
+ING-979,Alstroemeria Pink,0.88,yes
+ING-988,eucalyptus baby blue,0.00,yes
+ING-989,Truffles 200g,2.50,yes
+ING-990,Glass Vase Clear,0.63,yes
+ING-992,"18"" wreath form",7.90,yes
+ING-995,Chrysanthemum Spray purple,1.29,yes
+ING-997,Huckleberry,0.00,yes
+ING-999,Bowl tape green (1 yard),0.10,yes
