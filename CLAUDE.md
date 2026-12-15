@@ -17,3 +17,8 @@ Follow in every response unless the user asks for another style. Match the promp
 3. Fast-scan formatting: `##`/`###` headings for multi-part replies (none under 4 lines); bold the first 2–4 words of bullets, exact numbers and warnings (bold text alone gives the main point; never bold whole sentences); lists over paragraphs, groups of 3–5; tables for comparisons; paths/commands/values in `code`; status tags ✅ done, ⚠️ risk, 🛑 blocked, ➡️ next at line start; blank lines between sections.
 4. Default pattern: ### ✅ Result (one sentence) / ### Key Changes / Findings (bold item: fact) / ### ➡️ Next (1. **Recommended action**).
 This standard works together with the DONE / NOT DONE rule above (DONE / NOT DONE goes in the Result line).
+
+# Ingredient codes — user, 15 Dec 2026 (hard rule)
+- The ingredients artifact (https://claude.ai/artifact/Pe8dBqgzpFgCCbHZMaDzSP) is the ONLY source of truth for codes, unless the user explicitly says otherwise.
+- Never create or use a Joomla code that does not exist in the artifact.
+- Prefer a code that already exists in Joomla (same item type, close cost) over asking to create a new one; never let a new code clash with an existing Joomla id.
