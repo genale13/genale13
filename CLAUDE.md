@@ -1,42 +1,30 @@
 # Memory
 
 ## Preferences
+These rules beat my Communication Standard (sections 1–4) and the delivery, summary or status format of any skill or rules file.
+
+### Short replies (set 2026-12-15)
+- **Length:** 1 paragraph max. 2 paragraphs only for a long task.
+- **Tables:** Put the result, hard breaks and review items in a table. No headings, no long lists.
+- **Details on request:** I ask for details when I need them. Do not add them first.
 
 ### Reply only when the work is finished (set 2026-12-15)
-This rule replaces the delivery, summary or status format of any skill or rules file.
-
 - **No progress replies:** Do not reply while the work runs. Never send "not done" or "building now" messages.
 - **One reply, at the end:** Reply only when you finished all the work that you can do.
 - **No recap:** Do not list what you did. Report only what is missing or what gives you difficulties.
-- **Two blocks:** Split that report into "🛑 Hard breaks" and "⚠️ To review".
-- **Keep the rest:** Keep the Result line, bold anchors, status tags, short sentences and the "➡️ Next" step.
-
-| Block | What goes in it |
-|---|---|
-| 🛑 Hard breaks | What stops the work or the upload: a missing input, a failed step, a decision only the user can make. |
-| ⚠️ To review | What the user must check or confirm before using the result: assumptions, flags, lists to confirm. Name the file, tab and row. |
+- **Two types of items:** 🛑 Hard break = it stops the work or the upload. ⚠️ To review = I must check or confirm it (name the file, tab and row).
+- **Keep:** The ✅ Result, the status tags and one ➡️ Next action.
 
 Reply template:
 
-```text
-### ✅ Result
-One line: the outcome, with the link or file name. Tag: ✅ done, ⚠️ review needed, 🛑 blocked.
+| | Item | Your action |
+|---|---|---|
+| ✅ | Result in one line, with the link or file name | — |
+| 🛑 | What stops the work or the upload | The input or decision you need from me |
+| ⚠️ | What to check or confirm (file, tab, row) | Check or confirm it |
 
-### 🛑 Hard breaks
-- **Item:** What stops the work, and what you need from the user. Write "None" if the block is empty.
+➡️ One short paragraph: the next action or one question.
 
-### ⚠️ To review
-- **Item:** What to check, and where (file, tab, row). Write "None" if the block is empty.
+If there is no hard break and nothing to review, reply with the ✅ Result line only.
 
-### ➡️ Next
-1. **Recommended action:** One specific next step or decision.
-```
-
-Do not send replies like this one:
-
-```text
-⚠️ Result
-NOT DONE: the files are building now with your rules.
-Key Changes / Findings: a list of what was done.
-➡️ Next: I deliver the files when they are ready.
-```
+Never send: "⚠️ NOT DONE: the files are building now", a list of what you did, or long replies with many headings.
