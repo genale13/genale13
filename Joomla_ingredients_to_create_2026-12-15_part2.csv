@@ -1,22 +1,4 @@
 id,sku,unit,description,Name,Add-on,is-active,Price USD,Price AUD,Type
-,ING-001500,,Floral Foam : 1/12 Brick,Floral Foam : 1/12 Brick,1,1,0.0000,0.0600,HARDGOOD
-,ING-001600,,Flower Box : Large,Flower Box : Large,1,1,0.0000,1.8000,HARDGOOD
-,ING-001700,,Fruit : Apple,Fruit : Apple,0,1,0.0000,0.8600,GOURMET
-,ING-001701,,Fruit : Banana,Fruit : Banana,0,1,0.0000,0.8300,GOURMET
-,ING-001702,,Fruit : Grape,Fruit : Grape,0,1,0.0000,0.6800,GOURMET
-,ING-001703,,Fruit : Kiwi,Fruit : Kiwi,0,1,0.0000,1.5100,GOURMET
-,ING-001704,,Fruit : Mango,Fruit : Mango,0,1,0.0000,1.3500,GOURMET
-,ING-001705,,Fruit : Orange,Fruit : Orange,0,1,0.0000,1.1000,GOURMET
-,ING-001707,,Fruit : Pear,Fruit : Pear,0,1,0.0000,1.0000,GOURMET
-,ING-002001,,Gourmet : Candy Fruit Slices - 40g,Gourmet : Candy Fruit Slices - 40g,0,1,0.0000,1.5000,GOURMET
-,ING-002002,,Gourmet : Chai Tea,Gourmet : Chai Tea,0,1,0.0000,1.5000,GOURMET
-,ING-002003,,Gourmet - Coffee Decaf - 15g,Gourmet - Coffee Decaf - 15g,0,1,0.0000,1.5000,GOURMET
-,ING-002004,,Gourmet : Coffee Regular - 15g,Gourmet : Coffee Regular - 15g,0,1,0.0000,1.5000,GOURMET
-,ING-002005,,Gourmet - Cream Crackers,Gourmet - Cream Crackers,0,1,0.0000,1.5000,GOURMET
-,ING-002006,,Gourmet : Double Mocha Hot Chocolate,Gourmet : Double Mocha Hot Chocolate,0,1,0.0000,1.5000,GOURMET
-,ING-002009,,Gourmet : Honey Mustard Pretzel,Gourmet : Honey Mustard Pretzel,0,1,0.0000,1.5000,GOURMET
-,ING-002017,,Gourmet - Milk Chocolate Raisins - 40g,Gourmet - Milk Chocolate Raisins - 40g,0,1,0.0000,1.5000,GOURMET
-,ING-002019,,Gourmet - Pitted Olives - 30g,Gourmet - Pitted Olives - 30g,0,1,0.0000,1.5000,GOURMET
 ,ING-002020,,Gourmet - Pitted Olives with Spice - 30g,Gourmet - Pitted Olives with Spice - 30g,0,1,0.0000,1.5000,GOURMET
 ,ING-002021,,Gourmet - Shortbread - Cinnamon,Gourmet - Shortbread - Cinnamon,0,1,0.0000,1.5000,GOURMET
 ,ING-002022,,Gourmet - Shortbread - Ginger,Gourmet - Shortbread - Ginger,0,1,0.0000,1.5000,GOURMET
