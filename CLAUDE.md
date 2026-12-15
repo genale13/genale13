@@ -2,6 +2,7 @@
 
 ## How to answer
 - Simple and short. Reply with: **DONE** or **NOT DONE**, then only the flags that need an action from the user, then the next action.
+- The DONE / NOT DONE format is for the FINAL response only (user, 15 Dec 2026). Do not send "NOT DONE" or status replies while the work is still in progress: just do the work and answer once, at the end.
 - Do not describe how the work was done or checked (no check counts, no process, no long tables). Give details only if the user asks.
 - Everything is oriented to actions: what is flagged, what is needed from the user.
 - Always give the download link of the delivered file and send the file itself.
